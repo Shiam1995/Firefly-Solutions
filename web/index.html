@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UK Wildfire Response Gap Map</title>
+<link rel="stylesheet" href="vendor/leaflet.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="map"></div>
+
+<aside id="panel">
+  <header>
+    <h1>UK Wildfire Response Gap Map</h1>
+    <p class="sub">Where fire risk is high and drive-time coverage is not.</p>
+  </header>
+
+  <section>
+    <h2>Layers</h2>
+    <label class="row"><input type="checkbox" id="ly-stations" checked> Fire stations <span class="count" id="n-stations">…</span></label>
+    <label class="row"><input type="checkbox" id="ly-gap" checked> Gap layer <span class="count" id="n-gap">…</span></label>
+    <label class="row"><input type="checkbox" id="ly-builtup"> Built-up areas <span class="hint">8.6 MB</span></label>
+    <label class="row"><input type="checkbox" id="ly-basemap" checked> Basemap tiles <span class="hint">needs net</span></label>
+  </section>
+
+  <section>
+    <h2>Drive-time coverage</h2>
+    <div class="segmented" id="band-group">
+      <button data-band="none" class="on">Off</button>
+      <button data-band="5min">5 min</button>
+      <button data-band="10min">10 min</button>
+      <button data-band="15min">15 min</button>
+    </div>
+    <p class="note" id="iso-note"></p>
+  </section>
+
+  <section>
+    <h2>Wildfire history</h2>
+    <div class="row">
+      <input type="range" id="year" min="0" max="0" step="1" value="0">
+      <output id="year-out">—</output>
+    </div>
+    <p class="note" id="year-stats">…</p>
+    <label class="row small"><input type="checkbox" id="ly-allyears"> Show all years at once</label>
+  </section>
+
+  <section>
+    <h2>Drone hubs</h2>
+    <p class="note">Click the map to drop a hub. Drones fly straight, so coverage is a plain radius.</p>
+    <div class="row">
+      <label for="radius">Radius</label>
+      <input type="range" id="radius" min="5" max="50" step="1" value="20">
+      <output id="radius-out">20 km</output>
+    </div>
+    <div class="row buttons">
+      <button id="suggest">Suggest 5 hubs</button>
+      <button id="clear-hubs" class="ghost">Clear</button>
+    </div>
+    <div id="hub-stats" class="stats"></div>
+  </section>
+
+  <footer>
+    <p id="status">Loading…</p>
+    <p class="prov">Stations: MHCLG / Owen Boswarva (OGL). Burn history: EFFIS
+    (Copernicus EMS). Built-up areas &amp; boundaries: ONS (OGL, contains OS
+    data &copy; Crown copyright). Isochrones: Openrouteservice, road network
+    &copy; OpenStreetMap contributors.</p>
+  </footer>
+</aside>
+
+<script src="vendor/leaflet.js"></script>
+<script src="map.js"></script>
+</body>
+</html>

@@ -1,0 +1,109 @@
+{
+  "years": [
+    {
+      "year": 2012,
+      "file": "wildfire_2012.geojson",
+      "fires": 76,
+      "area_ha": 13981.0
+    },
+    {
+      "year": 2013,
+      "file": "wildfire_2013.geojson",
+      "fires": 60,
+      "area_ha": 11325.0
+    },
+    {
+      "year": 2014,
+      "file": "wildfire_2014.geojson",
+      "fires": 39,
+      "area_ha": 5414.0
+    },
+    {
+      "year": 2015,
+      "file": "wildfire_2015.geojson",
+      "fires": 56,
+      "area_ha": 10020.0
+    },
+    {
+      "year": 2016,
+      "file": "wildfire_2016.geojson",
+      "fires": 37,
+      "area_ha": 5970.0
+    },
+    {
+      "year": 2017,
+      "file": "wildfire_2017.geojson",
+      "fires": 62,
+      "area_ha": 13693.0
+    },
+    {
+      "year": 2018,
+      "file": "wildfire_2018.geojson",
+      "fires": 83,
+      "area_ha": 20003.0
+    },
+    {
+      "year": 2019,
+      "file": "wildfire_2019.geojson",
+      "fires": 104,
+      "area_ha": 28175.0
+    },
+    {
+      "year": 2020,
+      "file": "wildfire_2020.geojson",
+      "fires": 51,
+      "area_ha": 13761.0
+    },
+    {
+      "year": 2021,
+      "file": "wildfire_2021.geojson",
+      "fires": 26,
+      "area_ha": 5179.0
+    },
+    {
+      "year": 2022,
+      "file": "wildfire_2022.geojson",
+      "fires": 109,
+      "area_ha": 23330.0,
+      "crosscheck": {
+        "brief_fires": 151,
+        "brief_area_ha": 20362
+      }
+    },
+    {
+      "year": 2023,
+      "file": "wildfire_2023.geojson",
+      "fires": 35,
+      "area_ha": 10171.0
+    },
+    {
+      "year": 2024,
+      "file": "wildfire_2024.geojson",
+      "fires": 20,
+      "area_ha": 3448.0
+    },
+    {
+      "year": 2025,
+      "file": "wildfire_2025.geojson",
+      "fires": 120,
+      "area_ha": 47282.0,
+      "crosscheck": {
+        "brief_fires": 181,
+        "brief_area_ha": 47879
+      }
+    },
+    {
+      "year": 2026,
+      "file": "wildfire_2026.geojson",
+      "fires": 204,
+      "area_ha": 62808.0,
+      "crosscheck": {
+        "brief_fires": 72,
+        "brief_area_ha": 23359,
+        "brief_as_of": "2026-08-10"
+      }
+    }
+  ],
+  "source": "EFFIS / GWIS nrt.ba.poly",
+  "note": "EFFIS minimum mapping unit is ~30 ha; every fetched polygon already exceeds it. Where `crosscheck` is present the CLAUDE.md headline figure disagrees with EFFIS -- EFFIS is used, the discrepancy is recorded, neither number is invented."
+}

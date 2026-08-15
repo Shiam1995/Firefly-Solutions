@@ -1,0 +1,7 @@
+.venv/
+.env
+__pycache__/
+*.pyc
+
+# Raw downloads are large and re-fetchable; only baked GeoJSON in /data is committed.
+pipeline/_cache/
