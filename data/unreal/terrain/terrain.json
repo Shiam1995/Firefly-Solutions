@@ -6,32 +6,32 @@
   "vertical_accuracy": "+/-15 cm RMSE on contributing surveys",
   "crs": "EPSG:27700",
   "centre_osgb": {
-    "easting": 405000,
-    "northing": 405000
+    "easting": 582000,
+    "northing": 288000
   },
   "extent_m": 8000,
   "bounds_osgb": {
-    "east_min": 401000,
-    "east_max": 409000,
-    "north_min": 401000,
-    "north_max": 409000
+    "east_min": 578000,
+    "east_max": 586000,
+    "north_min": 284000,
+    "north_max": 292000
   },
   "samples": 4033,
   "metres_per_sample": 1.9841,
   "elevation_m": {
-    "min": 173.8,
-    "max": 581.09,
-    "mid": 377.45,
-    "range": 407.29
+    "min": 3.05,
+    "max": 54.83,
+    "mid": 28.94,
+    "range": 51.78
   },
   "nodata_samples": 0,
   "unreal_landscape": {
     "heightmap": "heightmap.png",
     "scale_x": 198.4127,
     "scale_y": 198.4127,
-    "scale_z": 79.548264,
+    "scale_z": 10.113282,
     "note": "Set the Landscape actor's scale to these values. Z is derived so the 16-bit range spans exactly the real elevation range: scale_z = (max-min) * 100 / 512. Heightmap midpoint 32768 corresponds to elevation 'mid', so place the actor at Z = mid * 100 uu to put the terrain at true altitude.",
-    "actor_z_uu": 37744.56
+    "actor_z_uu": 2894.0
   },
   "geolocation": {
     "note": "Landscape sample (i, j) maps to OSGB: easting = bounds.east_min + j * metres_per_sample, northing = bounds.north_max - i * metres_per_sample. To place this inside the wider scene built by export_unreal.py, use that export's origin_osgb and the same X=north / Y=east axis mapping."

@@ -1,22 +1,22 @@
 {
-  "date": "2026-03-04",
-  "scene_id": "S2B_30UWE_20260304_0_L2A",
+  "date": "2026-08-13",
+  "scene_id": "S2C_30UYD_20260813_1_L2A",
   "bounds_osgb": {
-    "east_min": 401000,
-    "east_max": 409000,
-    "north_min": 401000,
-    "north_max": 409000
+    "east_min": 578000,
+    "east_max": 586000,
+    "north_min": 284000,
+    "north_max": 292000
   },
   "size_px": 2048,
   "metres_per_pixel": 3.906,
-  "albedo_png": "albedo_2026-03-04.png",
-  "thermal_png": "thermal_2026-03-04.png",
+  "albedo_png": "albedo_2026-08-13.png",
+  "thermal_png": "thermal_2026-08-13.png",
   "thermal_encoding": {
     "min_c": 0.0,
     "max_c": 60.0,
     "decode": "celsius = min_c + (pixel/255) * (max_c - min_c)"
   },
-  "water_fraction": 0.0108,
+  "water_fraction": 0.0,
   "thermal_model": {
     "t_water_c": 11.0,
     "t_green_c": 14.0,

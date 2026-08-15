@@ -3,153 +3,45 @@
   "stac": "https://earth-search.aws.element84.com/v1/search",
   "licence": "Copernicus open data, free use with attribution",
   "bounds_osgb": {
-    "east_min": 401000,
-    "east_max": 409000,
-    "north_min": 401000,
-    "north_max": 409000
+    "east_min": 578000,
+    "east_max": 586000,
+    "north_min": 284000,
+    "north_max": 292000
   },
   "resolution_note": "Sentinel-2 is 10 m per pixel. The EA LIDAR terrain in the parent directory is 1 m. That ratio is the resolution argument, on the same ground.",
   "scenes": [
     {
-      "window_cloud_pct": 91.23,
-      "label": "2026-01",
-      "date": "2026-01-10",
-      "scene_id": "S2B_30UWE_20260110_0_L2A",
-      "cloud_cover": 0.077587,
-      "shape": [
-        811,
-        811
-      ],
-      "metres_per_pixel": 10,
-      "ndvi_mean": 0.0226,
-      "ndvi_min": -0.9923,
-      "ndvi_max": 1.0,
-      "rgb_png": "rgb_2026-01-10.png",
-      "ndvi_npy": "ndvi_2026-01-10.npy",
-      "ndvi_png": "ndvi_2026-01-10.png"
-    },
-    {
-      "window_cloud_pct": 84.77,
-      "label": "2026-02",
-      "date": "2026-02-14",
-      "scene_id": "S2C_30UWE_20260214_0_L2A",
-      "cloud_cover": 0.517719,
-      "shape": [
-        811,
-        811
-      ],
-      "metres_per_pixel": 10,
-      "ndvi_mean": 0.4842,
-      "ndvi_min": -1.0,
-      "ndvi_max": 1.0,
-      "rgb_png": "rgb_2026-02-14.png",
-      "ndvi_npy": "ndvi_2026-02-14.npy",
-      "ndvi_png": "ndvi_2026-02-14.png"
-    },
-    {
       "window_cloud_pct": 0.0,
-      "label": "2026-03",
-      "date": "2026-03-04",
-      "scene_id": "S2B_30UWE_20260304_0_L2A",
-      "cloud_cover": 2.249093,
-      "shape": [
-        811,
-        811
-      ],
-      "metres_per_pixel": 10,
-      "ndvi_mean": 0.4778,
-      "ndvi_min": -0.3529,
-      "ndvi_max": 0.8795,
-      "rgb_png": "rgb_2026-03-04.png",
-      "ndvi_npy": "ndvi_2026-03-04.npy",
-      "ndvi_png": "ndvi_2026-03-04.png"
-    },
-    {
-      "window_cloud_pct": 0.0,
-      "label": "2026-04",
-      "date": "2026-04-30",
-      "scene_id": "S2A_30UWE_20260430_1_L2A",
-      "cloud_cover": 0.008218,
-      "shape": [
-        811,
-        811
-      ],
-      "metres_per_pixel": 10,
-      "ndvi_mean": 0.5309,
-      "ndvi_min": -0.1915,
-      "ndvi_max": 0.9536,
-      "rgb_png": "rgb_2026-04-30.png",
-      "ndvi_npy": "ndvi_2026-04-30.npy",
-      "ndvi_png": "ndvi_2026-04-30.png"
-    },
-    {
-      "window_cloud_pct": 0.0,
-      "label": "2026-05",
+      "label": "early",
       "date": "2026-05-25",
-      "scene_id": "S2C_30UWE_20260525_0_L2A",
-      "cloud_cover": 0.006415,
+      "scene_id": "S2C_30UYD_20260525_0_L2A",
+      "cloud_cover": 0.007551,
       "shape": [
         811,
         811
       ],
       "metres_per_pixel": 10,
-      "ndvi_mean": 0.5931,
-      "ndvi_min": -0.0754,
-      "ndvi_max": 0.9177,
+      "ndvi_mean": 0.6883,
+      "ndvi_min": -0.1257,
+      "ndvi_max": 0.9245,
       "rgb_png": "rgb_2026-05-25.png",
       "ndvi_npy": "ndvi_2026-05-25.npy",
       "ndvi_png": "ndvi_2026-05-25.png"
     },
     {
-      "window_cloud_pct": 8.63,
-      "label": "2026-06",
-      "date": "2026-06-26",
-      "scene_id": "S2A_30UWE_20260626_0_L2A",
-      "cloud_cover": 1.052206,
-      "shape": [
-        811,
-        811
-      ],
-      "metres_per_pixel": 10,
-      "ndvi_mean": 0.6892,
-      "ndvi_min": -1.0,
-      "ndvi_max": 0.9373,
-      "rgb_png": "rgb_2026-06-26.png",
-      "ndvi_npy": "ndvi_2026-06-26.npy",
-      "ndvi_png": "ndvi_2026-06-26.png"
-    },
-    {
-      "window_cloud_pct": 0.24,
-      "label": "2026-07",
-      "date": "2026-07-12",
-      "scene_id": "S2B_30UWE_20260712_0_L2A",
-      "cloud_cover": 0.05561,
-      "shape": [
-        811,
-        811
-      ],
-      "metres_per_pixel": 10,
-      "ndvi_mean": 0.7136,
-      "ndvi_min": -0.2082,
-      "ndvi_max": 0.946,
-      "rgb_png": "rgb_2026-07-12.png",
-      "ndvi_npy": "ndvi_2026-07-12.npy",
-      "ndvi_png": "ndvi_2026-07-12.png"
-    },
-    {
-      "window_cloud_pct": 35.68,
-      "label": "2026-08",
+      "window_cloud_pct": 0.0,
+      "label": "late",
       "date": "2026-08-13",
-      "scene_id": "S2C_30UWE_20260813_1_L2A",
-      "cloud_cover": 10.074685,
+      "scene_id": "S2C_30UYD_20260813_1_L2A",
+      "cloud_cover": 0.00224,
       "shape": [
         811,
         811
       ],
       "metres_per_pixel": 10,
-      "ndvi_mean": 0.6451,
-      "ndvi_min": 0.018,
-      "ndvi_max": 0.9313,
+      "ndvi_mean": 0.7263,
+      "ndvi_min": -0.6012,
+      "ndvi_max": 0.999,
       "rgb_png": "rgb_2026-08-13.png",
       "ndvi_npy": "ndvi_2026-08-13.npy",
       "ndvi_png": "ndvi_2026-08-13.png"

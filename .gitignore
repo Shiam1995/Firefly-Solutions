@@ -5,3 +5,13 @@ __pycache__/
 
 # Raw downloads are large and re-fetchable; only baked GeoJSON in /data is committed.
 pipeline/_cache/
+
+# Heavy, regenerable render/training outputs. Code and metrics are committed;
+# rerun pipeline/make_video.py, make_log_video.py and yolo_logs.py to rebuild.
+data/video/
+data/logs_scene/train/images/
+data/logs_scene/val/images/
+data/logs_scene/train/labels/
+data/logs_scene/val/labels/
+data/logs_scene/detect/**/weights/
+pipeline/yolov8n.pt
