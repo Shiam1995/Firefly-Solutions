@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wildfire Drone Ops</title>
+<link rel="stylesheet" href="/vendor/leaflet.css">
+<style>
+:root {
+  --bg:#0d0f0c; --panel:#151812; --line:#282d22; --ink:#e9e7df;
+  --muted:#98a08a; --hot:#ff6b35; --cool:#4db8ff; --ok:#7fd1b9;
+}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);
+  font:14px/1.45 ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+#wrap{display:grid;grid-template-columns:380px 1fr;height:100%}
+#side{background:var(--panel);border-right:1px solid var(--line);
+  overflow-y:auto;padding:16px}
+#map{height:100%}
+h1{margin:0 0 2px;font-size:16px}
+.sub{margin:0 0 12px;color:var(--muted);font-size:12.5px}
+h2{margin:16px 0 8px;font-size:11px;text-transform:uppercase;
+  letter-spacing:.08em;color:var(--muted);font-weight:600}
+section{border-top:1px solid var(--line);padding-top:10px;margin-top:12px}
+.row{display:flex;justify-content:space-between;padding:3px 0;
+  font-variant-numeric:tabular-nums;font-size:13px}
+.row b{font-weight:600}
+button{font:inherit;font-size:13px;padding:8px 12px;border-radius:5px;
+  border:1px solid var(--line);background:#232819;color:var(--ink);
+  cursor:pointer;flex:1}
+button.go{background:var(--hot);border-color:var(--hot);color:#17130f;font-weight:600}
+button:disabled{opacity:.45;cursor:default}
+.buttons{display:flex;gap:6px;margin-top:10px}
+.frames{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:8px}
+.frames figure{margin:0}
+.frames img{width:100%;display:block;border:1px solid var(--line);
+  border-radius:4px;background:#000;aspect-ratio:4/3;object-fit:cover}
+.frames figcaption{font-size:10.5px;color:var(--muted);margin-top:3px}
+.bar{height:6px;background:#232819;border-radius:3px;overflow:hidden;margin:8px 0 4px}
+.bar span{display:block;height:100%;background:var(--hot);width:0}
+.note{font-size:11.5px;color:var(--muted);line-height:1.45;margin:8px 0 0}
+.warn{color:var(--hot)}
+.leaflet-container{background:#0b0d0a}
+</style>
+</head>
+<body>
+<div id="wrap">
+  <aside id="side">
+    <h1>Wildfire Drone Ops</h1>
+    <p class="sub" id="airframe">…</p>
+
+    <div class="buttons">
+      <button id="go" class="go">Launch sortie</button>
+      <button id="reset">Reset</button>
+    </div>
+    <div class="bar"><span id="bar"></span></div>
+    <div class="row"><span>Mission clock</span><b id="clock">0.0 / 0.0 min</b></div>
+    <div class="row"><span>Frames captured</span><b id="frames">0 / 0</b></div>
+
+    <section>
+      <h2>Live sensor</h2>
+      <div class="frames">
+        <figure><img id="imgWide" alt="RGB frame"><figcaption id="capWide">RGB — waiting</figcaption></figure>
+        <figure><img id="imgTherm" alt="Thermal frame"><figcaption id="capTherm">Thermal — waiting</figcaption></figure>
+      </div>
+      <div class="row"><span>Altitude AGL</span><b id="agl">—</b></div>
+      <div class="row"><span>Ground sample</span><b id="gsd">—</b></div>
+      <div class="row"><span>Position</span><b id="pos">—</b></div>
+    </section>
+
+    <section>
+      <h2>Accumulated evidence</h2>
+      <div class="row"><span>Ground imaged</span><b id="area">0 km²</b></div>
+      <div class="row"><span>Mean cured fraction</span><b id="cured">—</b></div>
+      <div class="row"><span>Mean surface temp</span><b id="temp">—</b></div>
+      <div class="row"><span>Cell coverage</span><b id="cellcov">—</b></div>
+      <p class="note" id="verdict"></p>
+    </section>
+
+    <section>
+      <h2>Caveats</h2>
+      <p class="note" id="caveat">…</p>
+    </section>
+  </aside>
+  <div id="map"></div>
+</div>
+
+<script src="/vendor/leaflet.js"></script>
+<script>
+'use strict';
+
+var map, droneMarker, coverGroup, cfg = null, timer = null;
+var CELL_KM2 = 4.0;   // one 2 km gap cell
+
+function el(id) { return document.getElementById(id); }
+
+function init() {
+  map = L.map('map', { preferCanvas: true, zoomControl: true })
+    .setView([53.54, -1.93], 13);
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',
+    { maxZoom: 18, attribution: '&copy; OpenStreetMap contributors' }).addTo(map);
+  coverGroup = L.layerGroup().addTo(map);
+
+  fetch('/api/config').then(function (r) { return r.json(); }).then(function (c) {
+    cfg = c;
+    el('airframe').textContent =
+      c.airframe + ' — ' + c.endurance_min + ' min usable, replay ×' + c.speed;
+
+    var line = c.route.map(function (p) { return [p[1], p[0]]; });
+    L.polyline(line, { color: '#4db8ff', weight: 1.5, opacity: 0.8,
+                       dashArray: '4,4' }).addTo(map);
+    L.circleMarker([c.hub[1], c.hub[0]], {
+      radius: 7, color: '#fff', weight: 2, fillColor: '#4db8ff', fillOpacity: 1
+    }).addTo(map).bindTooltip('Drone hub');
+
+    droneMarker = L.circleMarker(line[0], {
+      radius: 6, color: '#fff', weight: 2, fillColor: '#ff6b35', fillOpacity: 1
+    }).addTo(map);
+
+    map.fitBounds(L.polyline(line).getBounds().pad(0.35));
+
+    var p = c.provenance || {};
+    el('caveat').textContent = p.caveat ||
+      'Frames are geometrically drone-scale; their content derives from satellite imagery.';
+  });
+
+  el('go').addEventListener('click', function () {
+    fetch('/api/start').then(poll);
+    el('go').disabled = true;
+  });
+  el('reset').addEventListener('click', function () {
+    fetch('/api/reset').then(function () {
+      if (timer) { clearInterval(timer); timer = null; }
+      coverGroup.clearLayers();
+      el('go').disabled = false;
+      render({ elapsed_min: 0, total_s: 1, frames_done: 0,
+               frames_total: cfg ? cfg.frames.length : 0, covered_km2: 0,
+               current: null, footprints_done: [], finished: false });
+    });
+  });
+
+  poll();
+}
+
+function poll() {
+  if (timer) { clearInterval(timer); }
+  timer = setInterval(tick, 250);
+  tick();
+}
+
+function tick() {
+  fetch('/api/state').then(function (r) { return r.json(); }).then(function (s) {
+    render(s);
+    if (s.finished && timer) { clearInterval(timer); timer = null; }
+  });
+}
+
+function render(s) {
+  var pct = s.total_s ? Math.min(100, 100 * s.elapsed_s / s.total_s) : 0;
+  el('bar').style.width = pct + '%';
+  el('clock').textContent = (s.elapsed_min || 0).toFixed(1) + ' / ' +
+    ((s.total_s || 0) / 60).toFixed(1) + ' min';
+  el('frames').textContent = s.frames_done + ' / ' + s.frames_total;
+  el('area').textContent = (s.covered_km2 || 0).toFixed(3) + ' km²';
+  el('cured').textContent = s.mean_cured === null || s.mean_cured === undefined
+    ? '—' : (100 * s.mean_cured).toFixed(1) + '% cured';
+  el('temp').textContent = s.mean_thermal_c === null || s.mean_thermal_c === undefined
+    ? '—' : s.mean_thermal_c.toFixed(1) + ' °C';
+
+  var frac = (s.covered_km2 || 0) / CELL_KM2;
+  el('cellcov').textContent = (100 * frac).toFixed(1) + '% of one 2 km cell';
+
+  if (s.finished) {
+    el('verdict').innerHTML = '<span class="warn">Endurance exhausted.</span> ' +
+      'One sortie imaged ' + (s.covered_km2 || 0).toFixed(2) + ' km² — ' +
+      (100 * frac).toFixed(0) + '% of a single 2 km gap cell. ' +
+      'Surveying the full 986-cell gap once is thousands of sorties.';
+  } else if (s.frames_done) {
+    el('verdict').textContent = '';
+  }
+
+  var c = s.current;
+  var shown = s.shown;
+  if (shown) {
+    var i = String(shown.index).padStart(4, '0');
+    el('imgWide').src = '/data/capture/wide/wide_' + i + '.png';
+    el('imgTherm').src = '/data/capture/thermal/thermal_' + i + '.png';
+  }
+  if (c) {
+    el('capWide').textContent = 'RGB — frame ' + c.index + ' of ' +
+      s.frames_total + ', ' +
+      c.footprint_m[0].toFixed(0) + ' × ' + c.footprint_m[1].toFixed(0) + ' m';
+    el('capTherm').textContent = 'Thermal — ' + c.thermal_mean_c.toFixed(1) +
+      ' °C mean, ' + c.thermal_excess_c.toFixed(1) + ' °C excess';
+    el('agl').textContent = c.agl_m.toFixed(0) + ' m';
+    el('gsd').textContent = c.gsd_cm.toFixed(1) + ' cm/px';
+    el('pos').textContent = 'E' + c.easting.toFixed(0) + ' N' + c.northing.toFixed(0);
+  }
+
+  // Coverage footprints, drawn once each as they are captured.
+  var have = coverGroup.getLayers().length;
+  var want = (s.footprints_done || []).length;
+  if (want < have) { coverGroup.clearLayers(); have = 0; }
+  for (var k = have; k < want; k++) {
+    var ring = s.footprints_done[k].map(function (p) { return [p[1], p[0]]; });
+    L.polygon(ring, { color: '#7fd1b9', weight: 0.8, fillColor: '#7fd1b9',
+                      fillOpacity: 0.22 }).addTo(coverGroup);
+  }
+  if (want && droneMarker) {
+    var last = s.footprints_done[want - 1];
+    var lat = 0, lon = 0;
+    for (var j = 0; j < 4; j++) { lon += last[j][0] / 4; lat += last[j][1] / 4; }
+    droneMarker.setLatLng([lat, lon]);
+  }
+}
+
+document.addEventListener('DOMContentLoaded', init);
+</script>
+</body>
+</html>

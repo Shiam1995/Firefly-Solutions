@@ -93,6 +93,9 @@ def sample_footprint(raster, bounds, centre_e, centre_n, width_m, height_m,
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--limit", type=int, default=0)
+    parser.add_argument("--save-images", type=int, default=24,
+                        help="how many frames to write as PNGs; all positions "
+                             "are analysed regardless")
     args = parser.parse_args()
 
     from PIL import Image
@@ -117,8 +120,52 @@ def main() -> None:
 
     origin = route["origin_osgb"]
     waypoints = route["waypoints"]
+
+    # Waypoints mark strip ENDS. Stills taken only there cover a fraction of
+    # the strip: 20 frames gave 0.43 km2 against the planner's 1.39 km2, which
+    # assumes the swath is imaged continuously along the path. Real survey
+    # flights capture at along-track intervals, so frames are interpolated
+    # along each leg at the along-track footprint of the binding sensor.
+    #
+    # Thermal binds: its along-track footprint at 120 m is 55.5 m against the
+    # wide camera's 127 m, so the thermal spacing sets the shutter interval and
+    # the RGB frames are heavily overlapped. That is the honest cost of
+    # requiring thermal coverage, and it means a sortie is hundreds of frames,
+    # not twenty.
+    import drone_model as _dm
+    tspec = _dm.SENSORS["thermal"]
+    _diag = math.hypot(tspec["width_px"], tspec["height_px"])
+    _tanv = (math.tan(math.radians(tspec["dfov_deg"]) / 2.0)
+             * (tspec["height_px"] / _diag))
+
+    dense = []
+    for a, b_wp in zip(waypoints, waypoints[1:]):
+        seg = math.hypot(b_wp["x"] - a["x"], b_wp["y"] - a["y"])
+        agl = a["z"] - a["ground_z"]
+        step = 2.0 * agl * _tanv          # contiguous, no forward overlap
+        n = max(int(seg / step), 1) if seg > 1.0 else 0
+        for j in range(n):
+            f = j / float(n)
+            dense.append({
+                "x": a["x"] + (b_wp["x"] - a["x"]) * f,
+                "y": a["y"] + (b_wp["y"] - a["y"]) * f,
+                "z": a["z"] + (b_wp["z"] - a["z"]) * f,
+                "ground_z": a["ground_z"] + (b_wp["ground_z"] - a["ground_z"]) * f,
+                "t_s": a["t_s"] + (b_wp["t_s"] - a["t_s"]) * f,
+            })
+    dense.append(waypoints[-1])
+    log("interpolated %d waypoints -> %d capture positions at %.1f m "
+        "along-track spacing" % (len(waypoints), len(dense),
+                                 2.0 * 120.0 * _tanv))
+    waypoints = dense
     if args.limit:
         waypoints = waypoints[:args.limit]
+
+    # Every position is analysed; only every Nth is written as an image, so
+    # coverage and analysis are honest without committing 700 PNGs.
+    save_every = max(1, len(waypoints) // args.save_images)
+    log("saving 1 image every %d positions (%d images per sensor)"
+        % (save_every, len(range(0, len(waypoints), save_every))))
 
     manifests = {}
     for sensor in ("wide", "thermal"):
@@ -140,11 +187,13 @@ def main() -> None:
             east = origin["easting"] + wp["y"]
             north = origin["northing"] + wp["x"]
 
+            saved = (i % save_every == 0)
             if sensor == "wide":
                 patch = sample_footprint(albedo, bounds, east, north,
                                          width_m, height_m, out_w, out_h)
-                Image.fromarray(patch.astype(np.uint8)).save(
-                    os.path.join(out_dir, "wide_%04d.png" % i))
+                if saved:
+                    Image.fromarray(patch.astype(np.uint8)).save(
+                        os.path.join(out_dir, "wide_%04d.png" % i))
             else:
                 patch = sample_footprint(thermal_c, bounds, east, north,
                                          width_m, height_m, out_w, out_h)
@@ -152,12 +201,14 @@ def main() -> None:
                 # analysis can decode exact temperatures rather than guessing.
                 encoded = np.clip((patch - enc["min_c"])
                                   / (enc["max_c"] - enc["min_c"]), 0, 1)
-                Image.fromarray((encoded * 255).astype(np.uint8)).save(
-                    os.path.join(out_dir, "thermal_%04d.png" % i))
+                if saved:
+                    Image.fromarray((encoded * 255).astype(np.uint8)).save(
+                        os.path.join(out_dir, "thermal_%04d.png" % i))
 
             frames.append({
                 "index": i,
-                "file": "%s_%04d.png" % (sensor, i),
+                "file": ("%s_%04d.png" % (sensor, i)) if saved else None,
+                "image_saved": saved,
                 "easting": round(east, 2), "northing": round(north, 2),
                 "altitude_m": wp["z"], "ground_m": wp["ground_z"],
                 "agl_m": round(agl, 2), "t_s": wp["t_s"],

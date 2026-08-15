@@ -28,6 +28,19 @@ import numpy as np
 from common import DATA, fail, log
 
 import fuel_state
+from simulate_capture import sample_footprint
+
+
+def sample_position(frame, src_rgb, src_thermal, bounds):
+    """Rebuild a frame's view straight from the source rasters."""
+    fb = frame["bounds_osgb"]
+    e = (fb["east_min"] + fb["east_max"]) / 2.0
+    n = (fb["north_min"] + fb["north_max"]) / 2.0
+    w = fb["east_max"] - fb["east_min"]
+    h = fb["north_max"] - fb["north_min"]
+    rgb = sample_footprint(src_rgb, bounds, e, n, w, h, 256, 192)
+    tc = sample_footprint(src_thermal, bounds, e, n, w, h, 256, 192)
+    return rgb, tc
 
 CAPTURE = os.path.join(DATA, "capture")
 TEX_DIR = os.path.join(DATA, "unreal", "terrain", "textures")
@@ -50,20 +63,48 @@ def main() -> None:
     tex = json.load(open(os.path.join(TEX_DIR, "textures.json")))
     src_rgb = np.asarray(Image.open(os.path.join(TEX_DIR, tex["albedo_png"])
                                     ).convert("RGB"))
+    _traw = np.asarray(Image.open(os.path.join(TEX_DIR, tex["thermal_png"])
+                                  ).convert("L")).astype(np.float32)
+    src_thermal = enc["min_c"] + (_traw / 255.0) * (enc["max_c"] - enc["min_c"])
     bounds = tex["bounds_osgb"]
 
     results = []
     truth_err = []
 
+    # Coverage must be a UNION, not a sum. At thermal along-track spacing the
+    # RGB frames overlap heavily, so adding 370 footprints of 170 x 127 m gives
+    # 8 km2 over ground that is only a fraction of that. The union is
+    # accumulated as the sortie proceeds so the ops view can show real
+    # cumulative coverage.
+    from shapely.geometry import box
+    from shapely.ops import unary_union
+    covered = None
+    pending = []
+
     for wf, tf in zip(wide["frames"], thermal["frames"]):
-        rgb = np.asarray(Image.open(os.path.join(CAPTURE, "wide", wf["file"])
-                                    ).convert("RGB"))
-        traw = np.asarray(Image.open(os.path.join(CAPTURE, "thermal", tf["file"])
-                                     ).convert("L")).astype(np.float32)
-        tc = enc["min_c"] + (traw / 255.0) * (enc["max_c"] - enc["min_c"])
+        if wf.get("file"):
+            rgb = np.asarray(Image.open(os.path.join(CAPTURE, "wide", wf["file"])
+                                        ).convert("RGB"))
+            traw = np.asarray(Image.open(os.path.join(CAPTURE, "thermal", tf["file"])
+                                         ).convert("L")).astype(np.float32)
+            tc = enc["min_c"] + (traw / 255.0) * (enc["max_c"] - enc["min_c"])
+        else:
+            # No image written for this position; sample the same footprint
+            # from the source rasters so every position is still analysed.
+            rgb, tc = sample_position(wf, src_rgb, src_thermal, bounds)
 
         assessment = fuel_state.assess(rgb, tc)
         cured = assessment["rgb"]["cured_fraction"]
+
+        fb = wf["bounds_osgb"]
+        pending.append(box(fb["east_min"], fb["north_min"],
+                           fb["east_max"], fb["north_max"]))
+        if len(pending) >= 25:
+            covered = unary_union(pending + ([covered] if covered else []))
+            pending = []
+        running = (unary_union(pending + ([covered] if covered else []))
+                   if pending else covered)
+        covered_km2 = (running.area / 1e6) if running is not None else 0.0
 
         # Ground truth over the same footprint, straight from the source
         # raster. The frame is a resample of this, so a correct pipeline
@@ -97,6 +138,9 @@ def main() -> None:
             "thermal_excess_c": assessment["thermal"]["excess_c"],
             "thermal_mean_c": assessment["thermal"]["mean_c"],
             "fuel_state": assessment["fuel_state"]["score"],
+            "image_saved": bool(wf.get("file")),
+            "file": wf.get("file"),
+            "covered_km2": round(covered_km2, 4),
         })
 
     cured_vals = [r["cured_fraction"] for r in results if r["cured_fraction"] is not None]
@@ -178,6 +222,12 @@ def main() -> None:
     }
     with open(os.path.join(DATA, "fuel_observed.geojson"), "w") as fh:
         json.dump(out, fh, indent=1)
+    total_cov = results[-1]["covered_km2"] if results else 0.0
+    log("cumulative UNION coverage: %.3f km2 = %.1f%% of one 2 km cell"
+        % (total_cov, 100 * total_cov / 4.0))
+    naive = sum(r["footprint_m"][0] * r["footprint_m"][1] for r in results) / 1e6
+    log("(naive sum of footprints would claim %.2f km2 -- %.1fx too much, "
+        "because frames overlap)" % (naive, naive / max(total_cov, 1e-9)))
     log("wrote data/fuel_observed.geojson")
 
 
