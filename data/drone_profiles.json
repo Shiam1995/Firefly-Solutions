@@ -1,0 +1,79 @@
+{
+  "airframe": {
+    "model": "DJI Matrice 350 RTK",
+    "max_flight_time_min": 55.0,
+    "max_flight_time_conditions": "approximately 8 m/s without payloads in a windless environment until the battery level reached 0%",
+    "max_horizontal_speed_ms": 23.0,
+    "max_payload_kg": 2.7,
+    "max_payload_per_gimbal_g": 960,
+    "max_wind_resistance_ms": 12.0,
+    "link_km_fcc": 20.0,
+    "link_km_ce": 8.0,
+    "operating_temp_c": [
+      -20,
+      50
+    ],
+    "ip_rating": "IP55",
+    "source": "https://enterprise.dji.com/matrice-350-rtk/specs"
+  },
+  "assumptions": {
+    "cruise_speed_ms": 15.0,
+    "cruise_speed_note": "below the 23 m/s maximum: max speed is not a sustainable cruise, especially loaded",
+    "battery_reserve_frac": 0.2,
+    "battery_reserve_note": "never plan to 0%; 20% reserve on landing",
+    "payload_kg": 1.5,
+    "payload_note": "thermal/RGB gimbal plus carried material",
+    "payload_penalty_per_kg": 0.12,
+    "payload_penalty_note": "fraction of endurance lost per kg carried; an estimate, not a published figure",
+    "headwind_ms": 6.0,
+    "headwind_note": "half the 12 m/s tolerance -- UK uplands are windy and the return leg is the one that must not fail",
+    "launch_delay_min": 2.0,
+    "launch_delay_note": "detection to airborne, the drone analogue of turnout",
+    "time_on_scene_min": 5.0,
+    "time_on_scene_note": "loiter to actually image the area before returning",
+    "regulatory_link": "CE",
+    "regulatory_note": "UK follows CE limits, so the control link is 8 km, not the 20 km FCC figure. Flying beyond visual line of sight also needs CAA permission, which this assumes is in place."
+  },
+  "endurance": {
+    "headline_min": 55.0,
+    "after_reserve_min": 44.0,
+    "after_payload_min": 36.1,
+    "usable_min": 36.1,
+    "payload_loss_frac": 0.18,
+    "effective_cruise_ms": 12.6,
+    "wind_speed_loss_frac": 0.16
+  },
+  "profiles": [
+    {
+      "standard_min": 5.0,
+      "radius_km": 2.27,
+      "binding_limit": "time_to_scene",
+      "limits_km": {
+        "time_to_scene": 2.27,
+        "endurance": 11.76,
+        "control_link": 8.0
+      }
+    },
+    {
+      "standard_min": 10.0,
+      "radius_km": 6.05,
+      "binding_limit": "time_to_scene",
+      "limits_km": {
+        "time_to_scene": 6.05,
+        "endurance": 11.76,
+        "control_link": 8.0
+      }
+    },
+    {
+      "standard_min": 15.0,
+      "radius_km": 8.0,
+      "binding_limit": "control_link",
+      "limits_km": {
+        "time_to_scene": 9.83,
+        "endurance": 11.76,
+        "control_link": 8.0
+      }
+    }
+  ],
+  "note": "radius_km is the minimum of three limits. Where binding_limit is control_link the airframe could fly further but cannot be commanded further under CE rules, so extra endurance buys nothing without BVLOS approval and a different link."
+}

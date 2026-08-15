@@ -53,8 +53,12 @@
     <p class="note">Click the map to drop a hub. Drones fly straight, so coverage is a plain radius.</p>
     <div class="row">
       <label for="radius">Radius</label>
-      <input type="range" id="radius" min="5" max="50" step="1" value="20">
-      <output id="radius-out">20 km</output>
+      <input type="range" id="radius" min="1" max="50" step="0.25" value="8">
+      <output id="radius-out">8 km</output>
+    </div>
+    <p class="note" id="drone-note"></p>
+    <div class="row buttons">
+      <button id="use-modelled" class="ghost">Reset to modelled reach</button>
     </div>
     <div class="row buttons">
       <button id="suggest">Suggest 5 hubs</button>

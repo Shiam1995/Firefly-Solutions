@@ -24,12 +24,13 @@ var state = {
   gapIndex: null,
   band: '15min',
   hubs: [],
-  radiusKm: 20,
+  radiusKm: 8,
   years: [],
   yearLayers: {},
   activeYear: null,
   isoLayers: {},
   firms: null,
+  drone: null,
   loading: 0,
   gapMissing: false
 };
@@ -452,6 +453,60 @@ function suggestHubs(count) {
   }
 }
 
+// ------------------------------------------------------------- drone reach
+
+/* The hub radius used to be an arbitrary number of kilometres, unrelated to
+ * the response standard the rest of the map argues in. It now comes from
+ * data/drone_profiles.json, which derives it from published airframe specs and
+ * three limits: time to scene, endurance, and the control link. Under CE rules
+ * (which is what the UK follows) the link caps at 8 km, and at a 15 minute
+ * standard that is the binding limit -- the airframe could fly further but
+ * cannot be commanded further. The slider still overrides, so you can ask
+ * "what if BVLOS and a better link", but the default is now defensible. */
+var LIMIT_LABEL = {
+  time_to_scene: 'time to scene',
+  endurance: 'endurance (out, loiter, back)',
+  control_link: 'control link — CE 8 km, not the 20 km FCC figure'
+};
+
+function modelledRadius() {
+  if (!state.drone) { return null; }
+  var want = parseFloat(state.band);
+  var match = null;
+  state.drone.profiles.forEach(function (p) {
+    if (Math.abs(p.standard_min - want) < 0.01) { match = p; }
+  });
+  return match;
+}
+
+function applyModelledRadius() {
+  var p = modelledRadius();
+  var note = document.getElementById('drone-note');
+  if (!p) { if (note) { note.textContent = ''; } return; }
+
+  var slider = document.getElementById('radius');
+  slider.value = String(p.radius_km);
+  setRadius(p.radius_km);
+
+  var a = state.drone.airframe;
+  note.innerHTML =
+    '<b>' + p.radius_km.toFixed(2) + ' km</b> at a ' + p.standard_min +
+    ' min standard, limited by <b>' + LIMIT_LABEL[p.binding_limit] + '</b>. ' +
+    'Time to scene ' + p.limits_km.time_to_scene.toFixed(2) + ' km · endurance ' +
+    p.limits_km.endurance.toFixed(2) + ' km · link ' +
+    p.limits_km.control_link.toFixed(2) + ' km. ' +
+    '<span class="hint">' + a.model + ', ' +
+    state.drone.endurance.usable_min + ' min usable of ' +
+    a.max_flight_time_min + ' min headline</span>';
+}
+
+function loadDrone() {
+  return getJSON('drone_profiles.json').then(function (payload) {
+    state.drone = payload;
+    applyModelledRadius();
+  }).catch(function () { /* optional */ });
+}
+
 // --------------------------------------------------------- response context
 
 /* An isochrone models drive time only. Real arrival also costs call handling
@@ -526,6 +581,7 @@ function init() {
     button.addEventListener('click', function () {
       showBand(button.dataset.band);
       loadResponseNote();
+      applyModelledRadius();
     });
   });
 
@@ -552,14 +608,25 @@ function init() {
   });
 
   var radius = document.getElementById('radius');
-  radius.addEventListener('input', function () { setRadius(Number(radius.value)); });
+  radius.addEventListener('input', function () {
+    setRadius(Number(radius.value));
+    var p = modelledRadius();
+    if (p && Math.abs(p.radius_km - Number(radius.value)) > 0.01) {
+      document.getElementById('drone-note').innerHTML =
+        '<b>Manual override.</b> The modelled reach at a ' + p.standard_min +
+        ' min standard is ' + p.radius_km.toFixed(2) + ' km, limited by ' +
+        LIMIT_LABEL[p.binding_limit] + '.';
+    }
+  });
 
   document.getElementById('suggest').addEventListener('click', function () {
     suggestHubs(5);
   });
   document.getElementById('clear-hubs').addEventListener('click', clearHubs);
+  document.getElementById('use-modelled').addEventListener('click', applyModelledRadius);
 
   loadResponseNote();
+  loadDrone();
 }
 
 document.addEventListener('DOMContentLoaded', init);
