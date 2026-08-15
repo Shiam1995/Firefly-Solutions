@@ -1,4 +1,4 @@
-# Firefly Survey
+# Firefly Solutions
 <img width="3597" height="1680" alt="firefly-solutions-logo" src="https://github.com/user-attachments/assets/9a4c833b-3104-406b-aae8-5e170b091449" />
 
 **Fire risk is rising. Response can't keep up. We're closing that gap with drones.**
