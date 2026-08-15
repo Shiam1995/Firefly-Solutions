@@ -73,6 +73,56 @@ Three ways to look at it — **Squares** (the grid, crisp and countable), **Smoo
 numbers as a soft surface), and **Just the map** (the real geography, no overlay) — plus a
 station layer shaded by crewing type. Click any square for its numbers.
 
+## Drone hub modelling — `drones.json` + `areas.json`
+
+Two data files answer: *if I put a hub here and fly daily, what would it take and
+what would it cost to give the land firefighters cannot reach quickly a look from the air?*
+
+**`web/data/drones.json`** — 8 platforms, from a £13.5k multirotor to the Windracers ULTRA.
+Every figure is tagged: `src` is published with its source, `assumed` is a modelling
+assumption stated in the open. Prices for the **Elistair Orion 2, senseFly eBee X and
+Windracers ULTRA are not published** — those use flagged estimates, and every derived cost
+inherits that flag.
+
+**`web/data/areas.json`** — 354 UK local authority districts. Per district: how much land is
+beyond 15 minutes, beyond a full-time crew, and then per platform the fleet and cost to give
+that gap daily aerial cover, under two rule regimes (`vlos_today` and `bvlos_2027`).
+
+### The finding that matters
+
+Sizing was run two ways, and the gap between them is the story:
+
+| | What it does | North Yorkshire (5,845 km² gap) |
+|---|---|---|
+| **Sweep** | photographs every square metre daily | 123 eBee VISION · £5.6M · £2.34M/yr |
+| **Watch** | keeps the gap under observation from altitude | **9 eBee VISION · £411k · £209k/yr** |
+
+Detecting a fire is *watching*, not mapping — a smoke column is visible tens of kilometres
+away. Sizing for map-grade sweep coverage overstates the cost by **10–20×** and makes the
+whole idea look unaffordable. Read `sweep` as the upper bound; `watch` is the real answer.
+
+Cheapest daily cover of the gap, worst districts (BVLOS scenario):
+
+| District | Gap | Platform | Aircraft | Buy | Run / year |
+|---|---|---|---|---|---|
+| Highland | 24,526 km² | eBee VISION | 35 | £1.60M | £679k |
+| Argyll and Bute | 6,449 km² | eBee VISION | 10 | £457k | £217k |
+| North Yorkshire | 5,845 km² | Windracers ULTRA | 3 | ~£1.20M | £201k |
+| Dumfries and Galloway | 5,247 km² | eBee VISION | 8 | £366k | £157k |
+| Powys | 4,187 km² | eBee VISION | 6 | £274k | £141k |
+
+For scale: the Lancashire FRS / Windracers wildfire trial alone was a £5.86M Innovate UK
+grant. Watching Powys every day costs less per year than a single fire appliance.
+
+### What the model does not do
+
+- Assumes the gap is covered **every day, all year**. Fire risk is seasonal, so a real
+  programme would fly hard in summer and barely at all in winter — annual cost would be lower.
+- No terrain, wind or airspace restrictions. Highland sorties would be slower than modelled.
+- **No BVLOS permission exists today** for routine wide-area patrol. `vlos_today` is what the
+  rules currently allow (2 operators per hub); `bvlos_2027` is the CAP3182 target state
+  (1 operator per 4 aircraft) — and that ratio, not the airframe price, is what moves the cost.
+
 ## Artefact 1 — Regional gap map
 
 - **126 real fire stations** (MHCLG, as at Sept 2025), 50 of them Dorset & Wiltshire's
@@ -173,6 +223,8 @@ python3 10_uk_land.py       # ONS country boundaries = UK land mask
 python3 11_uk_stations.py   # 1,950 UK stations: official England + OSM elsewhere
 python3 12_uk_isochrones.py # national isochrone batch (~45 min, cached + resumable)
 python3 13_uk_grid.py       # ~5 km national gap grid, both gap types
+python3 14_areas.py         # aggregate the grid to local authority districts
+python3 15_drones.py        # platform catalogue + per-area fleet sizing and cost
 node verify.mjs             # headless check of every number above
 ```
 
