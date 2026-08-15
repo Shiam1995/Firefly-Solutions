@@ -9,6 +9,7 @@ open data for one regional slice of England — **Dorset & Wiltshire FRS and its
 |---|---|
 | **UK gap overview** | [`web/gaps.html`](web/gaps.html) — the whole country, two kinds of gap, squares or map |
 | **Regional deep-dive** | [`web/index.html`](web/index.html) — wildfire risk vs fire cover in detail, with live drone-hub placement |
+| **Fleet & costs** | [`web/fleet.html`](web/fleet.html) — every district ranked by gap, with the fleet and cost to cover it, live by platform and rule regime |
 | **Drone scan** | [`web/drone_scan_prototype.html`](web/drone_scan_prototype.html) — a patrol drone sweeping Wareham Forest: scan → detect → compare → flag |
 
 ---
@@ -17,13 +18,17 @@ open data for one regional slice of England — **Dorset & Wiltshire FRS and its
 
 **Nationally — 1,950 fire stations, every one routed on the real road network:**
 
-| | No station within 15 min | |
-|---|---|---|
-| **United Kingdom** | **62 %** of land | 150,442 km² |
-| Scotland | 85 % | 66,369 km² |
-| Wales | 70 % | 14,396 km² |
-| Northern Ireland | 50 % | 7,142 km² |
-| England | 48 % | 62,535 km² |
+| | No station within 15 min | | No cover at all |
+|---|---|---|---|
+| **United Kingdom** | **62.1 %** of land | 150,195 km² | 101,225 km² |
+| Scotland | 85.5 % | 66,210 km² | 57,525 km² |
+| Wales | 69.7 % | 14,376 km² | 9,775 km² |
+| Northern Ireland | 50.2 % | 7,130 km² | 4,525 km² |
+| England | 48.3 % | 62,479 km² | 29,400 km² |
+
+Across **354** local authority districts, **93** have more than half their land outside
+15-minute cover, **18** are over 75 %, and **3** — Highland, Argyll and Bute, and
+Na h-Eileanan Siar — are over 90 %.
 
 Only **3.3 %** of UK land is within a 5-minute drive of a fire station. And in England,
 where crewing is published, **90 % of the land has no wholetime or mixed-crewed station
@@ -101,6 +106,11 @@ Detecting a fire is *watching*, not mapping — a smoke column is visible tens o
 away. Sizing for map-grade sweep coverage overstates the cost by **10–20×** and makes the
 whole idea look unaffordable. Read `sweep` as the upper bound; `watch` is the real answer.
 
+Picking the cheapest platform for every district and adding them up, watching the **entire
+150,195 km² national gap** every day takes **554 aircraft for £118M over three years** under
+today's VLOS rules, or **504 aircraft for £76M** under the CAP3182 2027 BVLOS regime. The
+saving is the crewing ratio, not the airframes.
+
 Cheapest daily cover of the gap, worst districts (BVLOS scenario):
 
 | District | Gap | Platform | Aircraft | Buy | Run / year |
@@ -122,6 +132,24 @@ grant. Watching Powys every day costs less per year than a single fire appliance
 - **No BVLOS permission exists today** for routine wide-area patrol. `vlos_today` is what the
   rules currently allow (2 operators per hub); `bvlos_2027` is the CAP3182 target state
   (1 operator per 4 aircraft) — and that ratio, not the airframe price, is what moves the cost.
+
+## The fleet view — `web/fleet.html`
+
+All 354 districts, ranked by the land they cannot reach in fifteen minutes, with the fleet
+and cost to give that land daily aerial cover. Four controls, all recomputing live:
+
+- **Watch / Sweep** — observation from altitude, or map-grade coverage of every square metre
+- **VLOS today / BVLOS 2027** — the two crewing regimes, which is what actually moves the cost
+- **Fleet** — cheapest platform per district, or force one platform across the country
+- **Min gap** — drag it up to drop the cities out and leave the rural districts that need this
+
+At 50 % it lands on the **93 districts** that are more than half unreachable: 127,034 km² of
+gap, **241 aircraft, £30.1M over three years** under the 2027 regime — 85 % of the national
+gap for a quarter of the national cost.
+
+Every figure is read straight from `areas.json`, the same file the gap map draws from, so the
+sizing here cannot drift from the map. Platforms with no watch figure (eBee X, Trinity Pro,
+WingtraOne) say so rather than showing a number, and estimated prices stay flagged with ≈.
 
 ## Artefact 1 — Regional gap map
 
@@ -198,6 +226,7 @@ They solved *suppression*. Firefly Survey goes at the two layers their approach 
 ```bash
 cd web && python3 -m http.server 8830
 # UK gap overview   http://localhost:8830/gaps.html
+# fleet & costs     http://localhost:8830/fleet.html
 # regional map      http://localhost:8830/
 # drone prototype   http://localhost:8830/drone_scan_prototype.html
 ```
