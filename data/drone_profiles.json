@@ -1,4 +1,45 @@
 {
+  "sensors": {
+    "thermal": {
+      "name": "H20T thermal",
+      "width_px": 640,
+      "height_px": 512,
+      "dfov_deg": 40.6,
+      "note": "uncooled VOx microbolometer, 30 Hz, R-JPEG with embedded temperatures"
+    },
+    "wide": {
+      "name": "H20T wide",
+      "width_px": 4000,
+      "height_px": 3000,
+      "dfov_deg": 82.9,
+      "note": "12 MP 1/2.3in CMOS, 24 mm equivalent"
+    }
+  },
+  "sensor_source": "https://enterprise.dji.com/zenmuse-h20-series/specs",
+  "legal_ceiling_m": 120.0,
+  "footprints": {
+    "thermal": {
+      "sensor": "H20T thermal",
+      "altitude_m": 120.0,
+      "hfov_deg": 32.22,
+      "swath_m": 69.32,
+      "along_track_m": 55.46,
+      "gsd_cm": 10.83,
+      "coverage_rate_km2_per_h": 3.144,
+      "area_per_sortie_km2": 1.513
+    },
+    "wide": {
+      "sensor": "H20T wide",
+      "altitude_m": 120.0,
+      "hfov_deg": 70.49,
+      "swath_m": 169.57,
+      "along_track_m": 127.18,
+      "gsd_cm": 4.24,
+      "coverage_rate_km2_per_h": 7.692,
+      "area_per_sortie_km2": 3.702
+    }
+  },
+  "binding_sensor": "thermal",
   "airframe": {
     "model": "DJI Matrice 350 RTK",
     "max_flight_time_min": 55.0,

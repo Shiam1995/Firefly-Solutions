@@ -1,0 +1,158 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -1.941149,
+      53.514912,
+      607.3
+     ],
+     [
+      -1.910989,
+      53.514894,
+      597.1
+     ],
+     [
+      -1.910988,
+      53.515393,
+      617.8
+     ],
+     [
+      -1.941149,
+      53.515411,
+      608.5
+     ],
+     [
+      -1.941148,
+      53.515909,
+      612.1
+     ],
+     [
+      -1.910987,
+      53.51589,
+      626.1
+     ],
+     [
+      -1.910985,
+      53.516389,
+      627.1
+     ],
+     [
+      -1.941147,
+      53.516408,
+      614.9
+     ],
+     [
+      -1.941147,
+      53.516907,
+      617.8
+     ],
+     [
+      -1.910984,
+      53.516888,
+      628.2
+     ],
+     [
+      -1.910983,
+      53.517386,
+      627.2
+     ],
+     [
+      -1.941146,
+      53.517405,
+      619.8
+     ],
+     [
+      -1.941145,
+      53.517904,
+      620.6
+     ],
+     [
+      -1.910982,
+      53.517885,
+      622.4
+     ],
+     [
+      -1.910981,
+      53.518383,
+      618.0
+     ],
+     [
+      -1.941145,
+      53.518402,
+      619.5
+     ],
+     [
+      -1.941144,
+      53.5189,
+      620.9
+     ],
+     [
+      -1.91098,
+      53.518882,
+      614.5
+     ],
+     [
+      -1.910979,
+      53.51938,
+      612.5
+     ],
+     [
+      -1.941143,
+      53.519398,
+      619.6
+     ]
+    ]
+   },
+   "properties": {
+    "kind": "survey_route",
+    "sensor": "H20T thermal",
+    "agl_m": 120.0,
+    "strips": 10,
+    "sortie_min": 34.9,
+    "covered_km2": 1.386,
+    "truncated_by_endurance": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -1.9562,
+     53.541635
+    ]
+   },
+   "properties": {
+    "kind": "hub",
+    "ground_m": 393.7
+   }
+  }
+ ],
+ "provenance": {
+  "route": "computed by patrol_planner.py",
+  "airframe": "DJI Matrice 350 RTK",
+  "sensor": {
+   "sensor": "H20T thermal",
+   "altitude_m": 120.0,
+   "hfov_deg": 32.22,
+   "swath_m": 69.32,
+   "along_track_m": 55.46,
+   "gsd_cm": 10.83
+  },
+  "endurance": {
+   "headline_min": 55.0,
+   "after_reserve_min": 44.0,
+   "after_payload_min": 36.1,
+   "usable_min": 36.1,
+   "payload_loss_frac": 0.18,
+   "effective_cruise_ms": 12.6,
+   "wind_speed_loss_frac": 0.16
+  },
+  "terrain": "EA LIDAR Composite DTM 1m, altitudes are AGL over sampled ground elevation"
+ }
+}

@@ -107,6 +107,57 @@ ASSUMPTIONS = {
 }
 
 
+# Payload sensors: DJI Zenmuse H20T, the thermal-capable gimbal for this
+# airframe. https://enterprise.dji.com/zenmuse-h20-series/specs
+#
+# The thermal sensor is the constraint nobody expects. Its 40.6 deg diagonal
+# FOV against the wide camera's 82.9 deg means the thermal swath is less than
+# half the RGB swath, so any survey that must produce thermal coverage flies to
+# the thermal footprint and takes roughly 2.5x as long as an RGB-only pass.
+SENSORS = {
+    "thermal": {
+        "name": "H20T thermal",
+        "width_px": 640, "height_px": 512, "dfov_deg": 40.6,
+        "note": "uncooled VOx microbolometer, 30 Hz, R-JPEG with embedded "
+                "temperatures",
+    },
+    "wide": {
+        "name": "H20T wide",
+        "width_px": 4000, "height_px": 3000, "dfov_deg": 82.9,
+        "note": "12 MP 1/2.3in CMOS, 24 mm equivalent",
+    },
+}
+SENSOR_SOURCE = "https://enterprise.dji.com/zenmuse-h20-series/specs"
+
+# UK CAA open-category ceiling is 120 m (400 ft) above the surface.
+LEGAL_CEILING_M = 120.0
+
+
+def sensor_footprint(sensor: dict, altitude_m: float) -> dict:
+    """Ground swath and sample distance for a sensor at a given altitude.
+
+    Only the diagonal FOV is published, so the horizontal FOV is recovered from
+    the sensor aspect ratio: tan(h/2) = tan(d/2) * width / diagonal_px.
+    """
+    import math
+    w, h = sensor["width_px"], sensor["height_px"]
+    diag_px = math.hypot(w, h)
+    half_d = math.radians(sensor["dfov_deg"]) / 2.0
+    tan_half_h = math.tan(half_d) * (w / diag_px)
+    tan_half_v = math.tan(half_d) * (h / diag_px)
+
+    swath_m = 2.0 * altitude_m * tan_half_h
+    along_m = 2.0 * altitude_m * tan_half_v
+    return {
+        "sensor": sensor["name"],
+        "altitude_m": altitude_m,
+        "hfov_deg": round(math.degrees(math.atan(tan_half_h)) * 2, 2),
+        "swath_m": round(swath_m, 2),
+        "along_track_m": round(along_m, 2),
+        "gsd_cm": round(100.0 * swath_m / w, 2),
+    }
+
+
 def usable_endurance_min(a=AIRFRAME, s=ASSUMPTIONS) -> dict:
     """Headline endurance derated for reserve, payload and wind, step by step."""
     headline = a["max_flight_time_min"]
@@ -189,7 +240,34 @@ def main() -> None:
                result["limits_km"]["endurance"],
                result["limits_km"]["control_link"]))
 
+    # Sensor footprints and the survey rate they imply.
+    end = usable_endurance_min()
+    cruise = end["effective_cruise_ms"]
+    footprints = {}
+    for key, spec in SENSORS.items():
+        fp = sensor_footprint(spec, LEGAL_CEILING_M)
+        rate_m2_s = fp["swath_m"] * cruise
+        # Turns at the end of each lawnmower leg cost time that covers nothing.
+        usable_s = end["usable_min"] * 60.0 * 0.8
+        fp["coverage_rate_km2_per_h"] = round(rate_m2_s * 3600 / 1e6, 3)
+        fp["area_per_sortie_km2"] = round(rate_m2_s * usable_s / 1e6, 3)
+        footprints[key] = fp
+        log("%-14s at %.0f m: swath %6.1f m, GSD %5.2f cm/px, "
+            "%.2f km2 per sortie"
+            % (spec["name"], LEGAL_CEILING_M, fp["swath_m"], fp["gsd_cm"],
+               fp["area_per_sortie_km2"]))
+
+    cell_km2 = 4.0
+    binding = min(footprints, key=lambda k: footprints[k]["area_per_sortie_km2"])
+    log("thermal-limited: %.2f sorties to survey one %.0f km2 gap cell"
+        % (cell_km2 / footprints[binding]["area_per_sortie_km2"], cell_km2))
+
     payload = {
+        "sensors": SENSORS,
+        "sensor_source": SENSOR_SOURCE,
+        "legal_ceiling_m": LEGAL_CEILING_M,
+        "footprints": footprints,
+        "binding_sensor": binding,
         "airframe": AIRFRAME,
         "assumptions": ASSUMPTIONS,
         "endurance": end,
