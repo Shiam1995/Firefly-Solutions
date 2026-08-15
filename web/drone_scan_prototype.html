@@ -1,0 +1,336 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Firefly Survey — Drone Scan Prototype</title>
+<style>
+  :root{--bg:#0d1117;--panel:#161b22;--line:#2a3038;--ink:#e6edf3;--dim:#8b949e;
+        --fire:#ff4d3d;--ok:#3fb950;--warn:#ffd166;--drone:#3ba7ff}
+  *{box-sizing:border-box}
+  html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);
+    font:14px/1.45 ui-sans-serif,-apple-system,"Segoe UI",Roboto,sans-serif}
+  #app{display:flex;height:100%}
+  #stage{flex:1;min-width:0;display:flex;flex-direction:column;padding:16px;gap:12px}
+  #canwrap{flex:1;min-height:0;position:relative;border:1px solid var(--line);border-radius:8px;
+    overflow:hidden;background:#07090c}
+  canvas{width:100%;height:100%;display:block;image-rendering:pixelated}
+  #side{width:330px;flex:none;background:var(--panel);border-left:1px solid var(--line);
+    display:flex;flex-direction:column;overflow-y:auto}
+  header{padding:14px 16px;border-bottom:1px solid var(--line)}
+  h1{margin:0;font-size:16px} h1 span{color:var(--fire)}
+  .tag{margin-top:4px;color:var(--dim);font-size:12px}
+  section{padding:12px 16px;border-bottom:1px solid var(--line)}
+  h2{margin:0 0 8px;font-size:11px;text-transform:uppercase;letter-spacing:.9px;color:var(--dim);font-weight:600}
+  .views{display:flex;gap:6px}
+  .views button{flex:1;padding:7px 4px;font-size:12px}
+  button{border:1px solid var(--line);border-radius:6px;background:#21262d;color:var(--ink);
+    cursor:pointer;font-family:inherit;font-size:13px;padding:8px}
+  button:hover{background:#2d333b}
+  button.on{background:var(--fire);border-color:var(--fire);color:#fff;font-weight:600}
+  .ctl{display:flex;gap:6px;margin-top:8px}
+  .ctl button{flex:1}
+  label.rng{display:block;margin-top:9px;font-size:12px;color:var(--dim)}
+  input[type=range]{width:100%;accent-color:var(--fire)}
+  .stat{display:flex;justify-content:space-between;padding:3px 0;font-size:13px}
+  .stat b{font-variant-numeric:tabular-nums}
+  #log{font:11.5px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;height:210px;overflow-y:auto;
+    background:#07090c;border:1px solid var(--line);border-radius:6px;padding:8px}
+  #log div{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .t-skip{color:#586069}.t-ok{color:var(--dim)}.t-flag{color:var(--fire);font-weight:600}
+  .t-sys{color:var(--drone)}
+  .legend{display:flex;flex-wrap:wrap;gap:8px;font-size:11px;color:var(--dim);margin-top:8px}
+  .legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:4px;vertical-align:-1px}
+  .note{color:var(--dim);font-size:11.5px;line-height:1.45}
+  .banner{background:#2b2412;border:1px solid #5c4a1e;color:#e8d5a3;border-radius:6px;
+    padding:8px 10px;font-size:11.5px;line-height:1.45}
+  a{color:var(--fire)}
+</style>
+</head>
+<body>
+<div id="app">
+  <div id="stage">
+    <div id="canwrap"><canvas id="c"></canvas></div>
+    <div class="note" id="statusline">Loading scene…</div>
+  </div>
+  <aside id="side">
+    <header>
+      <h1>Firefly <span>Survey</span> — drone scan</h1>
+      <div class="tag" id="place">—</div>
+    </header>
+
+    <section>
+      <h2>View</h2>
+      <div class="views">
+        <button data-v="w1" class="on">Week 1</button>
+        <button data-v="w3">Week 3</button>
+        <button data-v="d">Δ Change</button>
+      </div>
+      <div class="legend" id="legend"></div>
+    </section>
+
+    <section>
+      <h2>Patrol</h2>
+      <div class="ctl">
+        <button id="play">Pause</button>
+        <button id="restart">Restart</button>
+      </div>
+      <label class="rng">Speed <span id="spdv"></span><input type="range" id="spd" min="1" max="30" value="10"></label>
+      <label class="rng">Flag threshold — NDVI drop &gt; <span id="thv"></span>
+        <input type="range" id="th" min="5" max="40" value="18"></label>
+    </section>
+
+    <section>
+      <h2>Scan state</h2>
+      <div class="stat"><span>Cells scanned</span><b id="s-scan">0</b></div>
+      <div class="stat"><span>Auto-skipped (urban/water)</span><b id="s-skip">0</b></div>
+      <div class="stat"><span>Detections</span><b id="s-det">0</b></div>
+      <div class="stat"><span style="color:var(--fire)">Risk flags raised</span><b id="s-flag" style="color:var(--fire)">0</b></div>
+    </section>
+
+    <section>
+      <h2>Scan log</h2>
+      <div id="log"></div>
+    </section>
+
+    <section>
+      <div class="banner"><b>NDVI here is synthetic.</b> Land cover, water and built-up
+        areas are real (OSM + ONS) for this window. Wiring in real Sentinel-2 NDVI for two
+        dates is Job 1 in the spec — it needs a Copernicus Data Space account, so it is not
+        in this prototype. This file's job is to pin down the loop
+        <b>scan → detect → compare → flag</b> that the Unreal/AirSim build replicates with
+        real rasters and real YOLO inference.</div>
+    </section>
+    <section style="border:0">
+      <div class="note">Detection boxes are a stand-in for YOLOv8 output: the Unreal build
+        streams AirSim camera frames to a Python process running the real model.
+        <br><br><a href="index.html">← back to the gap map</a></div>
+    </section>
+  </aside>
+</div>
+
+<script>
+const $ = (id) => document.getElementById(id);
+const cv = $("c"), ctx = cv.getContext("2d");
+
+/* Deterministic PRNG so every run of the demo is identical - nothing worse than
+   a stat that changes between rehearsal and stage. */
+function rng(seed) {
+  let s = seed >>> 0;
+  return () => (s = (s * 1664525 + 1013904223) >>> 0) / 4294967296;
+}
+
+const CLASSES = {
+  veg:   [["tree canopy", .93], ["scrub", .88], ["heath vegetation", .9], ["dry grass", .86]],
+  bare:  [["bare earth", .84], ["track", .79], ["cleared ground", .81]],
+  urban: [["building", .95], ["vehicle", .87], ["road surface", .9]],
+  water: [["standing water", .94], ["wetland", .82]],
+};
+
+let scene, cells, W, H, path = [], idx = 0, playing = true, view = "w1";
+let stats = { scan: 0, skip: 0, det: 0, flag: 0 };
+let acc = 0, lastT = 0;
+
+function ndvi(c, r) {
+  // Week 1: healthy-ish. Week 3: two dry weeks later.
+  let w1, drop;
+  if (c.k === "water") { w1 = -0.15 + r() * 0.05; drop = 0.01 * r(); }
+  else if (c.k === "urban") { w1 = 0.10 + r() * 0.08; drop = 0.02 * r(); }
+  else if (c.k === "bare") { w1 = 0.22 + r() * 0.12; drop = 0.03 + 0.05 * r(); }
+  else { w1 = 0.52 + 0.30 * c.w + r() * 0.08; drop = 0.04 + 0.07 * r(); }
+  return { w1, w3: w1 - drop, drop };
+}
+
+function build(sc) {
+  scene = sc; W = sc.nx; H = sc.ny;
+  const r = rng(20260815);
+  cells = sc.cells.map((c) => ({ ...c, ...ndvi(c, r), scanned: false, flagged: false, det: null }));
+
+  // Two drying anomalies seeded in the highest-fuel heath - the thing the system
+  // is supposed to catch two weeks before it becomes an incident.
+  const veg = cells.filter((c) => c.k === "veg" && c.w > 0.55);
+  const pick = [veg[Math.floor(veg.length * 0.22)], veg[Math.floor(veg.length * 0.68)]].filter(Boolean);
+  for (const p of pick) {
+    for (const c of cells) {
+      const d = Math.hypot(c.x - p.x, c.y - p.y);
+      if (d <= 2.2 && c.k === "veg") {
+        const extra = 0.30 * (1 - d / 2.6);
+        c.w3 -= extra; c.drop += extra;
+      }
+    }
+  }
+
+  // Boustrophedon patrol path.
+  path = [];
+  for (let y = 0; y < H; y++) {
+    const xs = [...Array(W).keys()];
+    if (y % 2) xs.reverse();
+    for (const x of xs) path.push(y * W + x);
+  }
+  idx = 0; stats = { scan: 0, skip: 0, det: 0, flag: 0 };
+  $("log").innerHTML = "";
+  log("sys", `patrol armed — ${W}×${H} cells @ ${sc.cell_m} m, boustrophedon`);
+  $("place").textContent = `${sc.place} · ${(W * sc.cell_m / 1000).toFixed(1)} × ${(H * sc.cell_m / 1000).toFixed(1)} km`;
+}
+
+function log(kind, msg) {
+  const el = document.createElement("div");
+  el.className = "t-" + kind;
+  el.textContent = msg;
+  const box = $("log");
+  box.appendChild(el);
+  while (box.childNodes.length > 300) box.removeChild(box.firstChild);
+  box.scrollTop = box.scrollHeight;
+}
+
+function cellColor(c) {
+  if (view === "d") {
+    const t = Math.min(c.drop / 0.4, 1);
+    if (c.k === "water" || c.k === "urban") return "#1b2029";
+    return `rgb(${Math.round(30 + 225 * t)},${Math.round(70 + 60 * (1 - t))},${Math.round(60 * (1 - t))})`;
+  }
+  const v = view === "w1" ? c.w1 : c.w3;
+  if (c.k === "water") return "#16324a";
+  if (c.k === "urban") return "#3a3f4a";
+  const t = Math.max(0, Math.min(v / 0.85, 1));
+  return `rgb(${Math.round(120 - 80 * t)},${Math.round(60 + 130 * t)},${Math.round(40 + 30 * t)})`;
+}
+
+function draw() {
+  const cw = cv.width / W, ch = cv.height / H;
+  ctx.clearRect(0, 0, cv.width, cv.height);
+  for (const c of cells) {
+    ctx.fillStyle = cellColor(c);
+    ctx.fillRect(c.x * cw, (H - 1 - c.y) * ch, cw + 1, ch + 1);
+  }
+  // scanned veil + flags
+  for (const c of cells) {
+    const X = c.x * cw, Y = (H - 1 - c.y) * ch;
+    if (!c.scanned) { ctx.fillStyle = "rgba(5,8,12,.55)"; ctx.fillRect(X, Y, cw + 1, ch + 1); }
+    if (c.flagged) {
+      ctx.strokeStyle = "#ff4d3d"; ctx.lineWidth = 2;
+      ctx.strokeRect(X + 1.5, Y + 1.5, cw - 3, ch - 3);
+      ctx.fillStyle = "rgba(255,77,61,.22)"; ctx.fillRect(X, Y, cw, ch);
+    }
+  }
+  // current detection box
+  const cur = cells[path[idx]];
+  if (cur) {
+    const X = cur.x * cw, Y = (H - 1 - cur.y) * ch;
+    if (cur.det) {
+      ctx.strokeStyle = "#3ba7ff"; ctx.lineWidth = 1.5;
+      ctx.setLineDash([4, 3]);
+      ctx.strokeRect(X + cw * .12, Y + ch * .12, cw * .76, ch * .76);
+      ctx.setLineDash([]);
+      ctx.font = "600 10px ui-monospace,monospace";
+      const label = `${cur.det.cls} ${cur.det.conf.toFixed(2)}`;
+      const tw = ctx.measureText(label).width + 6;
+      ctx.fillStyle = "#3ba7ff";
+      ctx.fillRect(X + cw * .12, Y + ch * .12 - 12, tw, 12);
+      ctx.fillStyle = "#04121f";
+      ctx.fillText(label, X + cw * .12 + 3, Y + ch * .12 - 3);
+    }
+    // drone marker
+    ctx.fillStyle = "#3ba7ff";
+    ctx.beginPath(); ctx.arc(X + cw / 2, Y + ch / 2, Math.min(cw, ch) * .22, 0, 7); ctx.fill();
+    ctx.strokeStyle = "rgba(59,167,255,.55)"; ctx.lineWidth = 1;
+    ctx.beginPath(); ctx.arc(X + cw / 2, Y + ch / 2, Math.min(cw, ch) * .9, 0, 7); ctx.stroke();
+  }
+}
+
+function step() {
+  if (idx >= path.length) {
+    playing = false; $("play").textContent = "Play";
+    log("sys", `patrol complete — ${stats.flag} risk flag(s) raised for review`);
+    $("statusline").textContent = `Patrol complete. ${stats.flag} cell(s) flagged for follow-up.`;
+    return;
+  }
+  const c = cells[path[idx]];
+  c.scanned = true;
+  const th = +$("th").value / 100;
+  const tag = `[${String(c.x).padStart(2, "0")},${String(c.y).padStart(2, "0")}]`;
+
+  if (c.k === "urban" || c.k === "water") {
+    stats.skip++;
+    c.det = null;
+    log("skip", `${tag} skip — ${c.k} (excluded from risk scoring)`);
+  } else {
+    const pool = CLASSES[c.k];
+    const pickR = rng(c.x * 7919 + c.y * 104729 + 13);
+    const [cls, base] = pool[Math.floor(pickR() * pool.length)];
+    const conf = Math.min(0.99, base + (pickR() - 0.5) * 0.1);
+    c.det = { cls, conf };
+    stats.scan++; stats.det++;
+    if (c.drop > th) {
+      c.flagged = true; stats.flag++;
+      log("flag", `${tag} FLAG — NDVI ${c.w1.toFixed(2)}→${c.w3.toFixed(2)} (Δ-${c.drop.toFixed(2)}) · ${cls} ${conf.toFixed(2)}`);
+    } else {
+      log("ok", `${tag} ${cls} ${conf.toFixed(2)} · Δ-${c.drop.toFixed(2)}`);
+    }
+  }
+  idx++;
+  $("s-scan").textContent = stats.scan;
+  $("s-skip").textContent = stats.skip;
+  $("s-det").textContent = stats.det;
+  $("s-flag").textContent = stats.flag;
+  $("statusline").textContent =
+    `Cell ${idx}/${path.length} · ${((idx / path.length) * 100).toFixed(0)}% of window swept` +
+    (stats.flag ? ` · ${stats.flag} flag(s)` : "");
+}
+
+function loop(t) {
+  if (!lastT) lastT = t;
+  const dt = t - lastT; lastT = t;
+  if (playing) {
+    acc += dt * (+$("spd").value / 10);
+    while (acc > 60 && idx < path.length) { acc -= 60; step(); }
+  }
+  draw();
+  requestAnimationFrame(loop);
+}
+
+function resize() {
+  const w = $("canwrap");
+  const dpr = Math.min(devicePixelRatio || 1, 2);
+  cv.width = Math.max(1, Math.round(w.clientWidth * dpr));
+  cv.height = Math.max(1, Math.round(w.clientHeight * dpr));
+}
+
+function legend() {
+  const items = view === "d"
+    ? [["#1e4640", "no change"], ["#8a7a28", "drying"], ["#ff4d3d", "sharp NDVI drop"], ["#1b2029", "excluded"]]
+    : [["#16324a", "water"], ["#3a3f4a", "built-up"], ["#4a8c46", "healthy veg"], ["#78503c", "dry / bare"]];
+  $("legend").innerHTML = items.map(([c, l]) => `<span><i style="background:${c}"></i>${l}</span>`).join("");
+}
+
+document.querySelectorAll(".views button").forEach((b) => {
+  b.onclick = () => {
+    document.querySelectorAll(".views button").forEach((x) => x.classList.remove("on"));
+    b.classList.add("on"); view = b.dataset.v; legend();
+  };
+});
+$("play").onclick = () => { playing = !playing; $("play").textContent = playing ? "Pause" : "Play"; };
+$("restart").onclick = () => { build(scene); playing = true; $("play").textContent = "Pause"; };
+$("spd").oninput = () => ($("spdv").textContent = `${$("spd").value}×`);
+$("th").oninput = () => ($("thv").textContent = (+$("th").value / 100).toFixed(2));
+addEventListener("resize", resize);
+
+(async () => {
+  resize();
+  $("spdv").textContent = `${$("spd").value}×`;
+  $("thv").textContent = (+$("th").value / 100).toFixed(2);
+  legend();
+  try {
+    const sc = await fetch("data/scene.json").then((r) => {
+      if (!r.ok) throw new Error("scene.json " + r.status);
+      return r.json();
+    });
+    build(sc);
+    requestAnimationFrame(loop);
+  } catch (e) {
+    $("statusline").textContent = "Failed to load scene.json — run scripts/08_scene.py. (" + e.message + ")";
+  }
+})();
+</script>
+</body>
+</html>

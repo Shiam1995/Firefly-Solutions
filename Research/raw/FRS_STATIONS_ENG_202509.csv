@@ -1,0 +1,1387 @@
+"FRSNM","FRSCD","STNNM","STNTYPE","STNADDR","STNPC","EASTING","NORTHING","LAT","LNG"
+"Avon","E31000001","Avonmouth","Wholetime","Nova Way, Avonmouth, Bristol","BS11 9DJ",351719,178596,51.504200,-2.696960
+"Avon","E31000001","Bath","Mixed","Cleveland Bridge Bath","BA2 6PU",375404,165596,51.388900,-2.354810
+"Avon","E31000001","Bedminster","Wholetime","61 Hartcliffe Way, Bristol","BS3 5RN",358127,169984,51.427200,-2.603620
+"Avon","E31000001","Blagdon","On-call","Station Road Blagdon Bristol","BS40 7RL",350099,159197,51.329700,-2.717600
+"Avon","E31000001","Chew Magna","On-call","Tunbridge Road Chew Magna","BS40 8SX",357670,162877,51.363400,-2.609470
+"Avon","E31000001","Clevedon","On-call","Old Street Clevedon","BS21 6BY",341063,171260,51.437300,-2.849330
+"Avon","E31000001","Hicks Gate","Wholetime","Durley Hill Keynsham Bristol","BS31 2AF",364204,163634,51.424400,-2.516140
+"Avon","E31000001","Kingswood","Wholetime","Tenniscourt Road Kingswood Bristol","BS15 4LB",366249,174046,51.464400,-2.487260
+"Avon","E31000001","Nailsea","On-call","Pound Lane Nailsea Bristol","BS48 2NN",347006,171331,51.438500,-2.763820
+"Avon","E31000001","Patchway","Wholetime","Rodway Road Patchway Bristol","BS34 5PE",360127,181553,51.531500,-2.576240
+"Avon","E31000001","Paulton","On-call","Farrington Road Paulton Bristol","BS39 7LW",364859,156501,51.306500,-2.505490
+"Avon","E31000001","Pill","On-call","Westward Drive Pill Bristol","BS20 0JS",352672,175665,51.477900,-2.682890
+"Avon","E31000001","Portishead","On-call","Station Road Portishead Bristol","BS20 7BZ",346769,176656,51.486300,-2.768080
+"Avon","E31000001","Radstock","On-call","Wells Road Radstock","BA3 3SG",368252,154577,51.289400,-2.456700
+"Avon","E31000001","Southmead","Wholetime","Southmead Road Westbury-On-Trym Bristol","BS10 5DR",358277,177371,51.493600,-2.602380
+"Avon","E31000001","Temple","Wholetime","Temple Back Bristol","BS1 6EU",359307,172862,51.453100,-2.586890
+"Avon","E31000001","Thornbury","On-call","Gloucester Road Thornbury","BS35 1JH",364205,190800,51.614800,-2.518390
+"Avon","E31000001","Weston-Super-Mare","Mixed","Milton Avenue Weston-Super-Mare","BS23 3JS",333127,161595,51.349400,-2.961590
+"Avon","E31000001","Winscombe","On-call","Sandford Road Winscombe Bristol","BS25 1JA",341957,157869,51.316900,-2.834250
+"Avon","E31000001","Yate","Mixed","Station Road Yate","BS37 4AL",371379,182578,51.541400,-2.414090
+"Avon","E31000001","Yatton","On-call","17 Rock Road Yatton","BS49 5JE",343405,165243,51.383300,-2.814590
+"Bedfordshire","E31000002","Ampthill","On-call","Oliver Street, Ampthill, Bedfordshire.","MK45 2SA",503571,237545,52.026660,-0.491847
+"Bedfordshire","E31000002","Bedford","Wholetime","Barkers Lane, Bedford.","MK41 9LN",506662,249506,52.133571,-0.443077
+"Bedfordshire","E31000002","Biggleswade","On-call","Chestnut Avenue, Biggleswade.","SG18 0LL",519353,244720,52.087970,-0.259424
+"Bedfordshire","E31000002","Dunstable","Wholetime","1 Brewers Hill Rd, Dunstable.","LU6 1AA",500924,222521,51.893510,-0.532830
+"Bedfordshire","E31000002","Harrold","On-call","37 Odell Rd, Harrold, Bedford","MK43 7DH",495515,257191,52.204679,-0.603720
+"Bedfordshire","E31000002","Kempston","Mixed","Southfields Rd, Kempston, Bedford","MK42 7NR",504158,247363,52.114510,-0.480341
+"Bedfordshire","E31000002","Leighton Buzzard","Mixed","Lake St, Leighton Buzzard.","LU7 1RT",492231,224916,51.915146,-0.660466
+"Bedfordshire","E31000002","Luton","Wholetime","32 Studley Rd, Luton.","LU3 1BB",508667,222247,51.888198,-0.422435
+"Bedfordshire","E31000002","Potton","On-call","Bury Hill, Potton.","SG19 2RS",522536,249021,52.125925,-0.211446
+"Bedfordshire","E31000002","Sandy","On-call","Ivel Road, Sandy.","SG19 1AX",517490,248961,52.126480,-0.285141
+"Bedfordshire","E31000002","Shefford","On-call","12 Ivel Rd, Shefford.","SG17 5JU",514544,238991,52.037500,-0.331500
+"Bedfordshire","E31000002","Stopsley","Wholetime","Stopsley Way, Luton.","LU2 9AD",510459,223683,51.900752,-0.395948
+"Bedfordshire","E31000002","Toddington","On-call","Dunstable Rd, Toddington, Dunstable.","LU5 6DS",500843,228229,51.943432,-0.534330
+"Bedfordshire","E31000002","Woburn","On-call","38 George St, Woburn.","MK17 9PY",494987,232825,51.985771,-0.618226
+"Berkshire","E31000003","Ascot","On-call","Station Hill, Ascot ","SL5 7HF",492263,168698,51.409855,-0.674837
+"Berkshire","E31000003","Bracknell","Wholetime","Downshire Way, Bracknell ","RG12 7AA",486535,168843,51.412061,-0.757210
+"Berkshire","E31000003","Caversham Road","Wholetime","Caversham Road, Reading","RG1 8AA",471203,173954,51.460102,-0.976512
+"Berkshire","E31000003","Crowthorne","On-call","High Street, Crowthorne ","RG45 7AH",484025,163769,51.366778,-0.794363
+"Berkshire","E31000003","Hungerford","On-call","Church Street, Hungerford ","RG17 0JG",433653,168563,51.415092,-1.517490
+"Berkshire","E31000003","Lambourn","On-call","Newbury Street, Lambourn, Hungerford ","RG17 8YT",432973,178653,51.505916,-1.526301
+"Berkshire","E31000003","Langley","Wholetime","London Road, Langley","SL3 7HS",499775,178873,51.500017,-0.563955
+"Berkshire","E31000003","Maidenhead","Mixed","Maidenhead ","SL6 8PG",489256,181499,51.525308,-0.714878
+"Berkshire","E31000003","Mortimer","On-call","West End Road, Mortimer, Reading","RG7 3TE",465203,164579,51.376547,-1.064511
+"Berkshire","E31000003","Newbury","Wholetime","Hawthorn Road, Newbury ","RG14 1LD",447516,167806,51.407287,-1.318248
+"Berkshire","E31000003","Slough","Wholetime","Tuns Lane, Slough","SL1 2XA",496425,180092,51.511547,-0.611970
+"Berkshire","E31000003","Theale","Wholetime","Wigmore Lane, Theale","RG7 5HH",463226,170606,51.430788,-1.091435
+"Berkshire","E31000003","Whitley Wood","Wholetime","Whitley Wood Road, Reading","RG2 8FS",471799,168982,51.415239,-0.969101
+"Berkshire","E31000003","Windsor Tinkers Lane","Wholetime","Tinkers Lane, Windsor ","SL4 4LS",493611,176285,51.477742,-0.653302
+"Berkshire","E31000003","Wokingham","Wholetime","Easthampstead Road, Wokingham ","RG40 2EH",481454,168558,51.410399,-0.829911
+"Berkshire","E31000003","Wokingham Road","Wholetime","Wokingham Road, Reading ","RG5 1JU",474301,172062,51.442686,-0.932325
+"Buckinghamshire","E31000004","Amersham","Mixed","60 Woodside Rd, Amersham.","HP6 6AN",496841,198535,51.677289,-0.600834
+"Buckinghamshire","E31000004","Aylesbury","Mixed","Stocklake, Garside Way, Aylesbury.","HP20 1BD",483255,214219,51.820507,-0.793870
+"Buckinghamshire","E31000004","Beaconsfield","Mixed","2 Skelton Close, Holtspur, Beaconsfield.","HP9 1EA",492279,189880,51.600123,-0.669047
+"Buckinghamshire","E31000004","Brill","On-call","35 Temple Street, Brill, Aylesbury.","HP18 9SU",465541,214062,51.821420,-1.050511
+"Buckinghamshire","E31000004","Broughton (Buckinghamshire)","Mixed","H6 Childs Way, Milton Keynes.","MK10 9AP",488653,239562,52.047440,-0.708443
+"Buckinghamshire","E31000004","Buckingham","Mixed","Bourton Road, Buckingham.","MK18 1BE",470222,233604,51.996415,-0.978648
+"Buckinghamshire","E31000004","Chesham","On-call","Bellingdon Road, Chesham.","HP5 2NN",495811,202424,51.712431,-0.614659
+"Buckinghamshire","E31000004","Gerrards Cross","Wholetime","Oxford Road, Gerrards Cross.","SL9 7AL",501621,187229,51.574788,-0.535004
+"Buckinghamshire","E31000004","Great Missenden","On-call","High Street, Great Missenden.","HP16 0BB",489594,201092,51.701501,-0.704857
+"Buckinghamshire","E31000004","Haddenham","On-call","Stanbridge Road, Haddenham.","HP17 8JF",474581,208975,51.774535,-0.920759
+"Buckinghamshire","E31000004","High Wycombe","Mixed","46 St Mary Street, High Wycombe.","HP11 2HE",486556,192832,51.627637,-0.750881
+"Buckinghamshire","E31000004","Marlow","On-call","Parkway, Marlow.","SL7 1RA",486169,187583,51.580778,-0.758228
+"Buckinghamshire","E31000004","Newport Pagnell","Wholetime","Wolverton Road, Newport Pagnell.","MK16 8EL",487174,243721,52.084978,-0.729105
+"Buckinghamshire","E31000004","Olney","On-call","East Street, Olney.","MK46 4DH",489023,251754,52.156861,-0.700162
+"Buckinghamshire","E31000004","Princes Risborough","On-call","New Road, Princes Risborough.","HP27 0BS",480994,203322,51.722853,-0.828900
+"Buckinghamshire","E31000004","Stokenchurch","On-call","Wycombe Road, Stokenchurch, High Wycombe.","HP14 3RQ",476252,196134,51.658883,-0.899076
+"Buckinghamshire","E31000004","Waddesdon","On-call","65 High Street, Waddesdon, Aylesbury.","HP18 0JB",474360,216884,51.845577,-0.921965
+"Buckinghamshire","E31000004","West Ashland","Mixed","Blue-Light Hub, 3 Thornbury, West Ashland.","MK6 4BB",486845,235793,52.013686,-0.735989
+"Buckinghamshire","E31000004","Winslow","On-call","51 High Street, Winslow.","MK18 3HD",476975,227779,51.943206,-0.881655
+"Cambridgeshire","E31000005","Burwell","On-call","Reach Road, Burwell","CB25 0GH",558575,265761,52.267397,0.321549
+"Cambridgeshire","E31000005","Cambourne","On-call","Back Lane, Great Cambourne","CB23 6FY",532310,259740,52.219600,-0.065190
+"Cambridgeshire","E31000005","Cambridge","Wholetime","Parkside, Cambridge","CB1 1JF",545717,258221,52.202961,0.130888
+"Cambridgeshire","E31000005","Chatteris","On-call","Station Street, Chatteris","PE16 6NA",539215,285990,52.454130,0.047298
+"Cambridgeshire","E31000005","Cottenham","On-call","High Street, Cottenham","CB24 8RX",545058,267887,52.289975,0.125399
+"Cambridgeshire","E31000005","Dogsthorpe","Wholetime","Dogsthorpe Road, Peterborough","PE1 3RE",519229,301109,52.594654,-0.241272
+"Cambridgeshire","E31000005","Ely","Mixed","Egremont Street, Ely","CB6 1AE",553820,280636,52.402121,0.259594
+"Cambridgeshire","E31000005","Gamlingay","On-call","Stocks Lane, Gamlingay","SG19 3JP",523981,252226,52.154403,-0.189181
+"Cambridgeshire","E31000005","Huntingdon","Mixed","7 Percy Road, Huntingdon","PE29 6SZ  ",524242,271879,52.346378,-0.192622
+"Cambridgeshire","E31000005","Kimbolton","On-call","Thrapston Road, Kimbolton","PE28 0HW",509781,267980,52.298984,-0.391541
+"Cambridgeshire","E31000005","Linton","On-call","Balsham Road, Linton","CB21 4JT",556588,246844,52.097779,0.284594
+"Cambridgeshire","E31000005","Littleport","On-call","Ponts Hill, Littleport","CB6 1PZ",556747,287053,52.458934,0.305588
+"Cambridgeshire","E31000005","Manea","On-call","Westfield Road, Manea","PE15 0LN",547309,289100,52.479948,0.167694
+"Cambridgeshire","E31000005","March","On-call","Wisbech Road, March","PE15 8ED",539686,298651,52.553593,0.081295
+"Cambridgeshire","E31000005","Peterborough Volunteer","On-call","Bourges Boulevard, Peterborough","PE1 2AF",518686,299092,52.576702,-0.249975
+"Cambridgeshire","E31000005","Ramsey","On-call","Great Whyte, Ramsey","PE26 1HS",528489,285440,52.451813,-0.110663
+"Cambridgeshire","E31000005","Sawston","On-call","Mill Lane, Sawston","CB22 3HY",548184,249349,52.122597,0.163091
+"Cambridgeshire","E31000005","Sawtry","On-call","Green End Road, Sawtry","PE28 5UX",546719,283505,52.437064,-0.284450
+"Cambridgeshire","E31000005","Soham","On-call","Fountain Lane, Soham","CB7 5ED",559147,273265,52.334388,0.334333
+"Cambridgeshire","E31000005","St Ives (Cambridgeshire)","On-call","Ramsey Road, St. Ives","PE27 5RA",531140,271740,52.328089,-0.077034
+"Cambridgeshire","E31000005","St Neots","Mixed","Huntingdon Street, St. Neots","PE19 1DU",518678,260724,52.231932,-0.263683
+"Cambridgeshire","E31000005","Stanground","Wholetime","Belle Vue, Stanground, Peterborough","PE2 8RA",520266,296406,52.552220,-0.227644
+"Cambridgeshire","E31000005","Sutton (Cambridgeshire)","On-call","Mepal Road, Sutton","CB6 2PZ",544650,279383,52.393362,0.124366
+"Cambridgeshire","E31000005","Thorney","On-call","Tank Yard, Station Road, Thorney","PE6 0QE",528281,304567,52.623718,-0.106341
+"Cambridgeshire","E31000005","Whittlesey","On-call","Cemetery Road, Whittlesey","PE7 1RU",527278,297236,52.558085,-0.123965
+"Cambridgeshire","E31000005","Wisbech","Mixed","Churchill Road, Wisbech","PE13 2DN",546730,308910,52.658065,0.167936
+"Cambridgeshire","E31000005","Yaxley","On-call","Main Street, Yaxley","PE7 3LB",518094,291581,52.511765,-0.261280
+"Cheshire","E31000006","Alsager","On-call","Brookhouse Road, Alsager","ST7 2PA",379693,355370,53.095083,-2.304343
+"Cheshire","E31000006","Audlem","On-call","Shropshire Street, Audlem","CW3 0AG",365911,343592,52.988570,-2.509255
+"Cheshire","E31000006","Birchwood","Mixed","Ordnance Avenue, Birchwood, Warrington","WA3 6QS",365110,391578,53.419840,-2.526449
+"Cheshire","E31000006","Bollington","On-call","Albert Road, Bollington","SK10 5HS",392383,377594,53.295248,-2.115738
+"Cheshire","E31000006","Chester","Wholetime","St. Anne Street, Chester","CH1 2HP",340642,366925,53.196077,-2.889954
+"Cheshire","E31000006","Congleton","Mixed","West Street, Congleton","CW12 1LE",385324,363096,53.164779,-2.220970
+"Cheshire","E31000006","Crewe","Wholetime","Crewe Road, Crewe","CW1 6DS",371280,354929,53.090793,-2.430293
+"Cheshire","E31000006","Ellesmere Port","Wholetime","Wellington Road, Ellesmere Port","CH65 0EZ",339973,375792,53.275696,-2.901640
+"Cheshire","E31000006","Frodsham","On-call","Ship Street, Frodsham","WA6 7NW",351715,378086,53.297516,-2.725921
+"Cheshire","E31000006","Holmes Chapel","On-call","London Road, Holmes Chapel","CW4 7AP",376267,367210,53.201430,-2.356744
+"Cheshire","E31000006","Knutsford","Mixed","Mobberley Road, Knutsford","WA16 8EX",376076,379127,53.308538,-2.360504
+"Cheshire","E31000006","Lymm","Wholetime","Poplars Park, Cliff Lane, Lymm, Warrington","WA13 0TD",366643,384941,53.359862,-2.502509
+"Cheshire","E31000006","Macclesfield","Mixed","Chester Road, Macclesfield","SK11 8PT",390715,373558,53.258942,-2.140644
+"Cheshire","E31000006","Malpas","On-call","Chester Road, Malpas","SY14 8PY",348754,347473,53.022084,-2.765431
+"Cheshire","E31000006","Middlewich","On-call","Civic Way, Middlewich","CW10 9BX",370383,366049,53.190697,-2.444718
+"Cheshire","E31000006","Nantwich","On-call","Beam Street, Nantwich","CW5 5LZ",365412,352551,53.069068,-2.517652
+"Cheshire","E31000006","Northwich","Mixed","Braddon Close, Northwich","CW9 8HQ",365816,371733,53.241513,-2.513678
+"Cheshire","E31000006","Penketh","Wholetime","Widnes Road, Penketh, Warrington","WA5 2UW",355047,386922,53.376711,-2.678068
+"Cheshire","E31000006","Powey Lane","Wholetime","Powey Lane, Mollington","CH1 6LH",337097,372307,53.244002,-2.942079
+"Cheshire","E31000006","Poynton","On-call","School Lane, Poynton","SK12 1AX",392542,383535,53.348652,-2.113495
+"Cheshire","E31000006","Runcorn","Wholetime","Heath Road, Runcorn","WA7 4XL",351430,381634,53.329379,-2.730742
+"Cheshire","E31000006","Sandbach","On-call","The Common, Sandbach","CW11 1FJ",375981,361027,53.145840,-2.360559
+"Cheshire","E31000006","Stockton Heath","Mixed","Ackers Road, Stockton Heath","WA4 2BJ",362425,386652,53.375379,-2.566259
+"Cheshire","E31000006","Tarporley","On-call","Birch Heath Road, Tarporley","CW6 9UR",355381,362032,53.153541,-2.668669
+"Cheshire","E31000006","Warrington","Wholetime","Winwick Road, Warrington","WA2 8HH",360622,389514,53.400971,-2.593717
+"Cheshire","E31000006","Widnes","Wholetime","Lacey Street, Widnes","WA8 7SH",351439,385076,53.360316,-2.731136
+"Cheshire","E31000006","Wilmslow","Mixed","Altrincham Road, Wilmslow","SK9 5ND",384086,381110,53.326666,-2.240394
+"Cheshire","E31000006","Winsford","Mixed","Sadler Road, Winsford","CW7 2BN",364889,366406,53.193571,-2.526980
+"Cleveland","E31000007","Billingham","Wholetime","Seaton Carew Road, Port Clarence","TS2 1TP",450648,523456,54.603805,-1.217133
+"Cleveland","E31000007","Coulby Newham","Wholetime","Bickley Way, Coulby Newham, Middlesbrough","TS8 9NW",450880,514863,54.526271,-1.215310
+"Cleveland","E31000007","Grangetown","Wholetime","Slip Road Church Lane/Trunk Road","TS6 9AA",454743,520086,54.572838,-1.154660
+"Cleveland","E31000007","Guisborough","On-call","Park Lane, Guisborough","TS14 6NT",460925,516095,54.536297,-1.059794
+"Cleveland","E31000007","Hartlepool","Wholetime","Stockton Street, Hartlepool","TS24 7QY",450987,532149,54.681824,-1.210716
+"Cleveland","E31000007","Headland","On-call","Durham Street, Hartlepool","TS24 0HQ",452375,534208,54.700353,-1.188632
+"Cleveland","E31000007","Loftus","On-call","Coronation Road, Loftus","TS13 4SW",471702,518446,54.556078,-0.892944
+"Cleveland","E31000007","Middlesbrough","Wholetime","Park Road South, Middlesbrough","TS5 6LG",449764,518865,54.562775,-1.231899
+"Cleveland","E31000007","Redcar","Mixed","Trunk Road, Redcar","TS10 5BW",458998,524513,54.612528,-1.088139
+"Cleveland","E31000007","Saltburn","On-call","Leven Street, Saltburn","TS12 1JY",466408,521166,54.581256,-0.974018
+"Cleveland","E31000007","Skelton","On-call","High Street, Skelton","TS12 2ED",465778,518845,54.560771,-0.984321
+"Cleveland","E31000007","Stockton","Mixed","South Road, Norton, Stockton","TS20 2SU",444877,521465,54.586567,-1.306903
+"Cleveland","E31000007","Thornaby","Wholetime","Master Road, Thornaby","TS17 9BS",445739,516265,54.539492,-1.294315
+"Cleveland","E31000007","Yarm","On-call","Thirsk Road, Yarm","TS15 9LJ",442335,511879,54.500535,-1.347503
+"Cornwall","E31000008","Bodmin","Mixed","Berrycombe Road, Bodmin","PL31 2NS",206762,67330,50.473863,-4.724659
+"Cornwall","E31000008","Bude","On-call","The Wharf, Bude","EX23 8LG",220642,106290,50.828199,-4.547793
+"Cornwall","E31000008","Callington","On-call","South Hill Road, Callington","PL17 7LG",235952,70293,50.509388,-4.314975
+"Cornwall","E31000008","Delabole","On-call","Pengelly, Delabole","PL33 9AN",207277,83771,50.621702,-4.726625
+"Cornwall","E31000008","Falmouth","Mixed","Trescobeas Road, Falmouth","TR11 2LQ",179244,33128,50.157006,-5.091898
+"Cornwall","E31000008","Fowey","On-call","Rawlings Lane, Fowey","PL23 1DT",21248,51999,50.337998,-4.636299
+"Cornwall","E31000008","Hayle","On-call","Commercial Road, Hayle","TR27 4DE",156420,37865,50.190587,-5.413820
+"Cornwall","E31000008","Helston","On-call","Redruth Road, Helston","TR13 8GZ",166389,28598,50.111405,-5.268788
+"Cornwall","E31000008","Launceston","On-call","Hurdon Road, Launceston","PL15 9LR",233406,83204,50.624678,-4.356633
+"Cornwall","E31000008","Liskeard","Mixed","Greenbank Road, Liskeard","PL14 3DW",225242,64890,50.457744,-4.463351
+"Cornwall","E31000008","Looe","On-call","Church Street, West Looe, Looe","PL13 2EX",225349,53214,50.352868,-4.456412
+"Cornwall","E31000008","Lostwithiel","On-call","Pleyber Christ Way, Lostwithiel","PL22 0HA",210476,59917,50.408482,-4.668629
+"Cornwall","E31000008","Mevagissey","On-call","Valley Road, Mevagissey","PL26 6SB",201162,45158,50.272830,-4.791760
+"Cornwall","E31000008","Mullion","On-call","Lender Lane, Mullion","TR12 7HS",167766,19341,50.028824,-5.243943
+"Cornwall","E31000008","Newquay","Mixed","Tregunnel Hill, Newquay","TR7 1QT",180712,61188,50.409540,-5.087654
+"Cornwall","E31000008","Padstow","On-call","Link Road, Padstow","PL28 8DT",191696,75187,50.539266,-4.941082
+"Cornwall","E31000008","Penzance","Wholetime","St Clare, Penzance","TR18 3DX",146574,30805,50.123038,-5.546771
+"Cornwall","E31000008","Perranporth","On-call","Station Road, Perranporth","TR6 0DD",175954,54243,50.345381,-5.150374
+"Cornwall","E31000008","Polruan","On-call","Greenbank, Polruan","PL23 1QR",212845,50761,50.326987,-4.630771
+"Cornwall","E31000008","Saltash","On-call","Callington Road, Saltash","PL12 6EB",241826,59184,50.411177,-4.227504
+"Cornwall","E31000008","St Austell","Wholetime","Carlyon Road, St Austell","PL25 4LD",202220,52663,50.340601,-4.780863
+"Cornwall","E31000008","St Columb","On-call","Newquay Road, St Columb","TR9 6RW",191014,63281,50.432104,-4.943614
+"Cornwall","E31000008","St Dennis","On-call","Hendra Downs, St Dennis","PL26 8DX",195272,56971,50.376919,-4.880721
+"Cornwall","E31000008","St Ives (Cornwall)","On-call","Higher Stennack, St Ives","TR26 1BH",150771,39868,50.206224,-5.494192
+"Cornwall","E31000008","St Just","On-call","Market Street, St Just","TR19 7HU",136949,31374,50.124008,-5.681619
+"Cornwall","E31000008","St Keverne","On-call","Laddenvean, St Keverne","TR12 6QD",178787,21287,50.050498,-5.091427
+"Cornwall","E31000008","St Mawes","On-call","Polvarth Road, St Mawes","TR2 5AY",184972,33489,50.162355,-5.012030
+"Cornwall","E31000008","Tolvaddon","Mixed","Tolvaddon","TR14 0EQ",165774,41796,50.229698,-5.285263
+"Cornwall","E31000008","Torpoint","On-call","Antony Road, Torpoint","PL11 2JY",243339,55303,50.376706,-4.204608
+"Cornwall","E31000008","Truro","Mixed","Station Road, Truro","TR1 3HA",181577,44709,50.261875,-5.065949
+"Cornwall","E31000008","Wadebridge","On-call","Piggy Lane, Wadebridge","PL27 7AL",198794,72574,50.518282,-4.839634
+"Cumbria","E31000009","Alston","On-call","Front Street, Alston","CA9 3SQ",317973,546350,54.811275,-2.437590
+"Cumbria","E31000009","Ambleside","On-call","Rydal Road, Ambleside","LA22 9AY",337533,504726,54.434086,-2.964546
+"Cumbria","E31000009","Appleby","On-call","Holme Street, Appleby","CA16 6QU",368193,520240,54.576354,-2.493575
+"Cumbria","E31000009","Arnside","On-call","Silverdale Road, Arnside","LA5 0DZ",345868,478284,54.197448,-2.831309
+"Cumbria","E31000009","Aspatria","On-call","King Street, Aspatria","CA5 3ET",314416,541839,54.764117,-3.331561
+"Cumbria","E31000009","Barrow","Mixed","Phoenix Road, Barrow in Furness","LA14 2NS",319131,470533,54.124444,-3.239410
+"Cumbria","E31000009","Bootle","On-call","Station Road, Bootle","LA19 5UD",310690,488478,54.283291,-3.382285
+"Cumbria","E31000009","Brampton","On-call","Greenfield Lane, Brampton","CA8 1DB",352836,561456,54.945509,-2.737818
+"Cumbria","E31000009","Broughton (Cumbria)","On-call","Foxfield Road, Broughton In Furness","LA20 6HS",321290,487417,54.276385,-3.210158
+"Cumbria","E31000009","Carlisle East","Wholetime","Eastern Way, Carlisle","CA1 3RA",342073,554601,54.882744,-2.904375
+"Cumbria","E31000009","Carlisle West","Wholetime","Brookside, Carlisle","CA2 7GW",338235,555865,54.893510,-2.964020
+"Cumbria","E31000009","Cockermouth","On-call","Station Road, Cockermouth","CA13 9PR",311982,530337,54.660388,-3.365947
+"Cumbria","E31000009","Coniston","On-call","Yewdale Road, Coniston","LA21 8DU",330244,497705,54.370050,-3.075211
+"Cumbria","E31000009","Egremont","On-call","Chapel Street, Egremont","CA22 2DU",301209,510903,54.483802,-3.526394
+"Cumbria","E31000009","Frizington","On-call","Main Street, Frizington","CA26 3PE",303598,517564,54.544140,-3.491699
+"Cumbria","E31000009","Grange","On-call","Kents Bank Road, Grange over Sands","LA11 7DJ",340349,477237,54.187445,-2.915608
+"Cumbria","E31000009","Kendal","Mixed","Busher Walk, Kendal","LA9 4RH",351446,493287,54.332888,-2.747888
+"Cumbria","E31000009","Keswick","On-call","Penrith Road, Keswick","CA12 4PA",327267,523618,54.602529,-3.127508
+"Cumbria","E31000009","Kirkby Lonsdale","On-call","New Road, Kirkby Lonsdale","LA6 2AD",361016,478616,54.201814,-2.598414
+"Cumbria","E31000009","Kirkby Stephen","On-call","Christian Head, Kirkby Stephen","CA17 4HA",377334,508852,54.474526,-2.351259
+"Cumbria","E31000009","Lazonby","On-call","Banktop, Lazonby","CA10 1AJ",354679,539853,54.747395,-2.708220
+"Cumbria","E31000009","Longtown","On-call","Mary Street, Longtown","CA6 5UF",338274,568764,55.009597,-2.966647
+"Cumbria","E31000009","Maryport","On-call","Mealpot Road, Maryport","CA15 6NQ",303837,536233,54.711874,-3.494157
+"Cumbria","E31000009","Millom","On-call","Millom Road, Millom","LA18 4AY",317588,480330,54.212061,-3.265188
+"Cumbria","E31000009","Milnthorpe","On-call","Beetham Road, Milnthorpe","LA7 7QR",349684,481326,54.225193,-2.773258
+"Cumbria","E31000009","Patterdale","On-call","Patterdale","CA11 0PJ",339140,516169,54.537096,-2.942152
+"Cumbria","E31000009","Penrith","Mixed","Carleton Avenue, Penrith","CA10 2FA",352258,529053,54.654010,-2.741779
+"Cumbria","E31000009","Seascale","On-call","Gosforth Road, Seascale","CA20 1PR",303967,501077,54.396110,-3.480653
+"Cumbria","E31000009","Sedbergh","On-call","Long Lane, Sedbergh","LA10 5AL",366213,492133,54.323630,-2.520955
+"Cumbria","E31000009","Shap","On-call","Main Street, Shap","CA10 3NH",356227,515277,54.503909,-2.677471
+"Cumbria","E31000009","Silloth","On-call","Solway Street, Silloth","CA5 4EB",311182,553821,54.871347,-3.385914
+"Cumbria","E31000009","Staveley (Cumbria)","On-call","The Green, Staveley","LA8 9JF",347025,498395,54.378303,-2.817024
+"Cumbria","E31000009","Ulverston","Mixed","Thomas Way, Ulverston","LA12 7TW",328964,478193,54.194538,-3.090253
+"Cumbria","E31000009","Walney","On-call","Mill Lane, Walney, Barrow-in-Furness","LA14 3XX",318100,469328,54.113288,-3.254329
+"Cumbria","E31000009","Whitehaven","Mixed","Main Street, Hensingham, Whitehaven","CA28 6XD",299021,517228,54.540337,-3.562218
+"Cumbria","E31000009","Wigton","On-call","Station Road, Wigton","CA7 9BA",325451,548677,54.827341,-3.161988
+"Cumbria","E31000009","Windermere","On-call","Ellerthwaite Road, Windermere","LA23 2AH",341285,498093,54.374976,-2.905322
+"Cumbria","E31000009","Workington","Mixed","Moorclose Road, Workington","CA14 5BF",299992,526691,54.625315,-3.549828
+"Derbyshire","E31000010","Alfreton","Mixed","Turnpike Business Park, Alfreton","DE55 7AD",440699,354508,53.086424,-1.393563
+"Derbyshire","E31000010","Ascot Drive","Wholetime","Ascot Drive, Derby","DE248GZ",436813,333254,52.895638,-1.454223
+"Derbyshire","E31000010","Ashbourne","On-call","Park Road, Ashbourne","DE6 1FN",418253,346572,53.016142,-1.729382
+"Derbyshire","E31000010","Bakewell","On-call","Buxton Road, Bakewell","DE45 1DA",421611,368876,53.216532,-1.677837
+"Derbyshire","E31000010","Belper","On-call","Matlock Road, Belper","DE56 1BE",434696,348073,53.028879,-1.484087
+"Derbyshire","E31000010","Bolsover","On-call","High Street, Bolsover","S44 6HF",447311,370394,53.228498,-1.292738
+"Derbyshire","E31000010","Bradwell","On-call","Main Road, Bradwell","S33 9JG",417303,381482,53.329990,-1.741669
+"Derbyshire","E31000010","Buxton","Mixed","Staden Lane, Buxton, Derbyshire","SK17 9RZ",405776,372693,53.243054,-1.897205
+"Derbyshire","E31000010","Chapel-en-le-Frith","On-call","Thornbrook Road, Chapel-en-le-Frith, High Peak","SK23 0LX",406002,380677,53.322996,-1.911334
+"Derbyshire","E31000010","Chesterfield","Wholetime","Spire Walk Business Park, Braidwood Way, Chesterfield","S40 2WH",438255,373155,53.230452,-1.429148
+"Derbyshire","E31000010","Clay Cross","On-call","Market Street, Clay Cross, Chesterfield","S45 9JQ",439446,363487,53.167083,-1.411410
+"Derbyshire","E31000010","Clowne","On-call","Creswell Road, Clowne, Chesterfield","S43 4LS",449743,375910,53.277866,-1.255450
+"Derbyshire","E31000010","Crich","On-call","Sandy Lane, Crich, Matlock","DE4 5DE",434907,354034,53.082411,-1.480312
+"Derbyshire","E31000010","Dronfield","On-call","Hallowes Lane, Dronfield","S18 1ST",435678,377948,53.297293,-1.466158
+"Derbyshire","E31000010","Duffield","On-call","Derby Road, Duffield","DE56 4FQ",434980,341936,52.972797,-1.480301
+"Derbyshire","E31000010","Glossop","Mixed ","Whitfield Park, Glossop","SK13 8LG",403392,393157,53.435182,-1.950422
+"Derbyshire","E31000010","Hathersage","On-call","Oddfellows Road, Hatersage","S32 1DU",423147,381424,53.329265,-1.653896
+"Derbyshire","E31000010","Heanor","On-call","Ilkeston Road, Heanor","DE75 7DT",443733,346008,53.009523,-1.349586
+"Derbyshire","E31000010","Ilkeston","Mixed","Derby Road, Ilkeston","DE7 5EZ",446162,341371,52.967910,-1.314102
+"Derbyshire","E31000010","Kingsway","Wholetime","Kingsway, Derby","DE22 3LY",433138,335485,52.915742,-1.508640
+"Derbyshire","E31000010","Long Eaton","Mixed","Tamworth Road, Long Eaton","NG10 1BD",448854,333265,52.894657,-1.275198
+"Derbyshire","E31000010","Matlock","Mixed","Chesterfield Road, Matlock","DE4 3DQ",430380,360308,53.139118,-1.547316
+"Derbyshire","E31000010","Melbourne","On-call","Castle Street, Melbourne","DE73 8DY",438871,325320,52.824043,-1.424583
+"Derbyshire","E31000010","New Mills","On-call","Low Leighton Road, New Mills, High Peak","SK22 4JF",400912,385643,53.367622,-1.987735
+"Derbyshire","E31000010","Nottingham Road","Wholetime","Nottingham Road, Chaddesden, Derby","DE21 6FP",436635,337216,52.927053,-1.446862
+"Derbyshire","E31000010","Ripley","On-call","Derby Road, Ripley","DE5 3HR",439887,350081,53.046523,-1.406459
+"Derbyshire","E31000010","Shirebrook","On-call","Portland Road, Shirebrook, Mansfield","NG20 8ty",452949,367634,53.203187,-1.208777
+"Derbyshire","E31000010","Staveley (Derbyshire)","Mixed","Crompton Road, Staveley","S43 3PG",443546,374663,53.267206,-1.348565
+"Derbyshire","E31000010","Swadlincote","Mixed","Civic Way, Swadlincote","DE11 0AE",429934,319817,52.775125,-1.557707
+"Derbyshire","E31000010","Whaley Bridge","On-call","Beech Road, Whaley Bridge, High Peak","SK23 7HP",401168,381370,53.329197,-1.982768
+"Derbyshire","E31000010","Wirksworth","On-call","Harrison Drive, Wirksworth, Matlock","DE4 4FG",428717,354256,53.084810,-1.572699
+"Devon and Somerset","E31000011","Appledore","On-call","Myrtle Street, Appledore","EX39 1PH",246312,130299,51.051418,-4.194085
+"Devon and Somerset","E31000011","Ashburton","On-call","Eastern Road, Ashburton, Torquay","TQ13 7AP",276215,70376,50.520041,-3.747488
+"Devon and Somerset","E31000011","Axminster","On-call","Lyme Close, Axminster","EX13 5BB",329961,98193,50.779067,-2.994776
+"Devon and Somerset","E31000011","Bampton (Devon)","On-call","Barnhay, Bampton","EX16 9NB",295633,122102,50.988826,-3.488361
+"Devon and Somerset","E31000011","Barnstaple","Mixed","North Road, Pilton, Barnstaple","EX31 1PA",255795,133894,51.086185,-4.060319
+"Devon and Somerset","E31000011","Bere Alston","On-call","Station Road, Bere Alston, Plymouth","PL20 7EN",244464,66911,50.481321,-4.193615
+"Devon and Somerset","E31000011","Bideford","On-call","Old Town, Bideford","EX39 3BH",245039,126449,51.016482,-4.210585
+"Devon and Somerset","E31000011","Bovey Tracey","On-call","Marlborough Terrace, Bovey Tracey, Torquay","TQ13 9AL",281069,78227,50.591621,-3.681559
+"Devon and Somerset","E31000011","Braunton","On-call","Chaloners Road, Braunton","EX33 2ES",248768,137098,51.113165,-4.161918
+"Devon and Somerset","E31000011","Bridgwater","Mixed","Salmon Parade, Bridgwater","TA6 5JT",330288,136711,51.125420,-2.997527
+"Devon and Somerset","E31000011","Brixham","On-call","Bolton Street, Brixham","TQ5 9DJ",292423,55670,50.391042,-3.514718
+"Devon and Somerset","E31000011","Buckfastleigh","On-call","Bossell Road, Buckfastleigh, Torquay","TQ11 0DD",273648,66045,50.480562,-3.782214
+"Devon and Somerset","E31000011","Burnham On Sea","On-call","Willis Court, Burnham-on-Sea","TA8 1NQ",331010,148090,51.227812,-2.989399
+"Devon and Somerset","E31000011","Camels Head","Wholetime","Ferndale Road, Plymouth","PL2 2EL",245335,57499,50.396970,-4.177462
+"Devon and Somerset","E31000011","Castle Cary","On-call","Millbrook Gardens, Castle Cary","BA7 7EL",363982,132141,51.087445,-2.515630
+"Devon and Somerset","E31000011","Chagford","On-call","Turnlake Road, Chagford, Torquay","TQ13 8AZ",270301,87838,50.675712,-3.836970
+"Devon and Somerset","E31000011","Chard","On-call","Avishayes Road, Chard","TA20 1NZ",333003,108824,50.875013,-2.953582
+"Devon and Somerset","E31000011","Cheddar","On-call","The Hayes, Cheddar","BS27 3AW",345646,153441,51.277507,-2.780633
+"Devon and Somerset","E31000011","Chulmleigh","On-call","New Street, Chulmleigh","EX18 7BZ",268629,114198,50.912254,-3.870054
+"Devon and Somerset","E31000011","Clyst St George","On-call","The Knowle, Clyst St George, Exeter","EX3 0NW",298000,88751,50.689281,-3.446346
+"Devon and Somerset","E31000011","Colyton","On-call","South Street","EX24 6PS",324784,93809,50.739001,-3.067294
+"Devon and Somerset","E31000011","Combe Martin","On-call","High Street, Combe Martin","EX34 0EB",258595,146522,51.200363,-4.025331
+"Devon and Somerset","E31000011","Crediton","On-call","Charlotte Street, Crediton","EX17 3BJ",283775,100069,50.788504,-3.650224
+"Devon and Somerset","E31000011","Crewkerne","On-call","Blacknell Lane, Crewkerne","TA18 7HE",344714,109484,50.882189,-2.787255
+"Devon and Somerset","E31000011","Crownhill","Mixed","Crownhill Road, Plymouth","PL5 3AN",248376,58906,50.410407,-4.135276
+"Devon and Somerset","E31000011","Cullompton","On-call","Tiverton Road, Collumpton","EX15 1HS",301821,107323,50.857058,-3.396242
+"Devon and Somerset","E31000011","Dartmouth","On-call","College Way, Dartmouth, Torquay","TQ6 9NN",287423,51600,50.353516,-3.583810
+"Devon and Somerset","E31000011","Dawlish","On-call","Oak Hill, Dawlish","EX7 9QZ",295314,76429,50.578189,-3.479882
+"Devon and Somerset","E31000011","Dulverton","On-call","Kemps Way, Dulverton","TA22 9HL",291232,127886,51.040002,-3.552777
+"Devon and Somerset","E31000011","Exeter Danes Castle","Mixed","Danes Castle , Howell Road, Exeter","EX4 4LP",291844,93333,50.729515,-3.533815
+"Devon and Somerset","E31000011","Exeter Middlemoor","Mixed","Sidmouth Road, Exeter","EX2 7AP",295918,91872,50.717126,-3.475699
+"Devon and Somerset","E31000011","Exmouth","Mixed","Liverton Business Park, Salterton Road, Exmouth","EX8 2NR",302954,82214,50.631518,-3.373528
+"Devon and Somerset","E31000011","Frome","On-call","Keyford, Frome","BA11 1JG",377566,147641,51.227513,-2.322658
+"Devon and Somerset","E31000011","Glastonbury","On-call","George Street, Glastonbury","BA6 9JH",349871,139061,51.148602,-2.718052
+"Devon and Somerset","E31000011","Greenbank","Wholetime","Longfield Place, Plymouth","PL4 7JQ",248611,55363,50.378627,-4.130543
+"Devon and Somerset","E31000011","Hartland","On-call","North Street, Hartland","EX39 6DE",225868,124513,50.993601,-4.482708
+"Devon and Somerset","E31000011","Hatherleigh","On-call","Mill Meadow, Bridge Street, Hatherleigh","EX20 3JA",254121,104142,50.818399,-4.072273
+"Devon and Somerset","E31000011","Holsworthy","On-call","Well Park, Western Road, Holsworthy","EX22 6DH",234325,104017,50.811947,-4.353004
+"Devon and Somerset","E31000011","Honiton","On-call","Dowell Street, Honiton","EX14 1NB",315759,100920,50.801692,-3.196795
+"Devon and Somerset","E31000011","Ilfracombe","On-call","Marlborough Road, Ilfracombe","EX34 8JL",251754,147292,51.205547,-4.123495
+"Devon and Somerset","E31000011","Ilminster","On-call","Blackdown View, Ilminster","TA19 0BB",336223,114673,50.927968,-2.908846
+"Devon and Somerset","E31000011","Ivybridge","On-call","Ermington Road, Ivybridge, Plymouth","PL21 9ES",263328,55700,50.385263,-3.923811
+"Devon and Somerset","E31000011","Kingsbridge","On-call","Duncombe Street, Kingsbridge, Plymouth","TQ7 1LR",273594,44500,50.286885,-3.775726
+"Devon and Somerset","E31000011","Lynton","On-call","Burvill Street, Lynton","EX35 6HA",271843,149414,51.229482,-3.836854
+"Devon and Somerset","E31000011","Martock","On-call","Coat Road, Martock","TA12 6EX",346151,119997,50.976853,-2.768386
+"Devon and Somerset","E31000011","Minehead","On-call","66 Hopcott Road, Minehead","TA24 6DJ",297241,145354,51.198131,-3.472083
+"Devon and Somerset","E31000011","Modbury","On-call","Oakwood Drive, Modbury, Plymouth","PL21 0RD",265916,52156,50.354004,-3.886165
+"Devon and Somerset","E31000011","Moretonhampstead","On-call","Station Road, Moretonhampstead, Torquay","TQ13 8SA",275704,85775,50.658348,-3.759848
+"Devon and Somerset","E31000011","Nether Stowey","On-call","Banneson Road, Nether Stowey","TA5 1NW",319405,139613,51.150080,-3.153658
+"Devon and Somerset","E31000011","Newton Abbot","On-call","The Avenue, Newton Abbot, Torquay","TQ12 2DR",286357,71759,50.534532,-3.604908
+"Devon and Somerset","E31000011","North Tawton","On-call","Barton Street, North Tawton","EX20 2HL",266331,101526,50.797836,-3.898093
+"Devon and Somerset","E31000011","Okehampton","On-call","4 North Road, Okehampton","EX20 1BE",258957,95582,50.742668,-4.000380
+"Devon and Somerset","E31000011","Ottery St Mary","On-call","Canaan Way, Ottery St Mary","EX11 1AQ",309615,95484,50.751894,-3.282622
+"Devon and Somerset","E31000011","Paignton","Mixed","Cecil Road, Paignton, Torquay","TQ3 2SH",288654,61076,50.438938,-3.569324
+"Devon and Somerset","E31000011","Plympton","On-call","Glen Road, Plympton, Plymouth","PL7 2XT",254236,56664,50.391742,-4.051991
+"Devon and Somerset","E31000011","Plymstock","On-call","Dean Hill, Plymstock, Plymouth","PL9 9AA",251229,53166,50.359551,-4.092880
+"Devon and Somerset","E31000011","Porlock","On-call","High Bank, Porlock","TA24 8NS",288451,146843,51.209864,-3.598300
+"Devon and Somerset","E31000011","Princetown","On-call","Station Road, Princetown, Plymouth","PL20 6QY",258826,73467,50.543882,-3.993803
+"Devon and Somerset","E31000011","Salcombe","On-call","Gould Road, Salcombe, Plymouth","TQ8 8DU",273883,39310,50.240294,-3.769940
+"Devon and Somerset","E31000011","Seaton","On-call","Valley View, Seaton","EX12 2AA",324296,90837,50.712216,-3.073598
+"Devon and Somerset","E31000011","Shepton Mallet","On-call","Board Cross, Shepton Mallet","BA4 5DX",361594,143558,51.189946,-2.550945
+"Devon and Somerset","E31000011","Sidmouth","On-call","24 Woolbrook Road, Sidmouth","EX10 9UU",312502,88996,50.694006,-3.240166
+"Devon and Somerset","E31000011","Somerton","On-call","Pound Pool, Etsome Terrace, Somerton","TA11 6LY",348487,128712,51.055428,-2.736356
+"Devon and Somerset","E31000011","South Molton","On-call","North Street, South Molton","EX36 3AN",271392,126024,51.019165,-3.834958
+"Devon and Somerset","E31000011","Street","On-call","Cranhill Road, Street","BA16 0BZ",347872,136739,51.127546,-2.746291
+"Devon and Somerset","E31000011","Taunton","Mixed","Lisieux Way, Taunton","TA1 2LB",324067,124635,51.016059,-3.083866
+"Devon and Somerset","E31000011","Tavistock","On-call","Abbey Rise, Tavistock, Plymouth","PL19 9FD",248126,74081,50.546717,-4.144958
+"Devon and Somerset","E31000011","Teignmouth","On-call","Exeter Road, Teignmouth, Torquay","TQ14 8HY",294029,73032,50.547418,-3.497056
+"Devon and Somerset","E31000011","Tiverton","On-call","Wellbrook Street, Tiverton","EX16 5BP",294828,112632,50.903551,-3.497089
+"Devon and Somerset","E31000011","Torquay","Mixed","Newton Road, Ashburton, Torquay","TQ2 7AD",289936,66045,50.483850,-3.552741
+"Devon and Somerset","E31000011","Torrington","On-call","Calf Street, Torrington","EX38 8EG",249713,119337,50.953815,-4.141057
+"Devon and Somerset","E31000011","Totnes","On-call","Coronation Road, Totnes, Torquay","TQ9 5DF",280521,60639,50.433409,-3.683663
+"Devon and Somerset","E31000011","Wellington (Devon and Somerset)","On-call","North Street, Wellington","TA21 8LZ",313703,120667,50.978922,-3.230635
+"Devon and Somerset","E31000011","Wells (Somerset)","On-call","Burcott Road, Wells","BA5 2EF",354259,145525,51.207091,-2.656148
+"Devon and Somerset","E31000011","Williton","On-call","North Road, Williton","TA4 4SN",307636,141246,51.162979,-3.322296
+"Devon and Somerset","E31000011","Wincanton","On-call","Bennetts Field Trading Estate, Wincanton","BA9 9DT",371105,128074,51.051279,-2.413607
+"Devon and Somerset","E31000011","Witheridge","On-call","Fore Street, Witheridge","EX16 8AH",280662,114175,50.914663,-3.698968
+"Devon and Somerset","E31000011","Wiveliscombe","On-call","North Road, Wiveliscombe","TA4 2LA",307964,127995,51.043909,-3.314223
+"Devon and Somerset","E31000011","Woolacombe","On-call","Barton Road, Woolacombe","EX34 7BA",245987,143715,51.171880,-4.204449
+"Devon and Somerset","E31000011","Yelverton","On-call","Dousland Road, Yelverton, Plymouth","PL20 6AZ",252374,68014,50.493281,-4.082641
+"Devon and Somerset","E31000011","Yeovil","Mixed","Reckleford, Yeovil","BA20 1JF",355986,116169,50.943270,-2.627845
+"Dorset and Wiltshire","E31000047","Amesbury","Mixed","Salisbury Road, Amesbury","SP4 7HL",415677,141209,51.170400,-1.779037
+"Dorset and Wiltshire","E31000047","Beaminster","On-call","Hogshill Mead, Beaminster","DT8 3DA",347810,101470,50.810213,-2.744628
+"Dorset and Wiltshire","E31000047","Bere Regis","On-call","North Street, Bere Regis","BH20 7LD",385070,95350,50.753630,-2.215470
+"Dorset and Wiltshire","E31000047","Blandford","On-call","St Leonard's Avenue, Blandford","DT11 7PE",388920,106410,50.857672,-2.157409
+"Dorset and Wiltshire","E31000047","Bradford-On-Avon","On-call","Station Approach, Bradford on Avon","BA15 1DF",382700,160540,51.345495,-2.253306
+"Dorset and Wiltshire","E31000047","Bridport","On-call","Sea Road South, Bridport","DT6 3XA",346579,92807,50.731790,-2.751205
+"Dorset and Wiltshire","E31000047","Calne","On-call","Station Road, Calne","SN11 0JW",399750,170700,51.435200,-2.005518
+"Dorset and Wiltshire","E31000047","Charmouth","On-call","Bridge Road, Charmouth","DT6 6QP",336719,93651,50.739079,-2.896780
+"Dorset and Wiltshire","E31000047","Chippenham","Mixed","Dallas Road, Chippenham","SN15 1LE",391460,173740,51.461230,-2.122113
+"Dorset and Wiltshire","E31000047","Christchurch","Mixed","Fairmile Road, Christchurch","BH23 2LB",415225,93804,50.743440,-1.786053
+"Dorset and Wiltshire","E31000047","Corsham","On-call","Beechfield Road, Corsham","SN13 9DN",386490,170680,51.432559,-2.193069
+"Dorset and Wiltshire","E31000047","Cranborne","On-call","Crane Street, Cranborne","BH21 5QD",405655,113357,50.919512,-1.921819
+"Dorset and Wiltshire","E31000047","Cricklade","On-call","Bath Road, Cricklade","SN6 6AT",409920,193460,51.640912,-1.859549
+"Dorset and Wiltshire","E31000047","Devizes","On-call","Southbroom Road, Devizes","SN10 5AA",400660,161160,51.349321,-1.989900
+"Dorset and Wiltshire","E31000047","Dorchester","On-call","Peverell Avenue West, Poundbury, Dorchester","DT1 3SU",366752,90482,50.713350,-2.471940
+"Dorset and Wiltshire","E31000047","Ferndown","On-call","410 Ringwood Road, Ferndown","BH22 9AX",408010,100340,50.801083,-1.889932
+"Dorset and Wiltshire","E31000047","Gillingham","On-call","Peacemarsh, Gillingham","SP8 4HB",380470,127490,51.046320,-2.280240
+"Dorset and Wiltshire","E31000047","Hamworthy","On-call","Blandford Road, Hamworthy","BH15 4JN",398995,91782,50.724858,-2.015815
+"Dorset and Wiltshire","E31000047","Ludgershall","On-call","Castle Street, Ludgershall","SP11 9QR",426330,150830,51.257178,-1.622867
+"Dorset and Wiltshire","E31000047","Lyme Regis","On-call","Hill Road, Lyme Regis","DT7 3PG",333860,92270,50.727542,-2.936770
+"Dorset and Wiltshire","E31000047","Maiden Newton","On-call","Bull Lane, Maiden Newton","DT2 0BQ",359973,97762,50.777936,-2.569518
+"Dorset and Wiltshire","E31000047","Malmesbury","On-call","Gloucester Road, Malmesbury","SN16 9JS",393000,187330,51.588875,-2.100515
+"Dorset and Wiltshire","E31000047","Marlborough","On-call","The Parade, Marlborough","SN8 1NE",418630,169490,51.420526,-1.728291
+"Dorset and Wiltshire","E31000047","Melksham","On-call","Semington Road, Melksham","SN12 6DD",390270,162840,51.367410,-2.139746
+"Dorset and Wiltshire","E31000047","Mere","On-call","White Road, Mere","BA12 6EX",381970,132880,51.093673,-2.262979
+"Dorset and Wiltshire","E31000047","Pewsey","On-call","North Street, Pewsey","SN9 5AD",416500,160090,51.339807,-1.765562
+"Dorset and Wiltshire","E31000047","Poole","Mixed ","Safety Drive, Poole","BH17 7FR",400488,92995,50.736558,-1.994577
+"Dorset and Wiltshire","E31000047","Portland","On-call","Grove Road, Portland","DT5 1DS",369449,72446,50.548582,-2.433905
+"Dorset and Wiltshire","E31000047","Ramsbury","On-call","High Street, Ramsbury","SN8 2QN",427260,171583,51.441813,-1.608760
+"Dorset and Wiltshire","E31000047","Redhill Park","Wholetime","18 Redhill Avenue, Bournemouth","BH9 2SW",408383,94866,50.752382,-1.884390
+"Dorset and Wiltshire","E31000047","Royal Wootton Bassett","On-call","Station Road, Royal Wootton Bassett","SN4 7ED",407069,182081,51.536699,-1.900859
+"Dorset and Wiltshire","E31000047","Salisbury","Mixed","Ashley Road, Salisbury","SP2 7TN",414470,130850,51.076734,-1.801536
+"Dorset and Wiltshire","E31000047","Shaftesbury","On-call","Christy's Lane, Shaftesbury","SP7 8PH",386520,123510,51.008585,-2.191244
+"Dorset and Wiltshire","E31000047","Sherborne","On-call","Coldharbour, Sherborne","DT9 4HA",363860,116910,50.951915,-2.515182
+"Dorset and Wiltshire","E31000047","Springbourne","Wholetime","Richmond Park Close, Bournemouth","BH8 8TS",410650,92510,50.733874,-1.849610
+"Dorset and Wiltshire","E31000047","Stratton","Mixed","Highworth Road, Stratton St Margaret","SN3 4TF",417530,187930,51.588298,-1.748554
+"Dorset and Wiltshire","E31000047","Sturminster Newton","On-call","Bath Road, Sturminster Newton","DT10 1DU",378580,114180,50.929067,-2.304821
+"Dorset and Wiltshire","E31000047","Swanage","On-call","Kings Road, Swanage","BH19 1HP",403260,78710,50.609467,-1.962284
+"Dorset and Wiltshire","E31000047","Swindon","Mixed","Drove Road, Swindon","SN1 3AD",415473,184452,51.562253,-1.771865
+"Dorset and Wiltshire","E31000047","Tisbury","On-call","The Avenue, Tisbury","SP3 6JG",394436,129396,51.064106,-2.079493
+"Dorset and Wiltshire","E31000047","Trowbridge","Mixed","Hilperton Road, Trowbridge","BA14 7JB",386318,158220,51.322894,-2.199826
+"Dorset and Wiltshire","E31000047","Verwood","On-call","Station Road, Verwood","BH31 7PS",409181,109078,50.882196,-1.882222
+"Dorset and Wiltshire","E31000047","Wareham","On-call","Worgret Road, Wareham","BH20 4PL",392170,87220,50.684244,-2.116443
+"Dorset and Wiltshire","E31000047","Warminster","On-call","The Portway, Warminster","BA12 8QE",387405,145439,51.207460,-2.181446
+"Dorset and Wiltshire","E31000047","Westbourne","Wholetime","7 Alumhurst Road, Bournemouth","BH4 8EL",406780,91420,50.721628,-1.904723
+"Dorset and Wiltshire","E31000047","Westbury","On-call","Meadow Lane, Westbury","BA13 3AF",387069,151600,51.263452,-2.187715
+"Dorset and Wiltshire","E31000047","Westlea","Wholetime","The Chesters, Stonehill Green, Westlea, Swindon","SN5 7DB",413705,184537,51.563310,-1.821515
+"Dorset and Wiltshire","E31000047","Weymouth","Mixed","Radipole Lane, Weymouth","DT4 0QF",366068,79246,50.611773,-2.480462
+"Dorset and Wiltshire","E31000047","Wilton","On-call","Minster Street, Wilton","SP2 0BH",409910,131470,51.081106,-1.858677
+"Dorset and Wiltshire","E31000047","Wimborne","On-call","Allenview Road, Wimborne","BH21 1AS",401090,99900,50.800953,-1.984226
+"Durham","E31000013","Barnard Castle","On-call","Wilson Street, Barnard Castle","DL12 8JU",405459,516483,54.543453,-1.917426
+"Durham","E31000013","Bishop Auckland","Mixed","Green Lane, Bishop Auckland","DL14 6RS",420764,527560,54.642685,-1.679705
+"Durham","E31000013","Consett","Mixed","Villa Real Road, Consett","DH8 6BH",411612,551595,54.859012,-1.820623
+"Durham","E31000013","Crook","On-call","Peases Way, Crook","DL15 9GR",416127,535182,54.711395,-1.751213
+"Durham","E31000013","Darlington","Wholetime","St. Cuthberts Way, Darlington","DL1 5LN",429210,514293,54.523090,-1.550230
+"Durham","E31000013","Durham","Mixed","Lanchester Road, Durham","DH1 5RA",425543,544302,54.792962,-1.604272
+"Durham","E31000013","High Handenhold","Mixed","Pelton, Chester-le-Street","DH2 1XF ",423416,553141,54.872333,-1.636640
+"Durham","E31000013","Middleton-In-Tees","On-call","Gas Lane, Middleton-in-Teesdale","DL12 0ST",395083,525188,54.621650,-2.077665
+"Durham","E31000013","Newton Aycliffe","Mixed","Central Avenue, Newton Aycliffe","DL5 5QH",427918,525064,54.619957,-1.569171
+"Durham","E31000013","Peterlee","Wholetime","Shotton Road, Peterlee","SR8 2FS",441057,541071,54.762902,-1.363463
+"Durham","E31000013","Seaham","Mixed","Parkside Road, Seaham","SR7 7UB",442554,548785,54.831942,-1.339073
+"Durham","E31000013","Sedgefield","On-call","Ropers Garth, Sedgefield, Stockton-on-Tees","TS21 2BA",435451,529101,54.655764,-1.452031
+"Durham","E31000013","Spennymoor","Mixed","Enterprise Way, Green Lane Industrial Estate, Spennymoor","DL16 6YP",427208,534959,54.708909,-1.579947
+"Durham","E31000013","Stanhope","On-call","17 Front Street, Stanhope","DL13 2NE",399509,539282,54.748494,-2.009150
+"Durham","E31000013","Wheatley Hill","On-call","Wingate Hill South, Wheatley Hill","DH6 3NA",437202,538427,54.739443,-1.423707
+"East Sussex","E31000014","Barcombe","On-call","Weald View, Barcombe, East Sussex","BN8 5AZ",541977,115649,50.922837,0.018647
+"East Sussex","E31000014","Battle","Mixed","High Street, Battle, East Sussex","TN33 0EE",574629,116166,50.918532,0.483037
+"East Sussex","E31000014","Bexhill","Mixed","2 Beeching Road, Bexhil, East Sussex","TN39 3LG",573838,107979,50.845218,0.467904
+"East Sussex","E31000014","Bohemia Road","Wholetime","Bohemia Road, Hastings, East Sussex","TN34 1EX",580556,109818,50.859558,0.564486
+"East Sussex","E31000014","Broad Oak","On-call","Northiam Road, Broad Oak, East Sussex","TN31 6EP",582610,119887,50.949490,0.598322
+"East Sussex","E31000014","Burwash","On-call","Rosemary Gardens, Burwash, East Sussex","TN19 7JF",567703,125108,51.000924,0.388713
+"East Sussex","E31000014","Crowborough","Mixed","Beacon Road, Crowborough, East Sussex","TN6 1AF",551476,131182,51.060031,0.160213
+"East Sussex","E31000014","Eastbourne","Wholetime","81-83, Whitley Road, Eastbourne, East Sussex","BN22 8LA",561632,99965,50.776746,0.291152
+"East Sussex","E31000014","Forest Row","On-call","Station Road, Forest Row, East Sussex","RH18 5DW",542827,135257,51.098836,0.038444
+"East Sussex","E31000014","Hailsham","On-call","Victoria Road, Hailsham, East Sussex","BN27 2AY",559033,109314,50.861470,0.258370
+"East Sussex","E31000014","Heathfield","On-call","High Street, Heathfield, East Sussex","TN21 0UP",557868,121364,50.970091,0.247097
+"East Sussex","E31000014","Herstmonceux","On-call","Hailsham Road, Herstmonceux, East Sussex","BN27 4LJ",563311,112519,50.889075,0.320534
+"East Sussex","E31000014","Hove","Wholetime","English Close, Hove, Brighton & Hove","BN3 7EE",527454,105976,50.839285,-0.191236
+"East Sussex","E31000014","Lewes","Mixed","North Street, Lewes, East Sussex","BN7 2PE",541636,110579,50.877358,0.011833
+"East Sussex","E31000014","Newhaven","Mixed","Saxon House, Meeching Rd, Newhaven, East Sussex","BN9 9QX",544469,101308,50.793467,0.048400
+"East Sussex","E31000014","Pevensey","On-call","Church Lane, Pevensey, East Sussex","BN24 5LA",564814,104903,50.820219,0.338459
+"East Sussex","E31000014","Preston Circus","Wholetime","Preston Circus, Brighton, Brighton & Hove","BN1 4NZ",531189,105442,50.833652,-0.138412
+"East Sussex","E31000014","Roedean","Wholetime","Roedean Road, Brighton, Brighton & Hove","BN2 5RA",533695,103606,50.816578,-0.103514
+"East Sussex","E31000014","Rye","On-call","Ferry Road, East Sussex","TN31 7DJ",591698,120403,50.951176,0.727820
+"East Sussex","E31000014","Seaford","On-call","Cradle Hill Road, Seaford, East Sussex","BN25 3JA",549603,100250,50.782532,0.120784
+"East Sussex","E31000014","The Ridge","Wholetime","40, The Ridge, Ore, Hastings, East Sussex","TN34 2AD",583275,111732,50.876022,0.603686
+"East Sussex","E31000014","Uckfield","Mixed","Bell Farm Road, Uckfield, East Sussex","TN22 1BA",547087,121042,50.970022,0.093476
+"East Sussex","E31000014","Wadhurst","On-call","High Street, Wadhurst, East Sussex","TN5 6BX",563705,132106,51.064950,0.334944
+"Essex","E31000015","Basildon","Wholetime","Broadmayne, Basildon","SS14 1EH",570628,188791,51.572111,0.457856
+"Essex","E31000015","Billericay","On-call","Laindon Road, Billericay","CM12 9LL",567375,194082,51.620444,0.416144
+"Essex","E31000015","Braintree","On-call","Railway Street, Braintree","CM7 3JD",576196,223075,51.878711,0.558648
+"Essex","E31000015","Brentwood","Mixed","North Road, Brentwood","CM14 4UZ",559344,194076,51.622901,0.301472
+"Essex","E31000015","Brightlingsea","On-call","Lower Park Road, Brightlingsea","CO7 0BP",608313,216709,51.811084,1.023635
+"Essex","E31000015","Burnham-on-Crouch","On-call","Albert Road, Burnham-on-Crouch","CM0 8DZ",595101,196042,51.629034,0.817730
+"Essex","E31000015","Canvey Island","On-call","Long Road, Canvey Island","SS8 0JD",579304,183276,51.520137,0.582246
+"Essex","E31000015","Chelmsford","Wholetime","Rainsford Lane, Chelmsford","CM1 2QS",569935,206870,51.736231,0.460656
+"Essex","E31000015","Clacton","Mixed","St. John's Road, Clacton-on-Sea","CO16 8DB",617074,216412,51.804291,1.145685
+"Essex","E31000015","Coggeshall","On-call","Colne Road, Coggleshall","CO6 1SX",585416,223382,51.876220,0.693139
+"Essex","E31000015","Colchester","Wholetime","Cowdray Avenue, Colchester","CO1 1XT",599728,226053,51.897567,0.901235
+"Essex","E31000015","Corringham","On-call","43 Fobbing Road, Corringham","SS17 9BN",571059,183715,51.526816,0.466272
+"Essex","E31000015","Dovercourt","On-call","Fronks Road, Dovercourt","CO12 4JE",624136,230888,51.931785,1.260200
+"Essex","E31000015","Epping","On-call","High Street, Epping","CM16 4AF",545883,201936,51.675958,0.218358
+"Essex","E31000015","Frinton","On-call","140 Pole Barn Lane, Frinton-on-Sea","CO13 9NG",623746,220415,51.837903,1.247833
+"Essex","E31000015","Grays","Wholetime","Hogg Lane, Grays","RM17 5QS",561177,179452,51.490418,0.319181
+"Essex","E31000015","Great Baddow","On-call","Longmead Avenue, Maldon Road, Great Baddow, Chelmsford","CM2 7EZ",573114,205183,51.714618,0.513888
+"Essex","E31000015","Great Dunmow","On-call","Stortford Road, Dunmow","CM6 1DA",562428,221961,51.872969,0.360608
+"Essex","E31000015","Halstead","On-call","Parsonage Street, Halstead","CO9 1EZ",581557,230153,51.940635,0.639711
+"Essex","E31000015","Harlow Central","Wholetime","Fourth Avenue, Harlow","CM20 1DU",544481,210282,51.772278,0.091855
+"Essex","E31000015","Hawkwell","On-call","Main Road, Hawkwell","SS5 4EG",584618,192140,51.597340,0.665353
+"Essex","E31000015","Ingatestone","On-call","High Street, Ingatestone","CM4 9EY",564745,199341,51.669206,0.382162
+"Essex","E31000015","Leaden Roding","On-call","Dunmow Road, Leaden Roding","CM6 1QB",559469,213540,51.798066,0.311412
+"Essex","E31000015","Leigh-on-Sea","Wholetime","Mountdale Gardens, Leigh-on-Sea","SS9 4AA",584969,187288,51.555745,0.666512
+"Essex","E31000015","Lexden","Mixed","Urban Search and Rescue (USAR), London Road, Lexden, Colchester","CO3 9AA",596466,225201,51.890727,0.853671
+"Essex","E31000015","Loughton","Wholetime","Old Station Road, Loughton","IG10 4PE",542142,195915,51.644686,0.054003
+"Essex","E31000015","Maldon","On-call","Wycke Hill, Maldon","CM9 6SH",584099,206125,51.720542,0.661329
+"Essex","E31000015","Manningtree","On-call","The Quay, Manningtree","CO11 1AU",610733,231921,51.945960,1.065522
+"Essex","E31000015","Newport (Essex)","On-call","Debden Road, Newport","CB11 3RU",552215,233885,51.982100,0.220304
+"Essex","E31000015","Old Harlow","On-call","82 High Street, Harlow","CM17 0DR",547610,211547,51.783965,0.137515
+"Essex","E31000015","Ongar","On-call","High Street, Ongar","CM5 9DT",555169,202804,51.702399,0.244298
+"Essex","E31000015","Orsett","Wholetime","Stanford Road, Orsett, Thurrock","RM16 3DU",565549,181294,51.505901,0.383461
+"Essex","E31000015","Rayleigh Weir","Wholetime","500 Rayleigh Road, Benfleet","SS7 3TR",580637,190245,51.570776,0.594611
+"Essex","E31000015","Rochford","On-call","South Street, Rochford","SS4 1BL",587706,190248,51.580714,0.707223
+"Essex","E31000015","Saffron Walden","On-call","Hill Street, Saffron Walden","CB10 1EH",553829,238391,52.023149,0.241694
+"Essex","E31000015","Shoeburyness","On-call","Shoebury Avenue, Shoeburyness","SS3 9AR",594065,185146,51.532422,0.797496
+"Essex","E31000015","Sible Hedingham","On-call","Rectory Road, Sible Hedingham","CO9 3NU",577853,234417,51.979388,0.586562
+"Essex","E31000015","South Woodham Ferrers","On-call","Ferrers Road, South Woodham Ferrers","CM3 5XH",581363,197101,51.643271,0.620143
+"Essex","E31000015","Southend","Wholetime","Sutton Road, Southend-on-Sea","SS2 5PX",588397,187662,51.557364,0.716686
+"Essex","E31000015","Stansted","On-call","Chapel Hill, Stansted","CM24 8AE",551093,224981,51.903063,0.195048
+"Essex","E31000015","Thaxted","On-call","Bardfield Road, Thaxted","CM6 2LP",561612,230803,51.952584,0.351006
+"Essex","E31000015","Tillingham","On-call","St Nicholas Road, Tillingham","CM0 7SQ",599154,203987,51.698766,0.879507
+"Essex","E31000015","Tiptree","On-call","Church Road, Tiptree","CO5 0SU",589686,216080,51.812065,0.749336
+"Essex","E31000015","Tollesbury","On-call","High Street, Tollesbury","CM9 8RG",595513,210430,51.758666,0.831695
+"Essex","E31000015","Waltham Abbey","On-call","Sewardstone Road, Waltham Abbey","EN9 1PA",538463,200214,51.683841,0.001859
+"Essex","E31000015","Weeley","On-call","Colchester Road, Weeley Heath","CO16 9ED",615450,220658,51.843479,1.126100
+"Essex","E31000015","West Mersea","On-call","Barfield Road, West Mersea","CO5 8QT",601053,212894,51.777946,0.914893
+"Essex","E31000015","Wethersfield","On-call","Finchingfield Road, Wethersfield","CM7 4BN",570819,231365,51.962757,0.444485
+"Essex","E31000015","Wickford","On-call","Nevendon Road, Wickford","SS12 0QG",574500,193087,51.610271,0.519716
+"Essex","E31000015","Witham","On-call","Hatfield Road, Witham","CM8 1EW",581570,213889,51.794025,0.631863
+"Essex","E31000015","Wivenhoe","On-call","Colchester Road, Wivenhoe","CO7 9EU",604066,223120,51.868730,0.963432
+"Gloucestershire","E31000016","Cheltenham East","Mixed","Keynsham Road, Cheltenham","GL53 7PY",395359,221563,51.892590,-2.068730
+"Gloucestershire","E31000016","Cheltenham West","Wholetime","Tewkesbury Road, Uckington","GL51 9TZ",392062,224685,51.920567,-2.116989
+"Gloucestershire","E31000016","Chipping Campden","On-call","Catbrook, Chipping Campden","GL55 6DG",415215,238578,52.045391,-1.779637
+"Gloucestershire","E31000016","Cinderford","On-call","Valley Road, Cinderford","GL14 2PA",365196,214557,51.828555,-2.506582
+"Gloucestershire","E31000016","Cirencester","On-call","School Lane, Cirencester","GL7 1YL",402794,201085,51.708513,-1.960906
+"Gloucestershire","E31000016","Coleford","On-call","Cinderhill, Coleford","GL16 8HQ",357543,210458,51.791127,-2.617007
+"Gloucestershire","E31000016","Dursley","On-call","Kingshill Road, Dursley","GL11 4BZ",375234,198876,51.687927,-2.359556
+"Gloucestershire","E31000016","Fairford","On-call","Hatherop Road, Fairford","GL7 4JZ",415976,201508,51.712080,-1.770230
+"Gloucestershire","E31000016","Gloucester North","Mixed","Cheltenham Road East, Gloucester","GL3 1AF",386429,220211,51.880100,-2.198500
+"Gloucestershire","E31000016","Gloucester South","Wholetime","Shepherd Road, Gloucester","GL2 5EL",381744,215182,51.834828,-2.266552
+"Gloucestershire","E31000016","Lydney","On-call","Hill Street, Lydney","GL15 5HE",363323,203143,51.725807,-2.532448
+"Gloucestershire","E31000016","Moreton-In-Marsh","On-call","Parkers Lane, Moreton-in-Marsh","GL56 0DP",420322,232141,51.987329,-1.705525
+"Gloucestershire","E31000016","Nailsworth","On-call","Station Road, Nailsworth","GL6 0AJ",385026,199874,51.697446,-2.218084
+"Gloucestershire","E31000016","Newent","On-call","Bridge Street, Newent","GL18 1BB",372080,226303,51.934502,-2.407473
+"Gloucestershire","E31000016","Northleach","On-call","Westend, Northleach","GL54 3HF",411087,214766,51.831391,-1.840514
+"Gloucestershire","E31000016","Stow-On-The-Wold","On-call","Union Street, Stow-on-the-Wold","GL54 1BU",419393,225760,51.930020,-1.719367
+"Gloucestershire","E31000016","Stroud","Mixed","Paganhill Lane, Stroud","GL5 4JT",383551,205239,51.745605,-2.239665
+"Gloucestershire","E31000016","Tetbury","On-call","New Church Street, Tetbury","GL8 8DS",388831,193220,51.637681,-2.162801
+"Gloucestershire","E31000016","Tewkesbury","On-call","Oldbury Road, Tewkesbury","GL20 5ND",389545,233216,51.997279,-2.153559
+"Gloucestershire","E31000016","Winchcombe","On-call","Gretton Road, Winchcombe","GL54 5EE",402323,228650,51.956332,-1.967605
+"Gloucestershire","E31000016","Wotton-Under-Edge","On-call","Symn Lane, Wotton-under-Edge","GL12 7BQ",375499,193078,51.636006,-2.355446
+"Greater London","E31000046","Acton","Wholetime","27 Gunnersbury Lane","W3 8EA",519679,180078,51.507051,-0.276938
+"Greater London","E31000046","Addington","Wholetime","197-199 Lodge Lane","CR0 0QA",537692,163268,51.351849,-0.024019
+"Greater London","E31000046","Barking","Wholetime","Alfred's Way","IG11 0BB",544993,183329,51.529830,0.088797
+"Greater London","E31000046","Barnet","Wholetime","144 Station Road","EN5 1TE",525607,195840,51.647245,-0.186126
+"Greater London","E31000046","Battersea","Wholetime","11 Este Road","SW11 2TL",527261,175825,51.467140,-0.169324
+"Greater London","E31000046","Beckenham","Wholetime","8 Beckenham Road","BR3 4LR",536808,169500,51.408016,-0.034022
+"Greater London","E31000046","Bethnal Green","Wholetime","11 Roman Road","E2 0HU",535132,182783,51.527890,-0.053384
+"Greater London","E31000046","Bexley","Wholetime","172 Erith Road, Bexleyheath","DA7 6BY",549705,175770,51.461132,0.153551
+"Greater London","E31000046","Biggin Hill","Wholetime","2 Kingsmead","TN16 3UB",541862,159133,51.313623,0.034162
+"Greater London","E31000046","Brixton","Wholetime","84 Gresham Road, Brixton","SW9 7NP",531422,175558,51.463662,-0.109401
+"Greater London","E31000046","Bromley","Wholetime","4 South Street, Bromley","BR1 1RH",540392,169485,51.407032,0.016995
+"Greater London","E31000046","Chelsea","Wholetime","264 Kings Road","SW3 5UF",527144,178055,51.487240,-0.170387
+"Greater London","E31000046","Chingford","Wholetime","34 The Ridgeway","E4 6PP",538194,194198,51.629569,-0.004836
+"Greater London","E31000046","Chiswick","Wholetime","2-4 Heathfield Gardens","W4 4JY",520280,178266,51.490493,-0.269052
+"Greater London","E31000046","Clapham","Wholetime","29 Old Town","SW4 0JT",529234,175632,51.465003,-0.140990
+"Greater London","E31000046","Croydon","Wholetime","90 Old Town","CR10 1AR",532006,165012,51.369081,-0.105211
+"Greater London","E31000046","Dagenham","Wholetime","70 Rainham Road North, Dagenham","RM10 7ES",549610,186704,51.559518,0.156767
+"Greater London","E31000046","Deptford","Wholetime","186 Evelyn Street","SE8 5DB",536612,178048,51.484865,-0.033873
+"Greater London","E31000046","Dockhead","Wholetime","8 Wolseley Street","SE1 2BP",534001,179740,51.500721,-0.070767
+"Greater London","E31000046","Dowgate","Wholetime","94-95 Upper Thames Street","EC4R 3UE",532630,180736,51.510013,-0.090219
+"Greater London","E31000046","Ealing","Wholetime","60-64 Uxbridge Road","W13 8RA",517100,180585,51.512141,-0.314100
+"Greater London","E31000046","East Greenwich","Wholetime","325 Woolwich Road","SE7 7RF",540498,178387,51.487044,0.022037
+"Greater London","E31000046","East Ham","Wholetime","210 High Street South","E6 3RS",542799,182496,51.523563,0.056969
+"Greater London","E31000046","Edmonton","Wholetime","99 Church Street","N99 9AA",533753,193814,51.627226,-0.069127
+"Greater London","E31000046","Eltham","Wholetime","266 Eltham High Street","SE9 1BA",543204,174418,51.450717,0.059550
+"Greater London","E31000046","Enfield","Wholetime","93 Carterhatch Lane","EN1 4LA",534836,197513,51.660226,-0.052028
+"Greater London","E31000046","Erith","Wholetime","52 Erith Road, Bexleyheath","DA17 6HR",549828,178494,51.485520,0.156529
+"Greater London","E31000046","Euston","Wholetime","172 Euston Road","NW1 2DH",529774,182632,51.527733,-0.130680
+"Greater London","E31000046","Feltham","Wholetime","101 Faggs Road","TW14 0LH",510290,174708,51.460667,-0.413832
+"Greater London","E31000046","Finchley","Wholetime","227 Long Lane","N3 2RP",526201,190362,51.598099,-0.179109
+"Greater London","E31000046","Forest Hill","Wholetime","155 Stanstead Road","SE23 1HP",535961,173319,51.442535,-0.045088
+"Greater London","E31000046","Fulham","Wholetime","685 Fulham Road, Fulham","SW6 5UJ",525033,176974,51.477917,-0.200949
+"Greater London","E31000046","Greenwich","Wholetime","4 Blisset Street","SE10 8UP",538051,176878,51.474089,-0.013668
+"Greater London","E31000046","Hainault","Wholetime","368-388 New North Road","IG6 3DY",545820,191811,51.606230,0.104520
+"Greater London","E31000046","Hammersmith","Wholetime","190 - 192 Shepherd's Bush Road","W6 7NL",523370,178974,51.496149,-0.224275
+"Greater London","E31000046","Harold Hill","Wholetime","Units 7-9 Falcon Business Centre, Ashton Road, Romford","RM3 8UN",554101,191178,51.598376,0.223519
+"Greater London","E31000046","Harrow","Wholetime","500 Pinner Road","HA5 5RW",513275,189257,51.590845,-0.366343
+"Greater London","E31000046","Hayes","Wholetime","65 Shepiston Lane","UB3 1LL",508969,178444,51.494476,-0.431740
+"Greater London","E31000046","Heathrow","Wholetime","Building 450, Heathrow Airport, Northern Perimiter Road, Longford","TW6 2RR",507113,176816,51.480193,-0.458642
+"Greater London","E31000046","Hendon","Wholetime","91 The Burroughs, Hendon","NW4 4BL",522811,189269,51.588912,-0.228791
+"Greater London","E31000046","Heston","Wholetime","520 London Road, Isleworth","TW7 4HR",515160,176417,51.475258,-0.343136
+"Greater London","E31000046","Hillingdon","Wholetime","Uxbridge Road","UB10 0PH",507462,182601,51.532063,-0.452047
+"Greater London","E31000046","Holloway","Wholetime","270 - 282 Hornsey Road","N7 7QZ",530689,186423,51.561491,-0.116081
+"Greater London","E31000046","Homerton","Wholetime","97 Homerton High Street, Hackney","E9 6DL",535728,185107,51.548587,-0.043905
+"Greater London","E31000046","Hornchurch","Wholetime","42 North Street","RM11 1SH",554002,187413,51.564597,0.220466
+"Greater London","E31000046","Hornsey","Wholetime","108 Park Avenue South","N8 8LS",529838,189178,51.586517,-0.127301
+"Greater London","E31000046","Ilford","Wholetime","460 High Road","IG1 1UE",544975,186886,51.562130,0.089945
+"Greater London","E31000046","Islington","Wholetime","278 Upper Street","N1 2TZ",531701,184079,51.540238,-0.102422
+"Greater London","E31000046","Kensington (Greater London)","Wholetime","13 Old Court, Kensington High Street","W8 4PL",525716,179770,51.502974,-0.190135
+"Greater London","E31000046","Kentish Town","Wholetime","20 Highgate Road","NW5 1NS",528935,185398,51.552710,-0.141758
+"Greater London","E31000046","Kingston","Wholetime","390 Richmond Road","KT2 5PR",517821,171403,51.429313,-0.306649
+"Greater London","E31000046","Lambeth","Wholetime","8 Albert Embankment, Lambeth","SE1 7SD",530519,178762,51.492926,-0.121286
+"Greater London","E31000046","Lambeth River Station","Wholetime","Opposite 8 Albert Embankment, Lambeth","SE1 7SD",530453,178799,51.493094,-0.122275
+"Greater London","E31000046","Lee Green","Wholetime","9 Eltham Road","SE12 8ES",539929,174972,51.456556,0.012582
+"Greater London","E31000046","Lewisham","Wholetime","249/259 Lewisham High Street","SE13 6NH",538127,174995,51.457234,-0.013238
+"Greater London","E31000046","Leyton","Wholetime","90B Church Road","E10 5HG",537566,186780,51.563138,-0.016835
+"Greater London","E31000046","Leytonstone","Wholetime","466 High Street","E11 3HN",539332,186557,51.560728,0.008553
+"Greater London","E31000046","Mill Hill","Wholetime","10 Hartley Avenue","NW7 2HX",521725,192147,51.614947,-0.243252
+"Greater London","E31000046","Millwall","Wholetime","43 Westferry Road","E14 8JH",537132,179827,51.500816,-0.025741
+"Greater London","E31000046","Mitcham","Wholetime","417-429 London Road","CR4 4BJ",527209,168066,51.397380,-0.172869
+"Greater London","E31000046","New Cross","Wholetime","266 Queen's Road","SE14 5JN",535575,176768,51.473612,-0.049303
+"Greater London","E31000046","New Malden","Wholetime","180 Burlington Road","KT3 4RW",522157,168132,51.399083,-0.245380
+"Greater London","E31000046","Norbury","Wholetime","1321/1325 London Road","SW16 4AU",530758,169202,51.406815,-0.121424
+"Greater London","E31000046","North Kensington","Wholetime","242 Ladbroke Grove","W10 5LP",524129,181840,51.521875,-0.212107
+"Greater London","E31000046","Northolt","Wholetime","74 Petts Hill","UB5 4JT",513830,185249,51.554672,-0.359582
+"Greater London","E31000046","Old Kent Road","Wholetime","405 Old Kent Road","SE1 5AA",533845,178213,51.487098,-0.073603
+"Greater London","E31000046","Orpington","Wholetime","Avalon Road","BR6 9AX",547013,165800,51.372225,0.110668
+"Greater London","E31000046","Paddington","Wholetime","156 Harrow Road","W2 6NL",526152,181698,51.520229,-0.183051
+"Greater London","E31000046","Park Royal","Wholetime","Waxlow Road","NW10 7NU",520444,183306,51.535819,-0.264807
+"Greater London","E31000046","Peckham","Wholetime","78-80 Peckham Road","SE5 8PR",533583,176745,51.473879,-0.077991
+"Greater London","E31000046","Plaistow","Wholetime","145 Prince Regent Lane","E13 8SG",541084,182189,51.521017,0.032032
+"Greater London","E31000046","Plumstead","Wholetime","1 Lakedale Road, Plumstead","SE12 8ES",545308,178571,51.487462,0.091527
+"Greater London","E31000046","Poplar","Wholetime","168 East India Dock Road","E14 0BP",537874,180976,51.510701,-0.014660
+"Greater London","E31000046","Purley","Wholetime","128 Brighton Road","CR8 4DB",530719,160856,51.331792,-0.125037
+"Greater London","E31000046","Richmond (Greater London)","Wholetime","323 Lower Richmond Road, Richmond","TW9 4PN",519233,175671,51.467414,-0.285039
+"Greater London","E31000046","Romford","Wholetime","198 Pettits Boulevard","RM1 4PL",551180,190566,51.593781,0.181058
+"Greater London","E31000046","Ruislip","Wholetime","Bury Street","HA4 7TW",508404,188886,51.588383,-0.436636
+"Greater London","E31000046","Shadwell","Wholetime","290 Cable Street","E1 0BX",535006,180901,51.510878,-0.055840
+"Greater London","E31000046","Shoreditch","Wholetime","235 Old Street","EC1V 9EY",532912,182583,51.526480,-0.085470
+"Greater London","E31000046","Sidcup","Wholetime","156-158 Main Road","DA14 6NZ",545708,171862,51.427038,0.094593
+"Greater London","E31000046","Soho","Wholetime","126 Shaftesbury Ave","W1D 5ET",529857,180943,51.512499,-0.130093
+"Greater London","E31000046","Southall","Wholetime","17-19 High Street","UB1 3HA",512903,180403,51.511221,-0.374444
+"Greater London","E31000046","Southgate","Wholetime","96 High Street","N14 6BN",529704,194072,51.630519,-0.127426
+"Greater London","E31000046","Stanmore","Wholetime","650 Honeypot Lane","HA7 1JS",517994,190797,51.603661,-0.297658
+"Greater London","E31000046","Stoke Newington","Wholetime","64 Stoke Newington Church Street","N16 0AR",533396,186590,51.562454,-0.076897
+"Greater London","E31000046","Stratford","Wholetime","117 Romford Road","E15 4EH",539560,184675,51.543728,0.011396
+"Greater London","E31000046","Surbiton","Wholetime","31/33 Ewell Road, Surbiton","KT6 6AF",518510,167285,51.392256,-0.298028
+"Greater London","E31000046","Sutton (Greater London)","Wholetime","43 St Dunstans Hill","SM1 2JX",524620,164847,51.369029,-0.211180
+"Greater London","E31000046","Tooting","Wholetime","91 Trinity Road","SW17 7SQ",527799,172578,51.437847,-0.162754
+"Greater London","E31000046","Tottenham","Wholetime","49 St Loys Road","N17 6UE",533680,189940,51.592486,-0.071675
+"Greater London","E31000046","Twickenham","Wholetime","30 South Road","TW2 5NT",514955,171980,51.435212,-0.347607
+"Greater London","E31000046","Wallington","Wholetime","19 Belmont Road","SM6 8TE",529017,164215,51.362375,-0.148136
+"Greater London","E31000046","Walthamstow","Wholetime","343 Forest Road","E17 5JR",536654,189715,51.589732,-0.028742
+"Greater London","E31000046","Wandsworth","Wholetime","45 West Hill, Wandsworth","SW18 1RL",525054,174592,51.456531,-0.201473
+"Greater London","E31000046","Wembley","Wholetime","591A Harrow Road","HA0 2EG",517685,185011,51.551743,-0.304083
+"Greater London","E31000046","Wennington","Wholetime","Wennington Road","RM13 9EE",554197,180915,51.506184,0.220397
+"Greater London","E31000046","West Hampstead","Wholetime","327B West End Lane","NW6 1RS",525395,185192,51.551674,-0.192848
+"Greater London","E31000046","West Norwood","Wholetime","210 Knight's Hill","SE27 0QA",531822,171359,51.425990,-0.105609
+"Greater London","E31000046","Whitechapel","Wholetime","27 Commercial Road","E1 1LD",534054,181352,51.515239,-0.069404
+"Greater London","E31000046","Willesden","Wholetime","59a Pound Lane","NW10 2HH",522376,184302,51.544400,-0.236617
+"Greater London","E31000046","Wimbledon","Wholetime","87 Kingston Road","SW19 1JN",525437,170042,51.415592,-0.197586
+"Greater London","E31000046","Woodford","Wholetime","2 Snakes Lane","IG8 0BS",540250,192000,51.609363,0.024059
+"Greater London","E31000046","Woodside","Wholetime","2 Long Lane, Addiscombe Road, Croydon","CR0 7AL",534950,166974,51.385871,-0.062350
+"Greater Manchester","E31000040","Agecroft","Wholetime","Bolton Road, Pendlebury","M27 8XS",379499,400988,53.505178,-2.310562
+"Greater Manchester","E31000040","Altrincham","Wholetime","43 Manchester Road, Broadheath, Altrincham","WA14 4RQ",376575,388762,53.395164,-2.353732
+"Greater Manchester","E31000040","Ashton-Under-Lyne","Wholetime","Slate Lane, Off Ashton Moss Way, Audenshaw","M34 5FS",392201,397886,53.477641,-2.118977
+"Greater Manchester","E31000040","Atherton","Wholetime","Gloucester Street, Atherton","M46 0JT",367346,403455,53.526735,-2.494045
+"Greater Manchester","E31000040","Blackley","Wholetime","Rochdale Road, Blackley, Manchester","r M9 7EQ",386074,403386,53.526949,-2.211540
+"Greater Manchester","E31000040","Bolton Central","Wholetime","Moor Lane, Bolton","BL3 5DB",371235,408843,53.575391,-2.435880
+"Greater Manchester","E31000040","Bolton North","Wholetime","Crompton Way, Bolton","BL1 8UP",372540,411290,53.597455,-2.416389
+"Greater Manchester","E31000040","Broughton (Greater Manchester)","Wholetime","Bury New Road, Broughton","n M7 4LE",382613,401599,53.510783,-2.263647
+"Greater Manchester","E31000040","Bury","Wholetime","Magdalene Road, Bury","BL9 0ES",380102,411278,53.597690,-2.302130
+"Greater Manchester","E31000040","Chadderton","Wholetime","Broadway, Chadderton","OL9 0JX",390568,405799,53.548739,-2.143823
+"Greater Manchester","E31000040","Cheadle","Wholetime","Turves Road, Cheadle Hulme","SK8 6AY",387028,386587,53.375977,-2.196450
+"Greater Manchester","E31000040","Eccles","Wholetime","Liverpool Road, Eccles","M30 0RZ",376363,398407,53.481847,-2.357647
+"Greater Manchester","E31000040","Farnworth","Wholetime","Albert Road, Farnworth, Bolton","BL4 9HF",373649,405629,53.546630,-2.399153
+"Greater Manchester","E31000040","Gorton","Wholetime","Birch Street, West Gorton, Manchester","M12 5NS",387177,396673,53.466638,-2.194624
+"Greater Manchester","E31000040","Heywood","Wholetime","Middleton Road, Heywood","OL10 2LU",386370,409309,53.580185,-2.207350
+"Greater Manchester","E31000040","Hindley","Wholetime","Borsdane Avenue, Hindley, Wigan","WN2 3QB",362397,403899,53.530385,-2.568748
+"Greater Manchester","E31000040","Hollins","Wholetime","Hollins Road, Hollins","OL8 3BD",391877,402890,53.522605,-2.123990
+"Greater Manchester","E31000040","Horwich","Mixed","Chorley New Road, Horwich, Bolton","BL6 5NL",363847,411138,53.595559,-2.547715
+"Greater Manchester","E31000040","Hyde","Wholetime","Railway Street, Hyde","SK14 1DF",394521,394695,53.448979,-2.083980
+"Greater Manchester","E31000040","Irlam","Mixed","Fairhills Road, Irlam","M44 6BA",372189,393807,53.440297,-2.420134
+"Greater Manchester","E31000040","Leigh","Wholetime","St Helens Road, Leigh","WN7 3PA",364509,398461,53.481664,-2.536271
+"Greater Manchester","E31000040","Littleborough","Mixed","Whitelees Road, Littleborough","OL15 8Du",393367,416669,53.646484,-2.101814
+"Greater Manchester","E31000040","Manchester Central","Wholetime","Thompson Street, New Cross, Manchester","r M4 5FP",384791,398956,53.487095,-2.230692
+"Greater Manchester","E31000040","Marple","Mixed","10 Hollins Lane, Marple","SK6 6AT",395893,388788,53.395897,-2.063227
+"Greater Manchester","E31000040","Moss Side","Wholetime","Denhill Road, Moss Side, Manchester","M15 5NR",383745,395937,53.459918,-2.246283
+"Greater Manchester","E31000040","Mossley","Mixed","Stamford Street, Mossley","OL5 0LN",396957,402305,53.517402,-2.047362
+"Greater Manchester","E31000040","Offerton","Wholetime","Lisburn Lane, Stockport","SK2 5NP",391792,388575,53.393934,-2.124908
+"Greater Manchester","E31000040","Oldham","Wholetime","Lees Road, Oldham","OL4 1JN",393776,405057,53.542118,-2.095391
+"Greater Manchester","E31000040","Philips Park","Wholetime","Philips Park, Briscoe Lane, Manchester","M40 2XG",386744,399306,53.490294,-2.201274
+"Greater Manchester","E31000040","Ramsbottom","Mixed","Stubbins Lane, Ramsbottom","BL0 0PS",379197,417566,53.654172,-2.316242
+"Greater Manchester","E31000040","Rochdale","Wholetime","Halifax Road, Rochdale","OL16 2LR",390585,414156,53.623854,-2.143822
+"Greater Manchester","E31000040","Sale","Wholetime","Cranleigh Drive, Sale, Manchester","M33 7NT",378261,392090,53.425141,-2.328609
+"Greater Manchester","E31000040","Salford","Wholetime","Liverpool Street, Salford","d M5 4LE",382107,398249,53.480655,-2.271100
+"Greater Manchester","E31000040","Stalybridge","Wholetime","Rassbottom Street, Stalybridge","SK15 1RF",395817,398671,53.484730,-2.064520
+"Greater Manchester","E31000040","Stockport","Wholetime","King Street West, Stockport","SK3 0DT",389016,389996,53.406664,-2.166703
+"Greater Manchester","E31000040","Stretford","Wholetime","Park Road, Stretford, Manchester","M32 8RJ",379034,395427,53.455176,-2.317215
+"Greater Manchester","E31000040","Whitefield","Wholetime","Bury New Road, Whitefield","M45 7SY",380475,406475,53.554534,-2.296192
+"Greater Manchester","E31000040","Whitehill","Wholetime","Whitehill Street West, Stockport","SK4 1NR",389076,391976,53.424454,-2.165855
+"Greater Manchester","E31000040","Wigan","Wholetime","Robin Park Road, Newtown, Wigan","WN5 0UU",356950,405141,53.541128,-2.651087
+"Greater Manchester","E31000040","Withington","Wholetime","Wilmslow Road, Withington, Manchester","M20 4AW",384926,392799,53.431748,-2.228360
+"Greater Manchester","E31000040","Wythenshawe","Wholetime","Brownley Road, Wythenshawe, Manchester","M22 5FG",383021,387254,53.381849,-2.256716
+"Hampshire and Isle of Wight","E31000048","Alresford","On-call","Pound Hill, Alresford","SO24 9BP",458562,132574,51.089498,-1.165208
+"Hampshire and Isle of Wight","E31000048","Alton","On-call","Butts Road, Alton","GU34 1LL",471442,138908,51.144961,-0.980136
+"Hampshire and Isle of Wight","E31000048","Andover","Mixed","London Street, Andover","SP10 2PF",436801,145383,51.206459,-1.474653
+"Hampshire and Isle of Wight","E31000048","Basingstoke","Mixed","West Ham Close, Basingstoke","RG22 6PH",461567,151964,51.263510,-1.119149
+"Hampshire and Isle of Wight","E31000048","Beaulieu","On-call","off High Street, Beaulieu","SO42 7YF",438818,102247,50.818501,-1.450384
+"Hampshire and Isle of Wight","E31000048","Bembridge","On-call","Bembridge Walls Road, Bembridge","PO35 5RH",464966,87747,50.685794,-1.081581
+"Hampshire and Isle of Wight","E31000048","Bishops Waltham","On-call","Lower Lane, Bishops Waltham","SO32 1AS",455386,117688,50.955950,-1.212807
+"Hampshire and Isle of Wight","E31000048","Bordon","On-call","Conde Way, Bordon, Hampshire","GU35 9XF",480121,134660,51.105658,-0.856904
+"Hampshire and Isle of Wight","E31000048","Botley","On-call","Winchester Street, Botley, Southampton","SO30 2EB",451401,113253,50.916458,-1.270176
+"Hampshire and Isle of Wight","E31000048","Brockenhurst","On-call","Lyndhurst Road, Brockenhurst","SO42 7RL",430222,102214,50.818687,-1.572379
+"Hampshire and Isle of Wight","E31000048","Burley","On-call","Ringwood Road, Burley","BH24 4BU",420751,103209,50.828113,-1.706737
+"Hampshire and Isle of Wight","E31000048","Cosham","Wholetime","85 Northern Rd, Cosham, Portsmouth","PO6 3AH",465670,105506,50.845349,-1.068539
+"Hampshire and Isle of Wight","E31000048","Cowes","On-call","Victoria Road, Cowes","PO31 7JJ",449364,95676,50.758596,-1.301513
+"Hampshire and Isle of Wight","E31000048","Droxford","On-call","Union Lane, Droxford","SO32 3QP",460539,118421,50.962059,-1.139356
+"Hampshire and Isle of Wight","E31000048","East Cowes","On-call","York Avenue, East Cowes","PO32 6RT",450460,95522,50.757108,-1.285997
+"Hampshire and Isle of Wight","E31000048","Eastleigh","Mixed","Steele Close, Eastleigh","SO53 3AA",443906,119647,50.974462,-1.376105
+"Hampshire and Isle of Wight","E31000048","Emsworth","On-call","North Street, Emsworth","PO10 7DD",474919,105965,50.848382,-0.937168
+"Hampshire and Isle of Wight","E31000048","Fareham","Mixed","Station Approach, Fareham","PO16 0HZ",457092,106268,50.853110,-1.190317
+"Hampshire and Isle of Wight","E31000048","Fleet","On-call","89 Connaught Road, Fleet","GU51 3LP",481060,153907,51.278550,-0.839213
+"Hampshire and Isle of Wight","E31000048","Fordingbridge","On-call","Station Road, Fordingbridge","SP6 1JN",414370,114186,50.926960,-1.796909
+"Hampshire and Isle of Wight","E31000048","Freshwater","On-call","Tennyson Road, Freshwater","PO40 9AG",433379,87179,50.683324,-1.528880
+"Hampshire and Isle of Wight","E31000048","Gosport","Mixed","Privett Road, Gosport","PO12 3SR",459937,99588,50.792759,-1.150995
+"Hampshire and Isle of Wight","E31000048","Grayshott","On-call","Headley Road, Grayshott","GU26 6TZ",487854,135330,51.110577,-0.746356
+"Hampshire and Isle of Wight","E31000048","Hamble","On-call","Hamble Lane, Hamble","SO31 4JR",447825,106813,50.858867,-1.321882
+"Hampshire and Isle of Wight","E31000048","Hardley","On-call","Falconer Court, Hardley, Southampton","SO45 2PY",442995,104662,50.839913,-1.390725
+"Hampshire and Isle of Wight","E31000048","Hartley Wintney","On-call","Brew House Lane, Hartley Wintney","RG27 8QA",476938,156976,51.306703,-0.897652
+"Hampshire and Isle of Wight","E31000048","Havant","Mixed","Park Way, Havant","PO9 1HH",471396,106443,50.853115,-0.987081
+"Hampshire and Isle of Wight","E31000048","Hayling Island","On-call","103 Elm Grove, Hayling Island","PO11 9ED",472169,99647,50.791934,-0.977436
+"Hampshire and Isle of Wight","E31000048","Hightown","Wholetime","35 Coates Road, Sholing","SO19 0HW",446896,111640,50.902401,-1.334533
+"Hampshire and Isle of Wight","E31000048","Horndean","On-call","Blendworth Lane, Horndean","PO8 0AA",470739,113141,50.913427,-0.995161
+"Hampshire and Isle of Wight","E31000048","Hythe (Hampshire)","On-call","New Road, Hythe","SO45 6BN",442424,107754,50.867749,-1.398505
+"Hampshire and Isle of Wight","E31000048","Kingsclere","On-call","George Street, Kingsclere","RG20 5NQ",452831,158659,51.324587,-1.243196
+"Hampshire and Isle of Wight","E31000048","Liphook","On-call","36 Midhurst Road, Liphook","GU30 7DY",484012,131257,51.074518,-0.802158
+"Hampshire and Isle of Wight","E31000048","Lymington","On-call","Avenue Road, Lymington","SO41 9GJ",432052,95679,50.759825,-1.546941
+"Hampshire and Isle of Wight","E31000048","Lyndhurst","On-call","Southampton Road, Lyndhurst","SO43 7BQ",430306,108231,50.872664,-1.570791
+"Hampshire and Isle of Wight","E31000048","New Milton","On-call","Gore Road, New Milton","BH25 6RX",424206,94855,50.753154,-1.655337
+"Hampshire and Isle of Wight","E31000048","Newport (Isle of Wight)","Mixed","South St, Newport","PO30 1JQ",450144,89060,50.699100,-1.291225
+"Hampshire and Isle of Wight","E31000048","Odiham","On-call","Western Lane, Dunleys Hill","RG29 1DT",473589,151043,51.253815,-0.946921
+"Hampshire and Isle of Wight","E31000048","Overton","On-call","Station Road, Overton","RG25 3DZ",451760,149874,51.245681,-1.259836
+"Hampshire and Isle of Wight","E31000048","Petersfield","On-call","Swan Street, Petersfield","GU32 3AJ",474332,123348,51.004709,-0.941981
+"Hampshire and Isle of Wight","E31000048","Portchester","On-call","Kelvin Grove, Portchester","PO16 8LD",461794,105876,50.849148,-1.123579
+"Hampshire and Isle of Wight","E31000048","Redbridge","Wholetime","Redbridge Hill, Southampton","SO16 4LZ",438887,114255,50.926517,-1.448145
+"Hampshire and Isle of Wight","E31000048","Ringwood","On-call","67 Christchurch Road, Ringwood","stchurch",415044,104944,50.843827,-1.787725
+"Hampshire and Isle of Wight","E31000048","Romsey","On-call","Alma Road, Romsey","SO51 8EB",435703,121285,50.989837,-1.492760
+"Hampshire and Isle of Wight","E31000048","Rushmoor","Mixed","8 Lynchford Road, Farnborough","GU14 6BF",487095,153475,51.273830,-0.752671
+"Hampshire and Isle of Wight","E31000048","Ryde","Mixed","Nicholson Road, Ryde","PO33 1BE",459777,91383,50.719018,-1.154707
+"Hampshire and Isle of Wight","E31000048","Sandown","On-call","East Yar Road, Sandown","PO36 9AY",460123,85175,50.663197,-1.150715
+"Hampshire and Isle of Wight","E31000048","Shanklin","On-call","Landguard Road, Shanklin","PO37 7HT",458126,81745,50.632503,-1.179491
+"Hampshire and Isle of Wight","E31000048","Southsea","Wholetime","Somers Road, Southsea","PO5 4LU",464800,99955,50.795689,-1.081913
+"Hampshire and Isle of Wight","E31000048","St Marys (Hampshire)","Wholetime","St Mary's Road, Southampton","SO14 0BJ",442372,112441,50.909907,-1.398801
+"Hampshire and Isle of Wight","E31000048","Stockbridge","On-call","High Street, Stockbridge","SO20 6HF",435727,135052,51.113679,-1.490977
+"Hampshire and Isle of Wight","E31000048","Sutton Scotney","On-call","Oxford Road, Sutton Scotney","SO21 3JH",446384,139583,51.153622,-1.338176
+"Hampshire and Isle of Wight","E31000048","Tadley","On-call","Franklin Avenue, Tadley","RG26 4ER",459593,162290,51.356566,-1.145558
+"Hampshire and Isle of Wight","E31000048","Totton","On-call","Testwood Lane, Totton","SO40 3AP",436071,113596,50.920692,-1.488176
+"Hampshire and Isle of Wight","E31000048","Ventnor","On-call","South Street, Ventnor","PO38 1NG",456726,77634,50.595702,-1.199939
+"Hampshire and Isle of Wight","E31000048","Waterlooville","On-call","Forest End, Waterlooville","PO7 7PS",467915,109282,50.879087,-1.036083
+"Hampshire and Isle of Wight","E31000048","Whitchurch (Hampshire)","On-call","Church Street, Whitchurch","RG28 7AD",446198,147972,51.229093,-1.339802
+"Hampshire and Isle of Wight","E31000048","Wickham","On-call","Mill Lane, Wickham, Fareham","PO17 5HY",457431,111684,50.901756,-1.184653
+"Hampshire and Isle of Wight","E31000048","Winchester","Mixed","Easton Lane, Winnall, Winchester","SO23 0LF",448491,129703,51.068558,-1.298401
+"Hampshire and Isle of Wight","E31000048","Yarmouth","On-call","Station Road, Yarmouth","PO41 0QT",435735,89410,50.703247,-1.495318
+"Hampshire and Isle of Wight","E31000048","Yateley","On-call","Reading Road, Yateley","GU46 7UD",482484,160649,51.339537,-0.818709
+"Hereford and Worcester","E31000018","Broadway","On-call","Keytes Lane, Broadway","WR12 7DP",409935,237472,52.035566,-1.856583
+"Hereford and Worcester","E31000018","Bromsgrove","Mixed","North District HQ, Slideslow Drive, Bromsgrove","B60 1GN",396668,271287,52.339652,-2.050329
+"Hereford and Worcester","E31000018","Bromyard","On-call","New Road, Bromyard","HR7 4AJ",365307,254579,52.188382,-2.508938
+"Hereford and Worcester","E31000018","Droitwich Spa","Mixed","Friar Street, Droitwich","WR9 8EQ",389779,263510,52.269649,-2.151202
+"Hereford and Worcester","E31000018","Eardisley","On-call","Kington Road, Eardisley","HR3 6NS",331321,249049,52.135453,-3.004845
+"Hereford and Worcester","E31000018","Evesham","Mixed","Abbey Road, Evesham","WR11 4BY",403316,243348,52.088472,-1.953017
+"Hereford and Worcester","E31000018","Ewyas Harold","On-call","Elmdale, Ewyas Harold","HR2 0JA",339577,228499,51.951676,-2.880569
+"Hereford and Worcester","E31000018","Fownhope","On-call","Court Orchard, Fownhope","HR1 4NY",357814,234584,52.008076,-2.616010
+"Hereford and Worcester","E31000018","Hereford","Mixed","West District HQ, St Owen Street, Hereford","HR1 2JW",351530,239701,52.053563,-2.708309
+"Hereford and Worcester","E31000018","Kingsland","On-call","Arbour Lane, Kingsland","HR6 9SF",344232,261245,52.246546,-2.818244
+"Hereford and Worcester","E31000018","Kington","On-call","Churchill Road, Kington","HR5 3AJ",329409,256662,52.203645,-3.034361
+"Hereford and Worcester","E31000018","Ledbury","On-call","Bye Street, Ledbury","HR8 2AG",370920,237702,52.036952,-2.425344
+"Hereford and Worcester","E31000018","Leintwardine","On-call","Rosemary Lane, Leintwardine","SY7 0LP",340591,273839,52.359374,-2.873793
+"Hereford and Worcester","E31000018","Leominster","On-call","Broad Street, Leominster","HR6 8DD",349633,259338,52.229880,-2.738887
+"Hereford and Worcester","E31000018","Malvern","Mixed","South District HQ, Worcester Road, Marlvern","WR14 1TD",378290,247536,52.125703,-2.318535
+"Hereford and Worcester","E31000018","Pebworth","On-call","Stratford Road, Pebworth, Statford-upon-Avon","CV37 8XU",413072,246355,52.115364,-1.810516
+"Hereford and Worcester","E31000018","Pershore","On-call","Defford Road, Pershore","WR10 1HZ",394791,245398,52.106886,-2.077471
+"Hereford and Worcester","E31000018","Peterchurch","On-call","Valley View Road, Peterchurch","HR2 0RU",334387,238908,52.044666,-2.958101
+"Hereford and Worcester","E31000018","Redditch","Mixed","Birmingham Road, Redditch","B97 6EL",404095,268580,52.315312,-1.941351
+"Hereford and Worcester","E31000018","Ross-on-Wye","On-call","Gloucester Road, Ross-on-Wye","HR9 7NJ",361010,224043,51.913543,-2.568250
+"Hereford and Worcester","E31000018","Tenbury Wells","On-call","Worcester Road, Burford, Tenbury Wells","WR15 8AR",359638,268623,52.314221,-2.593496
+"Hereford and Worcester","E31000018","Upton upon Severn","On-call","Minge Lane, Upton upon Severn","WR8 0NN",395120,240122,52.059275,-2.218443
+"Hereford and Worcester","E31000018","Whitchurch (Herefordshire)","On-call","School Road, Whitchurch","HR9 6DB",355090,217568,51.854884,-2.653466
+"Hereford and Worcester","E31000018","Worcester","Mixed","McKenzie Way, Worcester","WR4 9GN",385851,255487,52.197432,-2.208426
+"Hereford and Worcester","E31000018","Wyre Forest","Mixed","Stourport Road, Kidderminster","DY11 7FL",381830,273872,52.362580,-2.268207
+"Hertfordshire","E31000019","Baldock","Mixed","Weston Way, Baldock","SG7 6EY",524268,233346,51.984677,-0.191593
+"Hertfordshire","E31000019","Berkhamsted","On-call","Castle Street, Berkhamsted","HP4 2DW",499201,207925,51.761179,-0.559684
+"Hertfordshire","E31000019","Bishops Stortford","Mixed","Patmore Close, Bishops Stortford","CM23 2PY",547545,221853,51.875744,0.141357
+"Hertfordshire","E31000019","Borehamwood","Wholetime","Elstree Way, Borehamwood","WD6 1JP",519965,197001,51.659000,-0.267062
+"Hertfordshire","E31000019","Buntingford","On-call","Station Road, Buntingford","SG9 9HU",567407,229193,51.944619,-0.016844
+"Hertfordshire","E31000019","Cheshunt","Mixed","College Road, Cheshunt","EN8 9LT",535685,202215,51.702281,-0.037908
+"Hertfordshire","E31000019","Garston","Wholetime","530 St Albans Road, Watford","WD24 7RX",511153,199212,51.680682,-0.393698
+"Hertfordshire","E31000019","Harpenden","On-call","Leyton Road, Harpenden","AL5 2HU",513517,213885,51.812081,-0.354737
+"Hertfordshire","E31000019","Hatfield","Wholetime","Wellfield Road, Hatfield","AL10 0DA",522082,209200,51.768175,-0.232217
+"Hertfordshire","E31000019","Hemel Hempstead","Wholetime","Queensway, Hemel Hempstead","HP2 5HA",505636,207668,51.757747,-0.470902
+"Hertfordshire","E31000019","Hertford","Mixed","Old London Road, Hertford","SG13 7LD",533096,212622,51.796418,-0.071371
+"Hertfordshire","E31000019","Hitchin","Mixed","Newtons Way, Hitchin","SG4 9JR",518952,228794,51.944936,-0.270802
+"Hertfordshire","E31000019","Hoddesdon","On-call","Burford Street, Hoddesdon","EN11 8JW",537386,209077,51.763527,-0.010603
+"Hertfordshire","E31000019","Kings Langley","On-call","Common Lane, Kings Langley","WD4 8BP",507067,202945,51.715053,-0.451628
+"Hertfordshire","E31000019","Markyate","On-call","4 Buckwood Road, Markyate","AL3 8LF",506146,216364,51.835808,-0.460857
+"Hertfordshire","E31000019","Much Hadham","On-call","High Street, Much Hadham","SG10 6DF",542678,218638,51.848112,0.069961
+"Hertfordshire","E31000019","Potters Bar","Wholetime","Mutton Lane, Potters Bar","EN6 2HF",525508,200960,51.693369,-0.185547
+"Hertfordshire","E31000019","Redbourn","On-call","High Street, Redbourn","AL3 7PQ",510681,212555,51.800696,-0.396282
+"Hertfordshire","E31000019","Rickmansworth","Wholetime","Rectory Road, Rickmansworth","WD3 1FJ",505463,194462,51.639131,-0.477482
+"Hertfordshire","E31000019","Royston","Mixed","Baldock Street, Royston","SG8 5BD",535307,240726,52.048417,-0.028294
+"Hertfordshire","E31000019","Sawbridgeworth","On-call","Station Road, Sawbridgeworth","CM21 9AY",548377,215113,51.814957,0.151126
+"Hertfordshire","E31000019","St Albans","Wholetime","153 London Road, St Albans","AL1 1TQ",516652,205690,51.737787,-0.312032
+"Hertfordshire","E31000019","Stevenage","Wholetime","t George's Way, Stevenage","SG1 1HS",524041,223963,51.900413,-0.198541
+"Hertfordshire","E31000019","Tring","On-call","Brook Street, Tring","HP23 5ED",492553,211649,51.795843,-0.659335
+"Hertfordshire","E31000019","Ware","On-call","Baldock Street, Ware","SG12 9DR",535567,214705,51.814542,-0.034747
+"Hertfordshire","E31000019","Watford","Wholetime","223-229 Lower High Street, Watford","WD17 2AG",511538,195976,51.651522,-0.389178
+"Hertfordshire","E31000019","Welwyn","On-call","Hertford Road, Welwyn, Welwyn Garden City","AL6 9EP",523261,215962,51.828685,-0.212724
+"Hertfordshire","E31000019","Welwyn Garden City","Mixed","Bridge Road East, Welwyn Garden City","AL7 1LP",524865,212727,51.799258,-0.190625
+"Hertfordshire","E31000019","Wheathampstead","On-call","Marford Road, Wheathampstead","AL4 8AY",217790,213920,51.811513,-0.292770
+"Humberside","E31000020","Barton","On-call","Holydyke, Barton upon Humber, North Lincolnshire","DN18 5PR",502900,421930,53.683976,-0.442938
+"Humberside","E31000020","Beverley","On-call","New Walkergate, Beverley, East Yorkshire","HU17 9EQ",503070,439800,53.843069,-0.428209
+"Humberside","E31000020","Bransholme","Wholetime","Noddle Hill Way, Hull, East Yorkshire","HU7 4SH",511360,433030,53.784581,-0.310803
+"Humberside","E31000020","Bridlington","Mixed","Bessingby Road, Bridlington, East Yorkshire","YO16 4TS",517300,466660,54.083639,-0.211033
+"Humberside","E31000020","Brigg","On-call","Grammar School Road, Brigg, North Lincolnshire","DN20 8AA",500380,407230,53.553261,-0.489706
+"Humberside","E31000020","Brough","On-call","Saltgrounds Road, Hull, East Yorkshire","HU15 1EQ",494620,426965,53.725080,-0.580227
+"Humberside","E31000020","Calvert Lane","Wholetime","Calvert Lane, Hull, East Yorkshire","HU4 6BL",505858,428772,53.745709,-0.394313
+"Humberside","E31000020","Cleethorpes","On-call","Poplar Road, Cleethorpes, North East Lincolnshire","DN35 8BL",530290,408860,53.560192,-0.034434
+"Humberside","E31000020","Clough Road","Wholetime","Clough Road, Hull, East Yorkshire","HU6 7PL",509522,431462,53.768026,-0.339947
+"Humberside","E31000020","Crowle","On-call","Fieldside, Crowle, North Lincolnshire","DN17 4HL",477460,413070,53.607864,-0.832193
+"Humberside","E31000020","Driffield","On-call","Bridlington Road, Driffield, East Yorkshire","YO25 5HN",502810,457450,54.008831,-0.431675
+"Humberside","E31000020","East Hull","Wholetime","The Jean Bishop Integrated Care Centre, 63-69 Lister Drive, Hull, East Yorkshire","HU9 2BL",512646,430261,53.754937,-0.301435
+"Humberside","E31000020","Epworth","On-call","Tottermire Lane, Epworth, North Lincolnshire","DN9 1JR",478020,404230,53.527923,-0.826367
+"Humberside","E31000020","Goole","Mixed","Anderson Road, Goole, East Yorkshire","DN14 6XF",473240,423610,53.702572,-0.890227
+"Humberside","E31000020","Hornsea","On-call","Southgate, Hornsea, East Yorkshire","HU18 1RE",519760,447590,53.905043,-0.170920
+"Humberside","E31000020","Howden","On-call","Hull Road, Howden, East Yorkshire","DN14 7AQ",475820,428560,53.747989,-0.856487
+"Humberside","E31000020","Hull Central","Wholetime","33 Pearson Street, Hull, East Yorkshire","HU2 8NH",510000,429198,53.747832,-0.348144
+"Humberside","E31000020","Immingham East","Wholetime","Kiln Lane, Stallingborough, North East Lincolnshire","DN41 8TH",520441,413608,53.605142,-0.181139
+"Humberside","E31000020","Kirton In Lindsey","On-call","6 West Cross Street, Kirton in Lindsey, North Lincolnshire","DN21 4DN",493770,398390,53.473478,-0.591788
+"Humberside","E31000020","Market Weighton","On-call","Cliffe Road, Market Weighton, East Yorkshire","YO43 3BP",488269,441557,53.860374,-0.661913
+"Humberside","E31000020","Patrington","On-call","Northside, Patrington, East Yorkshire","HU12 0PA",531200,422550,53.684322,-0.012590
+"Humberside","E31000020","Peaks Lane","Wholetime","Grimsby, North East Lincolnshire","DN32 9RS",527770,407990,53.553165,-0.074358
+"Humberside","E31000020","Pocklington","On-call","Station Road, Pocklington, East Yorkshire","YO42 2SQ",480050,449090,53.929154,-0.779152
+"Humberside","E31000020","Preston (Humberside)","On-call","Station Road, Preston, East Yorkshire","HU12 8UY",518980,429950,53.754213,-0.198882
+"Humberside","E31000020","Scunthorpe","Mixed","Laneham Street, Scunthorpe, North Lincolnshire","DN15 6JP",489110,411220,53.588660,-0.651445
+"Humberside","E31000020","Snaith","On-call","Buttermarket, Snaith, East Yorkshire","DN14 9HW",464220,421950,53.691974,-1.029955
+"Humberside","E31000020","Waltham","On-call","Station Road, Waltham, North East Lincolnshire","DN37 0PP",526500,404020,53.518524,-0.092673
+"Humberside","E31000020","Winterton","On-call","Earlsgate, Winterton, North Lincolnshire","DN15 9ST",491750,418250,53.654259,-0.604185
+"Humberside","E31000020","Withernsea","On-call","Walter Street, Withernsea, East Yorkshire","HU19 2AD",533960,428030,53.732389,0.029838
+"Isles Of Scilly","E31000039","Bryher","On-call","Timmy's Hill, South'Ard, Bryher, Isles of Scilly","TR23 0PR",87878,14962,49.953050,-6.352958
+"Isles Of Scilly","E31000039","St Agnes","On-call","Town Farm, Old Lane, Isles of Scilly","TR22 0PL",88139,8226,49.892790,-6.343850
+"Isles Of Scilly","E31000039","St Martins","On-call","St Martins Road, Churchtown, St Martins, Isles of Scilly","TR25 0QL",92792,15738,49.965980,-6.299800
+"Isles Of Scilly","E31000039","St Marys (Isles of Scilly)","On-call","Porthmellon Business Park, St Mary's, Isles of Scilly","TR21 0JY",90867,10668,49.916110,-6.307875
+"Isles Of Scilly","E31000039","Tresco","On-call","New Grimsby, Tresco, Isles of Scilly","TR24 0QE",88874,15275,49.956750,-6.338842
+"Kent","E31000022","Aldington","On-call","Lympne Road, Aldington","TN25 7DJ",606215,136705,51.092521,0.943549
+"Kent","E31000022","Ash-cum-Ridley","On-call","Chapel Wood Road, Ash","TN15 7BF",560026,165183,51.363323,0.297440
+"Kent","E31000022","Ashford","Mixed","Henwood Industrial Estate, Kingswood, Ashford","TN24 8YF",601674,142893,51.150001,0.881995
+"Kent","E31000022","Aylesham","On-call","Boulevard Courrieres, Aylesham","CT3 3DU",623419,152127,51.224615,1.198354
+"Kent","E31000022","Borough Green","On-call","Western Road, Borough Green","TN15 8AQ",560681,157378,51.292701,0.303236
+"Kent","E31000022","Canterbury","Wholetime","Upper Bridge Street, Canterbury","CT1 2NH",615042,157459,51.275681,1.082014
+"Kent","E31000022","Channel Tunnel Emergency Response Centre","Wholetime","Not known","Not known",620874,137738,51.096389,1.153122
+"Kent","E31000022","Charing","On-call","School Lane, Charing","TN27 0JN",595023,149679,51.212921,0.790981
+"Kent","E31000022","Chatham","Wholetime","Watling Street, Chatham","ME5 7HQ",577936,166851,51.372731,0.555260
+"Kent","E31000022","Chilham","On-call","Taylors Hill,  Chilham","CT4 8BZ",606619,153617,51.244229,0.958961
+"Kent","E31000022","Cliffe","On-call","Church Street, Cliffe","ME3 7QB",573604,176465,51.460400,0.497673
+"Kent","E31000022","Cranbrook","On-call","High Street, Cranbrook","TN17 3EN",577178,135942,51.095422,0.528911
+"Kent","E31000022","Dartford","Wholetime","Watling Street, Dartford","DA2 6EG",556101,173565,51.439528,0.244711
+"Kent","E31000022","Deal","Mixed","London Road, Deal","CT14 9TB",637245,152546,51.222724,1.396188
+"Kent","E31000022","Dover","Mixed","Ladywell, Dover","CT16 1DG",631603,141789,51.128532,1.308784
+"Kent","E31000022","Dymchurch","On-call","Mill Road, Dymchurch","TN29 0NY",609939,129247,51.024183,0.992271
+"Kent","E31000022","Eastchurch","On-call","Church Road, Eastchurch","ME12 4DH",598532,170400,51.397885,0.852553
+"Kent","E31000022","Eastry","On-call","Mill Lane, Eastry","CT13 0JW",630903,154677,51.244443,1.306927
+"Kent","E31000022","Edenbridge","On-call","High Street, Edenbridge","TN8 5AY",544397,145900,51.194082,0.065158
+"Kent","E31000022","Faversham","Mixed","Ashford Road, Faversham","ME13 8XL",601400,160506,51.307966,0.888298
+"Kent","E31000022","Folkestone","Mixed","Park Farm Road, Folkestone","CT19 5LT",622416,136772,51.087101,1.174570
+"Kent","E31000022","Grain","On-call","Chapel Road, Grain","ME3 0BT",588459,176460,51.455742,0.711336
+"Kent","E31000022","Hawkhurst","On-call","Ockley Road, Hawkhurst","TN18 4DS",576125,130733,51.048914,0.511423
+"Kent","E31000022","Headcorn","On-call","Station Road, Headcorn","TN27 9SA",583740,144112,51.166720,0.626681
+"Kent","E31000022","Herne Bay","Mixed","High Street, Herne Bay","CT6 5NG",617876,168254,51.371462,1.128913
+"Kent","E31000022","Hoo","On-call","St Werburgh Crescent, Hoo","ME3 9HL",577762,172101,51.420036,0.555309
+"Kent","E31000022","Hythe (Kent)","On-call","Wakefield Road, Hythe","CT21 6HU",615752,134172,51.066318,1.077957
+"Kent","E31000022","Larkfield","Mixed","New Hythe Lane, Larkfield","ME20 6PP",570293,158644,51.301410,0.441542
+"Kent","E31000022","Lenham","On-call","High Street, Lenham","ME17 2QB",589753,152025,51.235802,0.716862
+"Kent","E31000022","Lydd","On-call","High Street, Lydd","TN29 9AN",603994,120707,50.949628,0.902754
+"Kent","E31000022","Maidstone","Wholetime","Loose Road, Maidstone","ME15 9TX",576575,153612,51.254332,0.529010
+"Kent","E31000022","Marden","On-call","Pattenden Lane, Marden","TN12 9QJ",574175,144797,51.175910,0.490276
+"Kent","E31000022","Margate","Mixed","Grovesnor Gardens, Margate","CT9 1LF",635425,170379,51.383607,1.382076
+"Kent","E31000022","New Romney","On-call","Church Road, New Romney","TN28 8EX",606427,124737,50.985041,0.939734
+"Kent","E31000022","Paddock Wood","On-call","Maidstone Road, Paddock Wood","TN12 8DF",566818,144307,51.173611,0.384853
+"Kent","E31000022","Rainham","On-call","Solomon Road, Rainham","ME8 8ED",581942,166180,51.365449,0.612179
+"Kent","E31000022","Ramsgate","Mixed","Newington Road, Ramsgate","CT11 0QX",638109,164917,51.339470,1.402189
+"Kent","E31000022","Rochester","Wholetime","Marconi Way, Rochester","ME1 2XQ",574632,165148,51.358380,0.508120
+"Kent","E31000022","Sandwich","On-call","Ash Road, Sandwich","CT13 9HZ",632567,158528,51.278415,1.333319
+"Kent","E31000022","Sevenoaks","Mixed","London Road, Sevenoaks","TN13 2HY",551902,155607,51.279413,0.176613
+"Kent","E31000022","Sheppey","Mixed","High Street, Sheerness","ME12 1UN",592265,174578,51.437491,0.764937
+"Kent","E31000022","Sittingbourne","Mixed","St Michaels Road, Sittingbourne","ME10 3DN",590885,163753,51.340686,0.739432
+"Kent","E31000022","Southborough","On-call","London Road, Southborough","TN4 0BB",558202,141854,51.154043,0.260715
+"Kent","E31000022","Strood","Wholetime","Gravesend Road, Strood","ME2 3QT",572482,170014,51.402981,0.478438
+"Kent","E31000022","Swanley","On-call","London Road, Swanley","BR8 7AE",551251,168699,51.397085,0.172908
+"Kent","E31000022","Swanscombe","On-call","The Grove, Swanscombe","DA10 0AD",560562,174634,51.447878,0.309253
+"Kent","E31000022","Tenterden","On-call","Ashford Road, Tenterden","TN30 6BT",588830,134622,51.079734,0.694427
+"Kent","E31000022","Teynham","On-call","Station Road, Teynham","ME9 9SN",595409,162663,51.329452,0.803653
+"Kent","E31000022","Thames-Side","Wholetime","Coldharbour Road, Northfleet","DA11 8NT",563700,172179,51.424989,0.353182
+"Kent","E31000022","Tonbridge","Mixed","Vale Road, Tonbridge","TN9 1SW",559793,146446,51.194839,0.285612
+"Kent","E31000022","Tunbridge Wells","Mixed","Grove Hill Road, Tunbridge Wells","TN1 1SD",558727,139115,51.129187,0.267076
+"Kent","E31000022","Westerham","On-call","Croydon Road, Westerham","TN16 1TS",544394,154104,51.267768,0.068460
+"Kent","E31000022","Westgate","On-call","Osbourn Avenue, Westgate","CT8 8NH",632101,169672,51.378605,1.333843
+"Kent","E31000022","Whitfield","On-call","Sandwich Road, Whitfield","CT16 3LZ",630153,145337,51.160985,1.290365
+"Kent","E31000022","Whitstable","Mixed","Borstal Hill, Whitstable","CT5 4NA",610466,165441,51.349045,1.021154
+"Kent","E31000022","Wingham","On-call","Staple Road, Wingham","CT3 1AL",624564,157158,51.269322,1.217949
+"Kent","E31000022","Wye","On-call","Little Chequers, Wye","TN25 5DT",605252,146664,51.182312,0.935386
+"Lancashire","E31000023","Bacup","Mixed","Pennine Road, Bacup","OL13 9PZ",387201,422202,53.696099,-2.195319
+"Lancashire","E31000023","Bamber Bridge","Mixed","Cuerden Way, Bamber Bridge","PR5 6BJ",355932,425388,53.723024,-2.669323
+"Lancashire","E31000023","Barnoldswick","On-call","Wellhouse Road, Barnoldswick","BB8 6DB",387897,446838,53.917542,-2.185756
+"Lancashire","E31000023","Bispham","Wholetime","Redbank Road, Bispham","FY2 9EA",331317,439993,53.851607,-3.045563
+"Lancashire","E31000023","Blackburn","Wholetime","Byrom Street, Blackburn","BB2 2LE",367976,427523,53.743094,-2.487028
+"Lancashire","E31000023","Blackpool","Wholetime","62 Forest Gate, Blackpool","FY3 9RA",332273,436273,53.818303,-3.030212
+"Lancashire","E31000023","Bolton Le Sands","On-call","By Pass Road, Bolton Le Sands","LA5 8JD",348170,467853,54.103939,-2.794154
+"Lancashire","E31000023","Burnley","Wholetime","Belvedere Road, Burnley","BB10 3AA",384845,433076,53.793771,-2.231538
+"Lancashire","E31000023","Carnforth","On-call","Market Street, Carnforth","LA5 9JU",349813,470677,54.129481,-2.769500
+"Lancashire","E31000023","Chorley","Mixed","West Way, Euxton, Chorley","PR7 6DH",356714,418645,53.662487,-2.656529
+"Lancashire","E31000023","Clitheroe","On-call","Princess Avenue, Clitheroe","BB7 2AL",374565,442367,53.876872,-2.388360
+"Lancashire","E31000023","Colne","On-call","Craddock Road, Colne","BB8 0JZ",389174,440028,53.856364,-2.166070
+"Lancashire","E31000023","Darwen","Mixed","Union Street, Darwen","BB3 0DA",369197,422439,53.697474,-2.468008
+"Lancashire","E31000023","Earby","On-call","Jago Road, Earby","BB18 6YD",390475,446147,53.911386,-2.146484
+"Lancashire","E31000023","Fleetwood","Mixed","Radcliffe Road, Fleetwood","FY7 6UJ",332980,447115,53.915826,-3.021848
+"Lancashire","E31000023","Fulwood","Wholetime","Garstang Road, Fulwood, Preston","PR2 3LH",352879,433797,53.798331,-2.716873
+"Lancashire","E31000023","Garstang","On-call","Green Lane West, Garstang","PR3 1NJ",348826,446124,53.908731,-2.780459
+"Lancashire","E31000023","Great Harwood","On-call","Queen Street, Great Harwood","BB6 7AL",373511,432363,53.786907,-2.403526
+"Lancashire","E31000023","Haslingden","On-call","Manchester Road, Haslingden","BB4 6NL",378775,422951,53.702555,-2.322982
+"Lancashire","E31000023","Hornby","On-call","Main Street, Hornby","LA2 8JY",358426,468688,54.112376,-2.637432
+"Lancashire","E31000023","Hyndburn","Mixed","Hyndburn Road, Church","BB5 4EQ",374866,428918,53.756011,-2.382679
+"Lancashire","E31000023","Lancaster","Mixed","Cable Street, Lancaster","LA1 1HH",347805,461966,54.050998,-2.798719
+"Lancashire","E31000023","Leyland","Wholetime","Broadfield Drive, Leyland","PR25 1LB",353671,421973,53.692136,-2.703073
+"Lancashire","E31000023","Longridge","On-call","Whittingham Road, Longridge","PR3 2AB",359958,437143,53.828998,-2.609844
+"Lancashire","E31000023","Lytham","On-call","Station Road, Lytham","FY8 5DJ",336987,427312,53.738367,-2.956787
+"Lancashire","E31000023","Morecambe","Mixed","Westgate, Morecambe","LA4 4TA",343872,463072,54.060523,-2.858989
+"Lancashire","E31000023","Nelson","Mixed","Bradley Road, Nelson","BB9 7QH",387157,438138,53.839304,-2.211851
+"Lancashire","E31000023","Ormskirk","Mixed","County Road, Ormskirk","L39 3LU",340933,407903,53.564400,-2.893276
+"Lancashire","E31000023","Padiham","On-call","Station Road, Padiham","BB12 8EA",379391,433858,53.800611,-2.314383
+"Lancashire","E31000023","Penwortham","Wholetime","Leyland Road, Penwortham","PR1 9QD",353216,427797,53.744438,-2.710845
+"Lancashire","E31000023","Preesall","On-call","Sandy Lane, Preesall","FY6 0EJ",336283,448093,53.925032,-2.971773
+"Lancashire","E31000023","Preston (Lancashire)","Wholetime","Blackpool Road, Preston","PR1 6US",355332,430857,53.772125,-2.679208
+"Lancashire","E31000023","Rawtenstall","Mixed","Queens Square, Rawtenstall","BB4 6AB",381011,422652,53.699954,-2.289094
+"Lancashire","E31000023","Silverdale","On-call","Emesgate Lane, Silverdale","LA5 0RF",346252,475222,54.169964,-2.824799
+"Lancashire","E31000023","Skelmersdale","Mixed","Tanhouse Road, Skelmersdale","WN8 9NN",349259,405483,53.543523,-2.767188
+"Lancashire","E31000023","South Shore","Wholetime","St Annes Road, Blackpool","FY4 3AP",331369,433932,53.797147,-3.043418
+"Lancashire","E31000023","St Annes","Mixed","St Andrews Road North, St Annes","FY8 2JQ",331970,429307,53.755664,-3.033274
+"Lancashire","E31000023","Tarleton","On-call","Hesketh Lane, Tarleton","PR4 6UB",345240,420792,53.680705,-2.830528
+"Lancashire","E31000023","Wesham","On-call","Fleetwood Road, Wesham","PR4 3BY",341566,433415,53.793748,-2.888534
+"Leicestershire","E31000024","Ashby de la Zouch","On-call","Wilfred Place, Ashby de la Zouch","LE65 2GW",435462,316372,52.743816,-1.476128
+"Leicestershire","E31000024","Billesdon","On-call","Rolleston Road, Billesdon","LE7 9AA",472160,302359,52.614221,-0.935681
+"Leicestershire","E31000024","Birstall","Wholetime","1 Birstall Meadow Road, Birstall","LE4 3BS",459016,310656,52.689422,-1.128319
+"Leicestershire","E31000024","Castle Donington","Wholetime","Building 97, Beverley Road, East Midlands Airport, Castle Donington","DE74 2SA",445804,325627,52.826232,-1.321666
+"Leicestershire","E31000024","Central","Wholetime","Lancaster Place, Lancaster Road","LE1 7HB",459138,303397,52.625122,-1.127780
+"Leicestershire","E31000024","Coalville","Mixed","Broad St, Coalville","LE67 3PU",442665,313604,52.718415,-1.369796
+"Leicestershire","E31000024","Eastern","Wholetime","Hasting Road, Leicester","LE5 0HL",460966,305617,52.644875,-1.100384
+"Leicestershire","E31000024","Hinckley","MIxed","Leicester Road, Hinckley","LE10 1LW",443066,294158,52.543580,-1.366389
+"Leicestershire","E31000024","Kibworth","On-call","Fleckney Road, Kibworth","LE8 0HQ",467595,293666,52.536670,-1.004876
+"Leicestershire","E31000024","Loughborough","Wholetime","Epinal Way, Loughborough","LE11 3GE",452141,319772,52.773454,-1.228819
+"Leicestershire","E31000024","Lutterworth","Mixed","Gilmorton Road, Lutterworth","LE17 4DZ",454559,284686,52.457390,-1.198515
+"Leicestershire","E31000024","Market Bosworth","On-call","Station Road, Market Bosworth","CV13 0LT",440237,303087,52.624061,-1.406946
+"Leicestershire","E31000024","Market Harborough","Mixed","Fairfield Road, Market Harborough","LE16 9QJ",472936,287698,52.482376,-0.927423
+"Leicestershire","E31000024","Melton","Mixed","Nottingham Road, Melton","LE13 0NP",474938,319535,52.768185,-0.890667
+"Leicestershire","E31000024","Oakham","Mixed","South Street, Oakham, Rutland","LE15 6BQ",486162,308552,52.667851,-0.727317
+"Leicestershire","E31000024","Shepshed","On-call","Charnwood Road, Shepshed","LE12 9QE",447891,319498,52.771067,-1.291575
+"Leicestershire","E31000024","Southern","Wholetime","Meridian East, Meridian Business Park","LE19 1WZ",454990,300888,52.602979,-1.189748
+"Leicestershire","E31000024","Uppingham","On-call","10 Ayston Road, Uppingham, Rutland","LE15 9RL",486649,299930,52.590239,-0.722437
+"Leicestershire","E31000024","Western","Wholetime","Aikman Avenue, Leicester","LE3 9PW",455668,305784,52.646945,-1.178649
+"Leicestershire","E31000024","Wigston","Mixed","Bull Head St, Wigston","LE18 1PB",460839,298672,52.582463,-1.103522
+"Lincolnshire","E31000025","Alford","On-call","Willoughby Road, Alford","LN13 9AT",545497,375371,53.255394,0.179557
+"Lincolnshire","E31000025","Bardney","On-call","Alma Martin Way, Bardney","LN3 5TF",512763,369609,53.211543,-0.312777
+"Lincolnshire","E31000025","Billingborough","On-call","High Street, Billingborough","NG34 0QD",511634,334289,52.894552,-0.341616
+"Lincolnshire","E31000025","Billinghay","On-call","Mill Lane, Billinghay","LN4 4ES",514463,354900,53.079086,-0.292745
+"Lincolnshire","E31000025","Binbrook","On-call","St Mary's Lane, Binbrook","LN8 6BH",521241,393876,53.427745,-0.176786
+"Lincolnshire","E31000025","Boston","Mixed","Robin Hood's Walk, Boston","PE21 9ES",532624,344919,52.985153,-0.026004
+"Lincolnshire","E31000025","Bourne","On-call","South Street, Bourne","PE10 9LY",509673,319847,52.765098,-0.376019
+"Lincolnshire","E31000025","Brant Broughton","On-call","High Street, Brant Broughton","LN5 0QX",491582,353616,53.071947,-0.634550
+"Lincolnshire","E31000025","Caistor","On-call","Hersey Lane, Caistor","LN7 6RG",511212,401262,53.496304,-0.324996
+"Lincolnshire","E31000025","Corby Glen","On-call","Bourne Road, Corby Glen","NG33 4NS",500325,324589,52.809527,-0.513042
+"Lincolnshire","E31000025","Crowland","On-call","Thorney Road, Crowland","PE6 0LF",524319,309697,52.670803,-0.162860
+"Lincolnshire","E31000025","Donington","On-call","High Street, Donington","PE11 4TA",520978,335713,52.905252,-0.202652
+"Lincolnshire","E31000025","Gainsborough","Mixed","Nelson Street, Gainsborough","DN21 2SE",481242,390755,53.407376,-0.779323
+"Lincolnshire","E31000025","Grantham","Mixed","Harlaxton Road, Grantham","NG31 7SG",490601,334494,52.900261,-0.654508
+"Lincolnshire","E31000025","Holbeach","On-call","Station Road, Holbeach","PE12 7HG",535827,324478,52.800775,0.013313
+"Lincolnshire","E31000025","Horncastle","On-call","Foundry Street, Horncastle","LN9 6AG",526295,369326,53.206018,-0.110534
+"Lincolnshire","E31000025","Kirton","On-call","Station Road, Kirton","PE20 1EF",530761,338421,52.927283,-0.056207
+"Lincolnshire","E31000025","Leverton","On-call","Main Road, Leverton","PE22 0BB",539908,347492,53.006450,0.083716
+"Lincolnshire","E31000025","Lincoln North","Mixed","Nettleham Road, Lincoln","LN2 4DH",498919,373573,53.249999,-0.518858
+"Lincolnshire","E31000025","Lincoln South","Mixed","South Park Avenue, Lincoln","LN5 8EL",497678,369914,53.217457,-0.538568
+"Lincolnshire","E31000025","Long Sutton","On-call","Station Road, Long Sutton","PE12 9BP",542851,322857,52.784401,0.116688
+"Lincolnshire","E31000025","Louth","Mixed","Eastfield Road, Louth","LN11 7AS",533986,387949,53.371421,0.012437
+"Lincolnshire","E31000025","Mablethorpe","On-call","The Boulevard, Mablethorpe","LN12 2AD",550962,384777,53.338369,0.265878
+"Lincolnshire","E31000025","Market Deeping","On-call","High Street, Market Deeping","PE6 8ED",514405,309840,52.674098,-0.309953
+"Lincolnshire","E31000025","Market Rasen","On-call","Linwood Road, Market Rasen","LN8 3AW",510786,388660,53.383168,-0.335860
+"Lincolnshire","E31000025","Metheringham","On-call","Fen Road, Metheringham","LN4 3AA",507054,361617,53.140958,-0.401034
+"Lincolnshire","E31000025","North Hykeham","On-call","Mill Lane, North Hykeham","LN6 9PA",494333,365907,53.181919,-0.589863
+"Lincolnshire","E31000025","North Somercotes","On-call","Churchill Road, North Somercotes","LN11 7QS",542182,396769,53.448506,0.139494
+"Lincolnshire","E31000025","Saxilby","On-call","High Street, Saxilby","LN1 2LN",489352,375228,53.266530,-0.661766
+"Lincolnshire","E31000025","Skegness","Mixed","Churchill Avenue, Skegness","PE25 2RN",555808,364374,53.153719,0.328622
+"Lincolnshire","E31000025","Sleaford","Mixed","Eastgate, Sleaford","NG34 7EE",507617,346513,53.003278,-0.400537
+"Lincolnshire","E31000025","Spalding","Mixed","West Elloe Road, Spalding","PE11 2BH",525068,323407,52.793752,-0.146619
+"Lincolnshire","E31000025","Spilsby","On-call","Boston Road, Spilsby","PE23 5HD",539955,365811,53.170971,0.092353
+"Lincolnshire","E31000025","Stamford","On-call","Radcliffe Road, Stamford","PE9 1AP",502515,307388,52.654540,-0.485944
+"Lincolnshire","E31000025","Waddington","On-call","Mere Road, Waddington","LN5 9NX",497837,364186,53.165822,-0.537974
+"Lincolnshire","E31000025","Wainfleet","On-call","Magdalen Road, Wainfleet","PE24 4DD",549721,359139,53.108443,0.235213
+"Lincolnshire","E31000025","Woodhall Spa","On-call","King Edward Road, Woodhall Spa","LN10 6RL",519046,362965,53.150528,-0.221347
+"Lincolnshire","E31000025","Wragby","On-call","Millbrook Business Park, Millbrook Lane, Wragby","LN8 5AB",513149,377945,53.285244,-0.311615
+"Merseyside","E31000041","Aintree","Mixed","100B Longmoor Lane, Aintree","L9 0EN",337001,397025,53.465939,-2.949089
+"Merseyside","E31000041","Belle Vale","Wholetime","Childwall Valley Road, Belle Vale, Liverpool","L25 2PY",343397,388480,53.389858,-2.851209
+"Merseyside","E31000041","Birkenhead","Wholetime","Exmouth Street, Birkenhead, Wirral","CH41 4AX",331582,388698,53.390597,-3.030202
+"Merseyside","E31000041","Bootle & Netherton","Wholetime","Fleetwoods Lane, Netherton, Liverpool","L30 0RG",334589,399837,53.490920,-2.986006
+"Merseyside","E31000041","Bromborough","Wholetime","Dock Road South, Bromborough, Wirral","CH62 4SQ",334833,383899,53.347695,-2.979032
+"Merseyside","E31000041","Crosby","Mixed","Crosby Road North, Waterloo, Liverpool","L22 0LA",332255,397938,53.473556,-3.020773
+"Merseyside","E31000041","Formby","Wholetime","Church Road, Formby","L37 3NH",330090,407835,53.562226,-3.055598
+"Merseyside","E31000041","Heswall","Wholetime","Telegraph Road, Heswall, Wirral","CH60 0AF",326973,381760,53.327443,-3.096601
+"Merseyside","E31000041","Kensington (Merseyside)","Mixed","Beech Street, Liverpool","L7 0EU",337384,390943,53.411564,-2.943462
+"Merseyside","E31000041","Kirkby","Wholetime","Webster Drive, Kirkby","L32 8SJ",341446,398643,53.480996,-2.882435
+"Merseyside","E31000041","Kirkdale","Mixed","Studholme Street, Liverpool","L20 8EQ",334080,393400,53.433243,-2.993675
+"Merseyside","E31000041","Liverpool City","Wholetime","St Anne Street, Liverpool","L3 3DS",335204,391041,53.411962,-2.974956
+"Merseyside","E31000041","Marine Rescue Unit River Mersey","Wholetime","Pier Head, Mann Island, George Parade, Liverpool","L3 1DP",333799,390225,53.404673,-2.997235
+"Merseyside","E31000041","Newton-Le-Willows","Wholetime","Borron Road, Newton-le-Willows","WA12 0EL",357923,395889,53.458061,-2.635162
+"Merseyside","E31000041","Old Swan","Wholetime","628 Queens Drive, Old Swan, Liverpool","L13 5UD",339726,391740,53.418754,-2.907030
+"Merseyside","E31000041","Prescot","Wholetime","Cables Way, Prescot","L34 1QJ",346600,392285,53.424711,-2.803396
+"Merseyside","E31000041","Saughall Massie","Wholetime","Saughall Massie Road, Greasby, Wirral","CH49 4QD",325479,388500,53.387333,-3.122228
+"Merseyside","E31000041","Southport","Wholetime","Manchester Road, Southport","PR9 0LH",334150,417727,53.651660,-2.996396
+"Merseyside","E31000041","Speke and Garston","Wholetime","Cartwrights Farm Road, Speke","L24 1UY",342538,383536,53.345326,-2.863226
+"Merseyside","E31000041","St. Helens","Mixed","Violet Way, St Helens","WA9 1HW",351375,394800,53.451098,-2.713835
+"Merseyside","E31000041","Toxteth","Wholetime","95 Windsor Street, Liverpool","L8 8EQ",335787,338745,53.391278,-2.965895
+"Merseyside","E31000041","Wallasey","Mixed","Mill Lane, Wallasey","CH44 5UE",330491,391544,53.415857,-3.045935
+"Norfolk","E31000026","Acle","On-call","Old Road, Acle","NR13 3QN",640660,310718,52.640884,1.552401
+"Norfolk","E31000026","Attleborough","On-call","Thieves Lane, Attleborough","NR17 2AP",605071,295308,52.517055,1.020957
+"Norfolk","E31000026","Aylsham","On-call","Cawston Road, Aylsham","NR11 6BX",619138,326905,52.795179,1.248908
+"Norfolk","E31000026","Carrow","Wholetime","63 Bracondale Trowse, Norwich","NR1 2EE",624296,307123,52.615528,1.311795
+"Norfolk","E31000026","Cromer","On-call","Canada Road, Cromer","NR27 9AJ",621535,342134,52.930875,1.294745
+"Norfolk","E31000026","Dereham","Mixed","Norwich Road, Derham","NR20 3AS",599719,313195,52.679628,0.952980
+"Norfolk","E31000026","Diss","On-call","Park Road, Diss","IP22 4AS",611660,279605,52.373577,1.107969
+"Norfolk","E31000026","Downham Market","On-call","Ryston Close, Downham Market","PE38 9BD",516215,302573,52.597037,0.378812
+"Norfolk","E31000026","Earlham","Mixed","Ivy Road, North Earlham, Norwich","NR5 8BQ",620445,308971,52.633689,1.256242
+"Norfolk","E31000026","East Harling","On-call","Church Road, East Harling","NR16 2NB",599266,286566,52.440719,0.930302
+"Norfolk","E31000026","Fakenham","On-call","Norwich Road, Fakenham","NR21 8BB",592455,329678,52.830245,0.855339
+"Norfolk","E31000026","Gorleston","On-call","High Road, Gorleston","NR31 0PJ",652491,305546,52.588660,1.726145
+"Norfolk","E31000026","Great Yarmouth","Mixed","Friars Lane, Great Yarmouth","NR30 2RP",652588,306815,52.600358,1.728571
+"Norfolk","E31000026","Harleston","On-call","Swan Lane, Harleston","IP20 9AN",624385,283436,52.402902,1.297143
+"Norfolk","E31000026","Heacham","On-call","Station Road, Heacham, Kings Lynn","PE31 7EX",567658,337639,52.910021,0.491757
+"Norfolk","E31000026","Hethersett","On-call","Whitegates, Hethersett","NR9 3DN",615435,304701,52.597372,1.179550
+"Norfolk","E31000026","Hingham","On-call","Norwich Road, Hingham","NR9 4LS",602603,302114,52.579079,0.988788
+"Norfolk","E31000026","Holt","On-call","Norwich Road, Holt","NR25 6SH",607885,338152,52.900585,1.089435
+"Norfolk","E31000026","Hunstanton","On-call","Kings Lynn Road, Hunstanton","PE36 5HP",567751,340652,52.937051,0.494695
+"Norfolk","E31000026","Kings Lynn North","Mixed","Kilhams Way, Kings Lynn","PE30 2HY",562163,321614,52.767778,0.402164
+"Norfolk","E31000026","Kings Lynn South","Wholetime","Horsleys Fields, King's Lynn","PE30 5DD",562300,318688,52.741456,0.402746
+"Norfolk","E31000026","Loddon","On-call","High Street, Loddon","NR14 6ET",636264,298619,52.534151,1.482178
+"Norfolk","E31000026","Long Stratton","On-call","Swan Lane, Long Stratton","NR15 2XN",619614,292769,52.488606,1.233263
+"Norfolk","E31000026","Martham","On-call","Rollesby Road, Martham","NR29 4RU",645465,317767,52.701877,1.631760
+"Norfolk","E31000026","Massingham","On-call","Station Road, Gt. Massingham","PE32 2JJ",579672,323513,52.779295,0.662436
+"Norfolk","E31000026","Methwold","On-call","High Street, Methwold","IP26 4NT",573496,294751,52.523011,0.555856
+"Norfolk","E31000026","Mundesley","On-call","Trunch Road, Mundesley","NR11 8JU",630887,335938,52.871341,1.429228
+"Norfolk","E31000026","North Walsham","On-call","New Road, North Walsham","NR28 9DE",628496,330171,52.820610,1.389732
+"Norfolk","E31000026","Outwell","On-call","Churchfield Road, Outwell","PE14 8RL",551467,330230,52.605741,0.235311
+"Norfolk","E31000026","Reepham","On-call","36 School Road, Reepham","NR10 4JP",609914,322762,52.761655,1.109665
+"Norfolk","E31000026","Sandringham","On-call","Dodds Hill, Sandringham","PE31 6LP",569373,329994,52.840826,0.513260
+"Norfolk","E31000026","Sheringham","On-call","56 Cromer Road, Sheringham","NR26 8RS",615888,342919,52.940219,1.211392
+"Norfolk","E31000026","Sprowston","Wholetime","Chartwell Road, Norwich","NR7 8TA",623805,311202,52.652338,1.307317
+"Norfolk","E31000026","Stalham","On-call","Lower Staithe Road, Stalham","NR12 9BU",637338,324942,52.769876,1.516904
+"Norfolk","E31000026","Swaffham","On-call","West Acre Road, Swaffham","PE37 7NG",581537,309380,52.651762,0.682253
+"Norfolk","E31000026","Terrington","On-call","Benns Lane, Terrington","PE34 4LL",555739,320766,52.762049,0.306630
+"Norfolk","E31000026","Thetford","Mixed","Norwich Road, Thetford","IP24 2HT",587113,283366,52.416277,0.749941
+"Norfolk","E31000026","Watton","On-call","Thetford Road, Watton","IP25 6BX",591726,300583,52.569273,0.827588
+"Norfolk","E31000026","Wells (Norfolk)","On-call","Burnt Street, Wells","NR23 1HW",591428,343183,52.951862,0.848057
+"Norfolk","E31000026","West Walton","On-call","1 Ingleborough Farm, West Walton","PE14 7EU",547900,315603,52.717871,0.188225
+"Norfolk","E31000026","Wroxham","On-call","Park Road, Wroxham","NR12 8SB",629913,317053,52.702292,1.401528
+"Norfolk","E31000026","Wymondham","On-call","London Road, Wymondham","NR18 9AW",610728,300978,52.565797,1.107796
+"North Yorkshire","E31000027","Acomb","Mixed","Boroughbridge Road, Acomb, York","YO26 5SH",457973,452337,53.963876,-1.117772
+"North Yorkshire","E31000027","Bedale","On-call","Wycar, Bedale","DL8 1EP",426427,488278,54.289418,-1.595465
+"North Yorkshire","E31000027","Bentham","On-call","Bank Rise, Bentham, Lancaster","LA2 7JW",366650,469448,54.119807,-2.511734
+"North Yorkshire","E31000027","Boroughbridge","On-call","Back Lane, Boroughbridge","YO51 9AT",439748,466704,54.094687,-1.393756
+"North Yorkshire","E31000027","Colburn","On-call","Catterick Road, Colburn","DL9 4QQ",419889,497935,54.376544,-1.695311
+"North Yorkshire","E31000027","Danby","On-call","Ainthorpe Lane, Ainthorpe, Danby","YO21 2JT",470517,508117,54.463574,-0.913590
+"North Yorkshire","E31000027","Easingwold","On-call","Oaklands Way, off Stillington Road, Easingwold","YO61 3FA",453481,469059,54.114662,-1.183548
+"North Yorkshire","E31000027","Filey","On-call","Mitford Street, Filey","YO14 9DY",511632,480486,54.211301,-0.289712
+"North Yorkshire","E31000027","Grassington","On-call","Threshfield Council Depot, Threshfield","BD23 5HG",399031,463726,54.069621,-2.016169
+"North Yorkshire","E31000027","Harrogate","Wholetime","Skipton Road, Harrogate","HG1 4LE",430662,456250,54.001493,-1.533763
+"North Yorkshire","E31000027","Hawes","On-call","Hawes Industrial Estate, Brunt Acres Road, Hawes","DL8 3NL",387474,490077,54.303844,-2.196110
+"North Yorkshire","E31000027","Helmsley","On-call","Station Road, Helmsley","YO62 5BZ",461780,483580,54.244210,-1.053458
+"North Yorkshire","E31000027","Huntington","On-call","A1237 Outer Ring Road, Earswick, York","YO32 9LW",462097,456935,54.004761,-1.054083
+"North Yorkshire","E31000027","Kirkbymoorside","On-call","New Road, Kirkbymoorside","YO6 6DT",46957,486163,54.266348,-0.928962
+"North Yorkshire","E31000027","Knaresborough","On-call","Gracious Street, Knaresborough","HG5 8DT",435178,456914,54.007074,-1.464787
+"North Yorkshire","E31000027","Leyburn","On-call","Grove Square, Leyburn","DL8 5AE",411214,490598,54.310818,-1.829988
+"North Yorkshire","E31000027","Lythe","On-call","Main Street, Lythe","YO21 3RT",484753,513128,54.506351,-0.692611
+"North Yorkshire","E31000027","Malton","Mixed","Sheepsfoot Hill, Malton","YO17 7DX",479174,471594,54.134093,-0.789836
+"North Yorkshire","E31000027","Masham","On-call","Red Lane, Masham","GH4 4ES",422270,480682,54.221373,-1.659920
+"North Yorkshire","E31000027","Northallerton","Mixed","Crosby Road, Northallerton","DL6 1AB",437176,493795,54.338613,-1.429740
+"North Yorkshire","E31000027","Pickering","On-call","Malton Road, Pickering","YO18 7JJ",479867,483631,54.241944,-0.775236
+"North Yorkshire","E31000027","Reeth","On-call","Silver Street, Reeth","DL11 6SR",403737,499328,54.389395,-1.943958
+"North Yorkshire","E31000027","Richmond (North Yorkshire)","Wholetime","Gallowgate, Richmond","DL10 4NE",417435,501443,51.467414,-0.285039
+"North Yorkshire","E31000027","Ripon","Mixed","Stonebridgegate, Ripon","HG4 1LH",431598,471499,54.138377,-1.517909
+"North Yorkshire","E31000027","Robin Hoods Bay","On-call","Thorpe Lane, Fylingthorpe","YO22 4RN",494412,505122,54.432792,-0.546077
+"North Yorkshire","E31000027","Scarborough","Wholetime","North Marine Road, Scarborough","YO12 7EY",504216,488947,54.286247,-0.401024
+"North Yorkshire","E31000027","Selby","Mixed","Canal Road, Selby","YO8 8AG",461860,431827,53.779005,-1.062843
+"North Yorkshire","E31000027","Settle","On-call","Kingsmill Lane, Settle","BD24 9BS",381594,463777,54.069529,-2.282805
+"North Yorkshire","E31000027","Sherburn","On-call","Scarborough Road, Sherburn","YO17 8QB",495635,476760,54.177732,-0.536245
+"North Yorkshire","E31000027","Skipton","On-call","Broughton Road, Skipton","BD23 1RT",398445,451441,53.959061,-2.025178
+"North Yorkshire","E31000027","Stokesley","On-call","North End, Stokesley","TS9 5DY",452354,508667,54.470690,-1.193676
+"North Yorkshire","E31000027","Summerbridge","On-call","Summerbridge, Harrogate","HG3 4BT",419484,463210,54.065264,-1.704837
+"North Yorkshire","E31000027","Tadcaster","Mixed","Station Road, Tadcaster","LS24 9JR",447952,443174,53.882526,-1.272198
+"North Yorkshire","E31000027","Thirsk","On-call","Castle Garth, Thirsk","YO7 1PU",442663,482009,54.232031,-1.347033
+"North Yorkshire","E31000027","Whitby","Wholetime","Gallowgate, Richmond","DL10 4NE",489387,511065,54.487067,-0.621738
+"North Yorkshire","E31000027","York","Wholetime","Kent Street, York","YO10 4AH",460833,451128,53.952694,-1.074480
+"Northamptonshire","E31000028","Brackley","On-call","Oxford Road, Brackley","NN13 7DY",458450,236510,52.030006,-1.145977
+"Northamptonshire","E31000028","Brixworth","On-call","45 Stannard Way, Brixworth, Northampton","NN6 9BT",474932,270679,52.329088,-0.901902
+"Northamptonshire","E31000028","Burton Latimer","On-call","Piggott's Lane, Burton Latimer, Kettering","NN15 5SQ",489965,274626,52.362351,-0.680262
+"Northamptonshire","E31000028","Corby","Wholetime","Phoenix Parkway, Corby","NN17 5DT",489653,289219,52.493514,-0.680935
+"Northamptonshire","E31000028","Daventry","Mixed","Marlow Close, Daventry","NN11 4HN",456728,262206,52.255101,-1.170375
+"Northamptonshire","E31000028","Desborough","On-call","6 King Street, Desborough, Kettering","NN14 2RD",480515,283524,52.443760,-0.816868
+"Northamptonshire","E31000028","Earls Barton","On-call","High Street, Earls Barton","NN6 0JG",485376,263910,52.266696,-0.750338
+"Northamptonshire","E31000028","Guilsborough","On-call","Pells Close, Guilsborough","NN6 8QR",467182,273266,52.353324,-1.014945
+"Northamptonshire","E31000028","Irthlingborough","On-call","48 College Street, Irthlingborough","NN9 5TX",494538,270726,52.326430,-0.614220
+"Northamptonshire","E31000028","Kettering","Mixed","Headlands, Kettering","NN15 6BH",486688,277325,52.387092,-0.727677
+"Northamptonshire","E31000028","Long Buckby","On-call","Station Road, Long Buckby","NN6 7QB",462623,267247,52.299786,-1.083122
+"Northamptonshire","E31000028","Mereway","Wholetime","Mereway, Northampton","NN4 8BW",475216,257882,52.214030,-0.900526
+"Northamptonshire","E31000028","Moulton","Mixed","Moulton Way, Northampton","NN3 6XJ",478190,264566,52.273732,-0.855520
+"Northamptonshire","E31000028","Oundle","On-call","Glapthorn Road, Oundle","PE8 4JA",503807,288638,52.485796,-0.472717
+"Northamptonshire","E31000028","Raunds","On-call","21 London Road, Raunds","NN9 6EH",499063,272838,52.344689,-0.547242
+"Northamptonshire","E31000028","Rothwell (Northamptonshire)","On-call","8 Tresham Street, Rothwell, Kettering","NN14 6ES",481750,281291,52.423497,-0.799248
+"Northamptonshire","E31000028","Rushden","Mixed","4 Foskett Close, Rushden","NN10 6PR",495377,267204,52.294670,-0.602890
+"Northamptonshire","E31000028","The Mounts","Wholetime","Upper Mounts, Northampton","NN1 3BL",475607,260960,52.241597,-0.893884
+"Northamptonshire","E31000028","Thrapston","On-call","High Street, Thrapston","NN14 4JJ",499464,278650,52.396868,-0.539695
+"Northamptonshire","E31000028","Towcester","On-call","255 Watling Street, Towcester","NN12 6DD",469116,248888,52.133980,-0.991620
+"Northamptonshire","E31000028","Wellingborough","MIxed","Irthlingborough Road, Wellingborough","NN8 1LQ",490049,267525,52.298428,-0.681122
+"Northamptonshire","E31000028","Woodford Halse","On-call","57 Byfield Road, Woodford Halse, Daventry","NN11 3QR",453705,253095,52.173509,-1.216114
+"Northumberland","E31000029","Allendale","On-call","Forstersteads, Shilburn Road, Allendale","NE47 9LG",384237,555977,54.898145,-2.247099
+"Northumberland","E31000029","Alnwick","On-call","Blackthorn Close, Lionheart Enterprise Park, Alnwick","NE66 2ER",419900,611525,55.397525,-1.687229
+"Northumberland","E31000029","Amble","On-call","Coquetdale Industrial Estate, Amble","NE65 0PE",426756,603648,55.326181,-1.579863
+"Northumberland","E31000029","Belford","On-call","The Meadows, Belford","NE70 7NZ",411226,633469,55.594731,-1.823428
+"Northumberland","E31000029","Bellingham","On-call","Bellingham","NE48 2JS",383497,583347,55.144212,-2.260448
+"Northumberland","E31000029","Berwick","Mixed","Ord Road, Tweedmouth, Berwick upon Tweed","TD15 2XU",398888,652570,55.766482,-2.019290
+"Northumberland","E31000029","Haltwhistle","On-call","Park Road, Haltwhistle","NE49 9BW",369885,563873,54.968552,-2.471930
+"Northumberland","E31000029","Hexham","Mixed","Maidens Walk, Hexham","NE46 1DR",394041,563833,54.969046,-2.093800
+"Northumberland","E31000029","Pegswood","Mixed","Pegswood","NE61 6SJ",422812,586892,55.176199,-1.642095
+"Northumberland","E31000029","Ponteland","On-call","Callerton Lane, Ponteland","NE20 9EY",416418,572103,55.045875,-1.742244
+"Northumberland","E31000029","Prudhoe","On-call","Front Street, Prudhoe","NE42 5DQ",410073,562988,54.961435,-1.844187
+"Northumberland","E31000029","Rothbury","On-call","Coquet View, Rothbury","NE65 7RZ",406277,601627,55.308120,-1.903672
+"Northumberland","E31000029","Seahouses","On-call","Main Street, Seahouses, North Sunderland","NE68 7TZ",421373,631653,55.578059,-1.662512
+"Northumberland","E31000029","West Hartford","Wholetime","Northumberland Fire and Rescue Service Service Headquarters, West Hartford Business Park, Cramlington","NE23 3JP",425788,578927,55.104038,-1.597931
+"Northumberland","E31000029","Wooler","On-call","28 South Road, Wooler","NE71 6NJ",399395,627996,55.545744,-2.011178
+"Nottinghamshire","E31000030","Arnold","Wholetime","Jubilee Road, Arnold","NG5 6JR",458103,344701,52.996167,-1.134535
+"Nottinghamshire","E31000030","Ashfield","Mixed","Sutton Road, Kirkby in Ashfield","NG17 8HX",449167,357545,53.112429,-1.265893
+"Nottinghamshire","E31000030","Bingham","On-call","42 Long Acre, Bingham","NG13 8AH",470544,339787,52.950809,-0.949871
+"Nottinghamshire","E31000030","Blidworth","On-call","Mansfield Road, Blidworth","NG21 0LR",459054,356469,53.101804,-1.118271
+"Nottinghamshire","E31000030","Carlton","Wholetime","Manor Road, Carlton, Nottingham","NG4 3AY",461805,341464,52.966726,-1.079267
+"Nottinghamshire","E31000030","Collingham","On-call","Baptist Lane, Collingham, Newark","NG23 7LT",483005,361794,53.146679,-0.758755
+"Nottinghamshire","E31000030","East Leake","On-call","Gotham Road, East Leake, Loughborough","LE12 6JG",455537,326440,52.832221,-1.176000
+"Nottinghamshire","E31000030","Eastwood","On-call","Nottingham Road, Eastwood","NG16 3GN",447143,346755,53.015991,-1.297150
+"Nottinghamshire","E31000030","Edwinstowe","Wholetime","Mansfield Road, Edwinstowe","NG21 9QT",462458,366815,53.194749,-1.064968
+"Nottinghamshire","E31000030","Harworth","On-call","Scrooby Road, Harworth","DN11 8JW",462226,391550,53.416543,-1.063643
+"Nottinghamshire","E31000030","Highfields","Wholetime","Hassocks Lane, Beeston, Nottingham","NG9 2GQ",453822,337143,52.929022,-1.199876
+"Nottinghamshire","E31000030","Hucknall","On-call","Annesley Road, Hucknall, Nottingham","NG15 8AY",452488,347911,53.048369,-1.216157
+"Nottinghamshire","E31000030","London Road","Wholetime","London Road, Nottingham","NG2 3EN",457871,338962,52.944619,-1.138506
+"Nottinghamshire","E31000030","Mansfield","Wholetime","Rosemary Street, Mansfield","NG19 6AB",453225,361684,53.148956,-1.204230
+"Nottinghamshire","E31000030","Misterton","On-call","Fox Covert Lane, Misterton, Doncaster","DN10 4DL",477725,393840,53.435589,-0.829979
+"Nottinghamshire","E31000030","Newark","Mixed","Boundary Road, Newark","NG24 4AT",479605,353174,53.069406,-0.811923
+"Nottinghamshire","E31000030","Retford","Mixed","Wharf Road, Retford","DN22 6EN",470571,380779,53.319348,-0.940431
+"Nottinghamshire","E31000030","Southwell","On-call","Station Road, Southwell","NG25 0ES",470717,354117,53.079124,-0.944456
+"Nottinghamshire","E31000030","Stapleford","On-call","Pinfold Lane, Stapleford, Nottingham","NG9 8DL",449093,337463,52.931804,-1.269649
+"Nottinghamshire","E31000030","Stockhill","Wholetime","Stockhill Lane, Basford, Nottingham","NG6 0LG",454414,343202,52.982867,-1.189332
+"Nottinghamshire","E31000030","Tuxford","On-call","Clark Lane, Tuxford","NG22 0NA",473864,370745,53.228701,-0.893598
+"Nottinghamshire","E31000030","Warsop","On-call","Church Street, Warsop","NG20 0AJ",456710,368152,53.207278,-1.150506
+"Nottinghamshire","E31000030","West Bridgford","Wholetime","Loughborough Road, West Bridgford, Nottingham","NG2 7FA",458151,335904,52.916965,-1.134616
+"Nottinghamshire","E31000030","Worksop","Mixed","Vesuvius Way, Worksop","S80 3NE",458839,379397,53.307780,-1.116885
+"Oxfordshire","E31000031","Abingdon","Mixed","Ock Street, Abingdon","OX14 5DH",449175,196950,51.699181,-1.290336
+"Oxfordshire","E31000031","Bampton (Oxfordshire)","On-call","New Road, Bampton","OX18 2LF",431526,203535,51.729649,-1.544933
+"Oxfordshire","E31000031","Banbury","Mixed","Cope Road, Banbury ","OX16 2EY",445170,240968,52.065252,-1.342500
+"Oxfordshire","E31000031","Bicester","On-call","Queens Avenue, Bicester","OX26 2NR",458022,222554,51.898520,-1.158151
+"Oxfordshire","E31000031","Burford","On-call","Witney Street, Burford ","OX18 4SN",425376,212088,51.806859,-1.633355
+"Oxfordshire","E31000031","Carterton","On-call","1 Clare Terrace, Carterton","OX18 3ES",427969,206037,51.752181,-1.596669
+"Oxfordshire","E31000031","Charlbury","On-call","Sturt Road, Charlsbury ","OX7 3SX",436156,219032,51.868699,-1.476287
+"Oxfordshire","E31000031","Chipping Norton","On-call","Burford Road, Chipping Norton ","OX7 5EB",431408,226681,51.937754,-1.544548
+"Oxfordshire","E31000031","Deddington","On-call","Banbury Road, Deddington ","OX15 0TN",446651,231969,51.984228,-1.322122
+"Oxfordshire","E31000031","Didcot","Mixed","The Broadway, Didcot ","OX11 8RX",452285,190021,51.606605,-1.246403
+"Oxfordshire","E31000031","Eynsham","On-call","Station Road, Eynsham ","OX29 4HX",442995,208817,51.776378,-1.378230
+"Oxfordshire","E31000031","Faringdon","On-call","Station Road, Faringdon ","SN7 7BN",428669,195315,51.655897,-1.586971
+"Oxfordshire","E31000031","Goring","On-call","Icknield Road, Goring ","RG8 0DG",460710,181553,51.529632,-1.126200
+"Oxfordshire","E31000031","Henley","On-call","West Street, Henley ","RG9 2ED",475841,182605,51.537263,-0.907909
+"Oxfordshire","E31000031","Hook Norton","On-call","Bourne Lane, Hook Norton ","OX15 5PE",435540,233360,51.997553,-1.483758
+"Oxfordshire","E31000031","Kidlington","Mixed","Sterling Road, Kidlington ","OX5 2DU",449211,214018,51.822625,-1.287406
+"Oxfordshire","E31000031","Rewley Road","Mixed","Rewley Road, Oxford ","OX1 2EH",450663,206380,51.753828,-1.267454
+"Oxfordshire","E31000031","Slade","Mixed","Horspath Driftway, Headington ","OX3 7JG",455295,205295,51.743637,-1.200053
+"Oxfordshire","E31000031","Thame","On-call","Nelson Street, Thame ","OX9 2DP",470742,205731,51.745822,-0.976746
+"Oxfordshire","E31000031","Wallingford","On-call","Station Road, Wallingford ","OX10 0HU",460344,189508,51.601189,-1.130132
+"Oxfordshire","E31000031","Wantage","On-call","Ormond Road, Wantage ","OX12 8DU",440014,187709,51.586822,-1.423847
+"Oxfordshire","E31000031","Watlington","On-call","1 Gorwell, Watlington ","OX49 5QB",468667,194466,51.644810,-1.009011
+"Oxfordshire","E31000031","Wheatley","On-call","16 Old London Road, Wheatley","OX33 1YW",460462,205648,51.746277,-1.125640
+"Oxfordshire","E31000031","Witney","On-call","Welch Way, Witney ","OX28 6JH",435347,209906,51.786702,-1.488965
+"Oxfordshire","E31000031","Woodstock","On-call","Hensington Road, Woodstock","OX20 1JQ",444714,216774,51.847780,1.352292
+"Shropshire","E31000032","Albrighton","On-call","Newport Road, Albrighton, Wolverhampton","WV7 3EW",380568,304676,52.639530,-2.288608
+"Shropshire","E31000032","Baschurch","On-call","Station Road, Baschurch","SY4 2BG",342897,322640,52.798247,-2.848482
+"Shropshire","E31000032","Bishops Castle","On-call","Church Lane, Bishops Castle","SY9 5AF",332215,288422,52.489483,-2.999627
+"Shropshire","E31000032","Bridgnorth","On-call","Innage Lane, Bridgnorth ","WV16 4HL",371423,293582,52.539259,-2.422739
+"Shropshire","E31000032","Church Stretton","On-call","Sandford Avenue, Church Stretton ","SY6 6AZ",345540,293723,52.538601,-2.804483
+"Shropshire","E31000032","Cleobury Mortimer","On-call","Lower Street, Cleobury Mortimer","DY14 8AF",367756,276083,52.381815,-2.475195
+"Shropshire","E31000032","Clun","On-call","Woodside View, Clun","SY7 8JE",330496,280880,52.421483,-3.023454
+"Shropshire","E31000032","Craven Arms","On-call","Ludlow Road, Craven Arms","SY7 9QL",343342,282546,52.437970,-2.834864
+"Shropshire","E31000032","Ellesmere","On-call","Grange Road, Ellesmere ","SY12 0AU",339930,335110,52.909990,-2.894739
+"Shropshire","E31000032","Hodnet","On-call","Brook Street, Hodnet ","TF9 3JB",361532,328330,52.851085,-2.572626
+"Shropshire","E31000032","Ludlow","On-call","Weeping Cross Lane, Ludlow ","SY8 1JH",351698,274573,52.367021,-2.710787
+"Shropshire","E31000032","Market Drayton","On-call","Maer Lane, Market Drayton ","TF9 3AL",367354,334666,52.908399,-2.486710
+"Shropshire","E31000032","Minsterley","On-call","Little Minsterley, Minsterley ","SY5 0AU",337995,305210,52.641126,-2.917838
+"Shropshire","E31000032","Much Wenlock","On-call","Smithfield Road, Much Wenlock","TF13 6BD",362060,299882,52.595436,-2.561461
+"Shropshire","E31000032","Newport (Shropshire)","On-call","Salters Lane, Newport","TF10 7LB",374258,319255,52.770249,-2.383005
+"Shropshire","E31000032","Oswestry","On-call","Mount Road, Oswestry ","SY11 1Bb",328660,329990,52.862602,-3.061122
+"Shropshire","E31000032","Prees","On-call","Brades Road, Prees ","SY13 2DU",355070,333511,52.897181,-2.669353
+"Shropshire","E31000032","Shrewsbury","Mixed"," St Michael's Street, Shrewsbur","SY1 2HJ",349610,313470,52.716490,-2.747441
+"Shropshire","E31000032","Telford Central","Wholetime","Stafford Park 1, Telford ","TF3 3BW",371244,308914,52.677194,-2.426762
+"Shropshire","E31000032","Tweedale","Mixed","Bridgnorth Road, Madeley, Telford","TF7 4JD",370490,304800,52.640098,-2.437617
+"Shropshire","E31000032","Wellington (Shropshire)","Mixed","Haybridge Road, Wellington, Telford ","TF1 2NW",366396,311314,52.698479,-2.498753
+"Shropshire","E31000032","Wem","On-call","High Street, Wem","SY4 5DR",351025,328878,52.855075,-2.728673
+"Shropshire","E31000032","Whitchurch (Shropshire)","On-call","Bridgewater Street, Whitchurch ","SY13 1QL",354458,341358,52.967615,-2.679513
+"South Yorkshire","E31000042","Adwick-le-Street","Wholetime","Quarry Lane, Woodlands, Doncaster ","DN6 7RT",453210,407675,53.563021,-1.198128
+"South Yorkshire","E31000042","Askern ","On-call","Moss Road, Askern, Doncaster","DN6 0JX",456547,413613,53.616039,-1.146679
+"South Yorkshire","E31000042","Aston Park ","Wholetime","Worksop Road, Aston, Rotherham","S26 2FZ",447464,385248,53.362000,-1.288247
+"South Yorkshire","E31000042","Barnsley","Mixed","Broadway, Barnsley ","S70 6RA",433187,405644,53.546409,-1.500063
+"South Yorkshire","E31000042","Birley Moor","Mixed","Moor Valley, Sheffield ","S20 5FA",440712,382824,53.340776,-1.390009
+"South Yorkshire","E31000042","Central ","Wholetime","Eyre Street, Sheffield","d S1 3FG",435111,387017,53.375223,-1.471798
+"South Yorkshire","E31000042","Cudworth ","Mixed","Tumbling Lane, Barnsley ","S71 5SA",437828,408577,53.572284,-1.429908
+"South Yorkshire","E31000042","Dearne ","Mixed","Manvers Way, Rotherham","S63 5DN",444355,401377,53.507264,-1.332786
+"South Yorkshire","E31000042","Doncaster ","Wholetime","Leicester Avenue, Doncaster ","DN2 6DR",459464,403321,53.523221,-1.104546
+"South Yorkshire","E31000042","Edlington","Wholetime","Edlington Lane, Warmsworth, Doncaster ","DN12 1DA",454321,399626,53.490568,-1.182749
+"South Yorkshire","E31000042","Elm Lane ","Wholetime","Elm Lane, Sheffield ","d S5 7TU",436015,391763,53.421460,-1.459534
+"South Yorkshire","E31000042","Lowedges ","Wholetime","Lowedges Road, Sheffield","d S8 7JN",433556,380428,53.319740,-1.497733
+"South Yorkshire","E31000042","Maltby ","Wholetime","Byford Road, Maltby, Rotherham","S66 8ER",451282,392202,53.424147,-1.229754
+"South Yorkshire","E31000042","Parkway ","Wholetime","Reynolds Road,Sheffield ","d S9 4EP",439645,386710,53.375697,-1.406195
+"South Yorkshire","E31000042","Penistone ","On-call","Sheffield Road, Penistone, Barnsley","S36 6HN",425325,403316,53.525929,-1.619430
+"South Yorkshire","E31000042","Rivelin ","Wholetime","Rivelin Valley Road, Sheffield ","d S6 5FE",432548,389120,53.397928,-1.511974
+"South Yorkshire","E31000042","Rossington ","On-call","West End Lane, Rossington, Doncaster ","DN11 0PQ",460909,398569,53.480349,-1.083672
+"South Yorkshire","E31000042","Rotherham ","Wholetime","Fitzwilliam Road, Eastwood, Rotherham ","S65 1ST",444597,393982,53.440751,-1.330095
+"South Yorkshire","E31000042","Stocksbridge ","On-call","Manchester Road, Stocksbridge, Sheffield","S36 1DH",426665,398606,53.483519,-1.599647
+"South Yorkshire","E31000042","Tankersley ","Wholetime","Maple Road, Wentworth Industrial Estate, Barnsley ","S75 3DL",433823,399560,53.491685,-1.491681
+"South Yorkshire","E31000042","Thorne ","Wholetime","Union Road, Thorne, Doncaster ","DN8 5EL",468538,413159,53.610531,-0.965548
+"Staffordshire","E31000033","Abbots Bromley","On-call","Goose Lane, Abbots Bromley","WS15 3DE",407700,324612,52.818991,-1.887186
+"Staffordshire","E31000033","Barton-Under-Needwood","On-call","Short Lane, Barton-under-Needwood ","DE13 8LB",418712,318215,52.761219,-1.724151
+"Staffordshire","E31000033","Biddulph","On-call","Princess Street, Biddulph","ST8 6JN",388676,357373,53.113418,-2.170629
+"Staffordshire","E31000033","Bilbrook & Codsall ","On-call","Duck Lane, Codsall ","WV8 1HU",387648,303039,52.624969,-2.183907
+"Staffordshire","E31000033","Brewood","On-call","Bargate Lane, Brewood ","ST19 9EG",388227,308949,52.678111,-2.175566
+"Staffordshire","E31000033","Burslem ","On-call","Hamil Road, Burslem, Stoke on Trent ","ST6 1AJ",387053,350076,53.047788,-2.194580
+"Staffordshire","E31000033","Burton-on-Trent ","Mixed","Moor Street, Burton upon Trent ","DE14 3SU",424322,322823,52.802419,-1.640678
+"Staffordshire","E31000033","Cannock ","Mixed","Old Hednesford Road, Cannock ","WS11 6LD",398631,310545,52.692587,-2.021692
+"Staffordshire","E31000033","Chase Terrace ","On-call","Rugeley Road, Chase Terrace, Burntwood","WS7 1AQ",404601,309610,52.684183,-1.933035
+"Staffordshire","E31000033","Cheadle ","On-call","Ashbourne Road, Cheadle ","ST10 1HF",401169,343099,52.985229,-1.984036
+"Staffordshire","E31000033","Eccleshall","On-call","Newport Road, Eccleshall ","ST21 6BG",383049,328886,52.857195,-2.253190
+"Staffordshire","E31000033","Gnossall","On-call","Wharf Road, Gnossall ","ST20 0DB",382617,320405,52.780942,-2.259152
+"Staffordshire","E31000033","Hanley ","Mixed","Lower Bethesda Street, Hanley ","ST1 3RP",388280,347044,53.020562,-2.176165
+"Staffordshire","E31000033","Ipstones","On-call","Froghall Road, Ipstones ","ST10 2NA",402046,349478,53.042568,-1.970934
+"Staffordshire","E31000033","Kidsgrove ","On-call","Lower Ash Road, Kidsgrove ","ST7 1DG",383089,353850,53.081601,-2.253909
+"Staffordshire","E31000033","Kinver ","On-call","Fairfield Drive, Kinver ","DY7 6EW",384306,283473,52.448988,-2.232345
+"Staffordshire","E31000033","Leek","Mixed","Springfield Road, Leek ","ST13 6LQ",399286,356415,53.104928,-2.012118
+"Staffordshire","E31000033","Lichfield ","Mixed","Birmingham Road, Lichfield ","WS13 6HU",411991,309364,52.681842,-1.824067
+"Staffordshire","E31000033","Loggerheads ","On-call","Market Drayton Road, Loggerheads, Market Drayton ","TF9 4BT",373652,335821,52.919246,-2.392910
+"Staffordshire","E31000033","Longnor","On-call","Buxton Road, Longnor","SK17 0NZ",408727,365066,53.182623,-1.870869
+"Staffordshire","E31000033","Longton ","Mixed","Uttoxeter Road, Longton","ST3 1Ns",391965,342891,52.983298,-2.121127
+"Staffordshire","E31000033","Newcastle ","Mixed","Knutton Lane, Newcastle under Lyme","ST5 2SL",384317,346338,53.014330,-2.239026
+"Staffordshire","E31000033","Penkridge ","On-call","Boscomoor Lane, Penkridge","ST19 5NU",392243,313312,52.717406,-2.116272
+"Staffordshire","E31000033","Rising Brook ","On-call","Hesketh Road, Rising Brook","ST17 9NF",392150,320947,52.786040,-2.117834
+"Staffordshire","E31000033","Rugeley ","On-call","Bryans Lane, Rugeley ","WS15 2JN",404616,318287,52.762167,-1.933035
+"Staffordshire","E31000033","Sandyford ","Wholetime","Marlborough Way, off Reginald Mitchell Way, Stoke-on-Trent","ST6 5ED",385356,352264,53.067412,-2.219994
+"Staffordshire","E31000033","Stafford","Wholetime","Beaconside, Stafford ","ST18 0DD",394542,323615,52.810053,-2.082413
+"Staffordshire","E31000033","Stone ","On-call","The Fillybrooks, Walton ","ST15 0DN",390007,333443,52.898335,-2.149996
+"Staffordshire","E31000033","Tamworth ","Wholetime","Marlborough Way, Belgrave, Tamworth ","B77 2NW",422136,302258,52.617807,-1.674434
+"Staffordshire","E31000033","Tamworth Mercia ","On-call","Lichfield Street, Tamworth","B79 7QL",420205,304098,52.634251,-1.702889
+"Staffordshire","E31000033","Tutbury","On-call","Bridge Street, Tutbury ","DE13 9LZ",421466,329411,52.861761,-1.682609
+"Staffordshire","E31000033","Uttoxeter ","On-call","Cheadle Road, Uttoxeter ","ST14 7BY",408844,334214,52.905263,-1.869820
+"Staffordshire","E31000033","Wombourne","On-call","Giggetty, Wombourne ","WV5 0AX",386530,292560,52.530739,-2.199993
+"Suffolk","E31000034","Aldeburgh","On-call","Kings Field, Aldeburgh","IP15 5EJ",645857,256997,52.156456,1.592925
+"Suffolk","E31000034","Beccles","On-call","Ravensmere, Beccles ","NR34 9DX",642140,290430,52.460249,1.564583
+"Suffolk","E31000034","Brandon","On-call","George Street, Brandon","P27 0BX",578400,286540,52.447003,0.625880
+"Suffolk","E31000034","Bungay","On-call","Hillside Road West, Bungay ","NR35 1RQ",634260,288850,52.448494,1.443332
+"Suffolk","E31000034","Bury St Edmunds","Mixed","Parkway (North), Bury St Edmunds","IP33 3AT",585150,264450,52.248853,0.707007
+"Suffolk","E31000034","Clare","On-call","Station Road, Clare ","CO10 8NJ",577150,245280,52.078060,0.582543
+"Suffolk","E31000034","Debenham","On-call","14 Low Road, Debenham","IP14 6QU",617310,263280,52.222148,1.181699
+"Suffolk","E31000034","Elmswell","On-call","School Road, Elmswell","IP30 9EE",598722,263880,52.237565,0.909143
+"Suffolk","E31000034","Eye","On-call","Lambseth Road, Eye ","IP23 7AQ",614440,273810,52.322477,1.145082
+"Suffolk","E31000034","Felixstowe","On-call","High Road West, Felixstowe","IP11 9JA",630360,234970,51.967446,1.351029
+"Suffolk","E31000034","Felixstowe Dock","Wholetime","Port of Felixstowe, Cold Store Road, Felixstowe ","IP11 3SN",628300,232950,51.949200,1.323900
+"Suffolk","E31000034","Framlingham","On-call","Saxmundham Road, Framlingham","IP13 9DB",628940,263560,52.221857,1.349843
+"Suffolk","E31000034","Hadleigh","On-call","Calais Street, Hadleigh","IP7 5EW",602580,242780,52.049793,0.952933
+"Suffolk","E31000034","Halesworth","On-call","Holton Road, Halesworth","IP19 8HD",638840,277240,52.344061,1.509472
+"Suffolk","E31000034","Haverhill","Mixed","Lordscroft Lane, Haverhill","CB9 0ER",567090,245880,52.082658,0.441561
+"Suffolk","E31000034","Holbrook","On-call","Ipswich Road, Holbrook ","IP9 2QR",617090,236340,51.981312,1.157927
+"Suffolk","E31000034","Ixworth","On-call","The Street, Ixworth ","IP31 2HN",593305,270709,52.301850,0.835257
+"Suffolk","E31000034","Leiston","On-call","King Georges Avenue, Leiston ","IP16 4JX",644997,262502,52.206577,1.582149
+"Suffolk","E31000034","Long Melford","On-call","Little St Marys, Hall Street, Long Melford, Sudbury ","CO10 9HY",586368,245112,52.073512,0.716484
+"Suffolk","E31000034","Lowestoft South","Mixed","Stradbroke Road, Lowestoft","NR33 7HS",628300,232950,52.454181,1.716458
+"Suffolk","E31000034","Mildenhall","On-call","North Terrace, Mildenhall ","IP28 7AA",571190,274830,52.344916,0.511130
+"Suffolk","E31000034","Nayland","On-call","Bear Street, Nayland ","CO6 4HY",597200,234440,51.972396,0.867834
+"Suffolk","E31000034","Needham Market","On-call","Court House, Barking Road, Needham Market ","IP6 8ET",609140,254630,52.149038,1.053288
+"Suffolk","E31000034","Newmarket","Mixed","Willie Snaith Road, Newmarket ","CB8 7SU",564530,263660,52.258324,0.394459
+"Suffolk","E31000034","North Lowestoft","On-call","Normanston Drive, Lowestoft ","NR32 2QA",653420,293800,52.482988,1.731594
+"Suffolk","E31000034","Orford","On-call","Ipswich Road, Orford ","IP12 2LT",641990,250420,52.090872,1.530644
+"Suffolk","E31000034","Princes Street","Mixed","153 Princes Street, Ipswich","IP1 1RS",616300,244190,52.052938,1.145763
+"Suffolk","E31000034","Reydon & Southwold","On-call","29 Fountain Way, Reydon, Southwold","IP18 6SZ",650373,277889,52.341450,1.674714
+"Suffolk","E31000034","Saxmundham","On-call","Seaman Avenue, Saxmundham","IP17 1DZ",638290,263300,52.214108,1.482050
+"Suffolk","E31000034","Stowmarket","On-call","Needham road, Stowmarket","IP14 2QX",604972,258145,52.176913,1.011015
+"Suffolk","E31000034","Stradbroke","On-call","Wilby Road, Stradbroke ","IP21 5JN",623010,273910,52.316212,1.270947
+"Suffolk","E31000034","Sudbury","On-call","Gregory Street, Sudbury","CO10 1AZ",587240,241240,52.039129,0.726220
+"Suffolk","E31000034","Wickhambrook","On-call","Clopton Hall, Wickhambrook","CB8 8PF",576540,254910,52.162786,0.579604
+"Suffolk","E31000034","Woodbridge","On-call","Theatre Street, Woodbridge ","IP12 4NE",627370,249110,52.094442,1.311384
+"Suffolk","E31000034","Wrentham","On-call","Chapel Road, Wrentham ","NR34 7LT",649650,282650,52.384752,1.669226
+"Surrey","E31000035","Banstead","Wholetime","168 High Street, Banstead","SM7 2NG",525767,159847,51.323708,-0.196672
+"Surrey","E31000035","Camberley","Wholetime","London Road, Camberley ","GU15 3UH",485590,160000,51.347042,-0.720789
+"Surrey","E31000035","Chertsey","Wholetime","Addlestone Moor, Addlestone ","KT15 2QH",505010,165980,51.381678,-0.490825
+"Surrey","E31000035","Chobham","On-call","Bagshot Road, Chobham ","GU24 8BZ",497490,161890,51.347945,-0.606737
+"Surrey","E31000035","Cranleigh","On-call","Dewlands Lane, Cranleigh ","h GU6 7A",506150,138990,51.141648,-0.484384
+"Surrey","E31000035","Dorking","Wholetime","Spook Hill, North Holmwood ","RH5 4EG",516639,146954,51.210531,-0.330408
+"Surrey","E31000035","Dunsfold","On-call","Binhams Meadow, Dunsfold ","GU8 4LF",500790,136344,51.118566,-0.562953
+"Surrey","E31000035","Egham","Wholetime","High Street, Egham ","TW20 9HL",501730,171720,51.432739,-0.542918
+"Surrey","E31000035","Epsom","Wholetime","Church Street, Epsom ","KT17 4PW",521150,160760,51.332857,-0.261758
+"Surrey","E31000035","Esher","Wholetime","Kingston-by-Pass, Hinchley Wood ","KT10 9TL",515110,165690,51.376629,-0.345926
+"Surrey","E31000035","Farnham","Wholetime","Guildford Road, Farnham ","GU9 9QB",485030,147440,51.218449,-0.788920
+"Surrey","E31000035","Fordbridge","Wholetime","Kingston Road, Shepperton, Ashford, Surrey","TW15 3SL",506283,170873,51.425804,-0.471464
+"Surrey","E31000035","Godalming","On-call","Bridge Road, Godalming, Surrey","GU11DL",497340,143710,51.188609,-0.607554
+"Surrey","E31000035","Godstone","Wholetime","Godstone Hill Road, Godstone","RH9 8BQ",535210,152890,51.256816,-0.066852
+"Surrey","E31000035","Gomshall","On-call","Goose Green, Gomshall, Surrey","GU11DL",508354,147919,51.219424,-0.449326
+"Surrey","E31000035","Guildford","Mixed","Ladymead, Guildford, Surrey","GU11DL",499860,150920,51.247460,-0.572780
+"Surrey","E31000035","Haslemere","Mixed","West Street, Haslemere, ","GU27 2AP",490310,132910,51.089426,-0.712316
+"Surrey","E31000035","Leatherhead","Wholetime","Cobham Road, Fetcham ","KT22 9AW",515935,156008,51.292930,-0.337318
+"Surrey","E31000035","Lingfield","On-call","Saxby's Lane, Lingfield ","RH7 6DP",538906,144268,51.180656,-0.013823
+"Surrey","E31000035","Oxted","On-call","Potters Sandpit, Oxted ","RH8 0ER",539910,152680,51.255654,0.003854
+"Surrey","E31000035","Painshill","Wholetime","Gavell Road, Portsmouth Road, Cobham ","KT11 1AL",510310,160430,51.333312,0.420237
+"Surrey","E31000035","Reigate","Wholetime","Croydon Road, Reigate ","RH2 0EJ",526190,150820,51.243651,-0.194690
+"Surrey","E31000035","Salfords","Wholetime","Salbrook Road Industrial Estate, Salbrook Road, Salfords, Redhill","l RH1 5G",528365,146153,51.200021,-0.163746
+"Surrey","E31000035","Walton","Mixed","Hersham Road, Walton-on-Thames ","KT12 1RZ",510843,165228,51.374761,-0.408422
+"Surrey","E31000035","Woking","Wholetime","40 Goldsworth Road, Woking ","GU21 6LE",498979,158731,51.317230,-0.563040
+"Tyne and Wear","E31000043","Birtley ","Wholetime","Durham Road, Birtley","DH3 1LU",427140,556180,54.899472,-1.578420
+"Tyne and Wear","E31000043","Byker ","Wholetime","Union Road, Newcastle upon Tyne","NE6 1EH",427380,564798,54.977061,-1.573546
+"Tyne and Wear","E31000043","Chopwell ","On-call","Derwent Street, Chopwell","NE17 7HY",411818,558285,54.919117,-1.817190
+"Tyne and Wear","E31000043","Farringdon ","Wholetime","North Moor Road, Sunderland","SR3 1TJ",437175,554289,54.881909,-1.422159
+"Tyne and Wear","E31000043","Gateshead ","Wholetime","Dryden Road, Gateshead","NE9 5BU",425860,561656,54.948927,-1.597809
+"Tyne and Wear","E31000043","Gosforth ","Wholetime","Jubilee Road, Gosforth, Newcastle upon Tyne","NE3 3EU",423685,568361,55.009232,-1.631214
+"Tyne and Wear","E31000043","Hebburn ","Wholetime","Campbell Park Road, Hebburn","NE31 2AA",432039,563244,54.962804,-1.501151
+"Tyne and Wear","E31000043","Marley Park ","Wholetime","Old Mill Road, Sunderland","SR5 5BS",438054,559244,54.926392,-1.407370
+"Tyne and Wear","E31000043","Newcastle Central ","Wholetime","Elswick Road, Newcastle upon Tyne","NE4 6HL",423635,563976,54.970009,-1.631948
+"Tyne and Wear","E31000043","Rainton Bridge ","Wholetime","Mercantile Road, Rainton Bridge ","DH4 5PH",433205,549054,54.835227,-1.484727
+"Tyne and Wear","E31000043","South Shields ","Wholetime","John Reid Road, South Shields","NE34 8FS",436789,563950,54.968821,-1.426864
+"Tyne and Wear","E31000043","Sunderland Central ","Wholetime","Railway Row, Sunderland","SR1 3HE",438901,556968,54.905940,-1.394850
+"Tyne and Wear","E31000043","Swalwell ","Wholetime","Market Lane, Swalwell, Gateshead","NE16 3DZ",420676,562218,54.954326,-1.678794
+"Tyne and Wear","E31000043","Tynemouth ","Wholetime","Preston North Road, North Shields","NE29 9PY",434950,570309,55.026156,-1.454908
+"Tyne and Wear","E31000043","Wallsend ","Wholetime","Hadrian Road, Wallsend","NE28 6HS",431262,566500,54.992118,-1.512619
+"Tyne and Wear","E31000043","Washington","Wholetime","Glover Industrial Estate, Washington ","NE37 3AG",431988,557649,54.912414,-1.502570
+"Tyne and Wear","E31000043","West Denton ","Wholetime","West Denton Way, West Denton, Newcastle upon Tyne","NE5 2RB",418883,566607,54.993683,-1.706395
+"Warwickshire","E31000036","Alcester","Wholetime","Seggs Lane, Alcester ","B49 5HJ",408420,257000,52.214236,-1.873833
+"Warwickshire","E31000036","Atherstone","Mixed","Kings Avenue, Atherstone","CV9 1JZ",430840,297780,52.578881,-1.541346
+"Warwickshire","E31000036","Bedworth","On-call","Park Road, Bedworth ","CV12 8LB",436310,287000,52.478837,-1.475540
+"Warwickshire","E31000036","Bidford","On-call","Bramley Way, Bidford-on-Avon ","B50 4QG",410360,252160,52.165975,-1.857422
+"Warwickshire","E31000036","Coleshill","Mixed","Park Road, Coleshill ","B46 3LA",420180,289220,52.497589,-1.710659
+"Warwickshire","E31000036","Fenny Compton","On-call","Memorial Road, Fenny Compton ","CV47 2XU",442415,252847,52.167698,-1.392502
+"Warwickshire","E31000036","Gaydon","Wholetime","Aston Martin, Banbury Road, Gaydon ","CV35 0DB",435319,255267,52.183277,-1.470539
+"Warwickshire","E31000036","Henley-in-Arden","On-call","Station Road, Henley-in-Arden ","B95 5JP",415220,266360,52.293996,-1.780284
+"Warwickshire","E31000036","Kenilworth","On-call","School Lane, Kenilworth ","CV8 2GU",428820,272560,52.348376,-1.577543
+"Warwickshire","E31000036","Leamington","Wholetime","Warwick Street, Leamington Spa ","CV32 5LH",431530,265960,52.291608,-1.540549
+"Warwickshire","E31000036","Nuneaton","Wholetime","Newtown Road, Nuneaton ","CV11 4HR",436050,292110,52.525344,-1.469828
+"Warwickshire","E31000036","Polesworth","On-call","Tamworth Road, Polesworth ","B78 1HP",425850,302210,52.617131,-1.616895
+"Warwickshire","E31000036","Rugby","Wholetime","Corporation Street, Rugby ","CV21 2DN",450280,275010,52.374378,-1.265547
+"Warwickshire","E31000036","Shipston-on-Stour","On-call","Telegraph Street, Shipston-on-Stour","CV36 4DA",425810,240430,52.063994,-1.626514
+"Warwickshire","E31000036","Southam","On-call","Coventry Street, Southam ","CV47 0EL",442310,261850,52.255375,-1.387599
+"Warwickshire","E31000036","Stratford-upon-Avon","Mixed","Masons Road, Stratford-upon-Avon","CV37 9NA",419187,255140,52.195081,-1.719224
+"Warwickshire","E31000036","Wellesbourne","On-call","Loxley Road, Wellesbourne","CV35 9JL",427380,255190,52.191655,-1.603240
+"West Midlands","E31000044","Aldridge","Wholetime","Northgate, Walsall Wood, Aldridge","WS9 9BU",405215,302788,52.623102,-1.924575
+"West Midlands","E31000044","Aston","Wholetime","Ettington Road, Aston, Birmingham","m B6 6ED",407370,289686,52.505248,-1.893646
+"West Midlands","E31000044","Bickenhill","Wholetime","Northway National Exhibition Centre, Birmingham","B40 1PW",419599,284022,52.453947,-1.712608
+"West Midlands","E31000044","Billesley","Wholetime","Brook Lane, Billesley, Birmingham","B13 0DH",409023,281362,52.430299,-1.868633
+"West Midlands","E31000044","Bilston","Wholetime","Prosser Street, Bilston, Wolverhampton","WV14 0QA",394542,296054,52.562164,-2.081931
+"West Midlands","E31000044","Binley","Wholetime","Hipswell Highway, Coventry","CV2 5FQ",436855,278701,52.404991,-1.459379
+"West Midlands","E31000044","Bloxwich","Wholetime","High Street, Bloxwich, Walsall","WS3 3JT",399898,301742,52.613947,-2.003708
+"West Midlands","E31000044","Bournbrook","Wholetime","Bristol Road, Bournbrook, Birmingham","m B5 7SN",405140,283254,52.447521,-1.925404
+"West Midlands","E31000044","Brierley Hill","Wholetime","Dudley Road, Brierley Hill ","DY5 1HG",391912,287815,52.487829,-2.121275
+"West Midlands","E31000044","Canley","Wholetime","Sir Henry Parkes Road, Canley, Coventry ","CV4 7BA",430546,277291,52.392696,-1.552609
+"West Midlands","E31000044","Coventry","Wholetime","Radford Road, Coventry ","CV1 4EL",433026,279471,52.412087,-1.515894
+"West Midlands","E31000044","Dudley","Wholetime","Burton Road, Dudley ","DY1 3BZ",392876,291581,52.521637,-2.105864
+"West Midlands","E31000044","Erdington","Wholetime","Orphanage Road, Erdington, Birmingham ","B24 9HR",411261,292056,52.526218,-1.835212
+"West Midlands","E31000044","Fallings Park","Wholetime","252 Bushbury Road, Fallings Park, Wolverhampton","WV10 0NL",393068,300661,52.603797,-2.103700
+"West Midlands","E31000044","Foleshill","Wholetime","Foleshill Road, Coventry ","CV6 5HN",434555,282408,52.438216,-1.493263
+"West Midlands","E31000044","Haden Cross","Wholetime","Halesowen Road, Cradley Heath ","B64 7JU",395946,285731,52.469500,-2.061106
+"West Midlands","E31000044","Handsworth","Wholetime","Rookery Road, Handsworth, Birmingham ","B21 9QU",404035,289877,52.506684,-1.940671
+"West Midlands","E31000044","Hay Mills","Wholetime","Speedwell Road, Hay Mills, Birmingham ","B25 8HH",411459,284686,52.459976,-1.832501
+"West Midlands","E31000044","Highgate","Wholetime","Moseley Road, Highgate, Birmingham ","B12 0DP",407981,285017,52.463105,-1.885226
+"West Midlands","E31000044","Kings Norton","Wholetime","Pershore Road South, Cotteridge, Birmingham","B30 3EH",404819,279682,52.415187,-1.929899
+"West Midlands","E31000044","Ladywood","Wholetime","Icknield Port Road, Ladywood, Birmingham","B16 0RA",404998,286737,52.478997,-1.928060
+"West Midlands","E31000044","Northfield","Wholetime","South Road, Northfield, Birmingham ","B31 2RB",401759,278832,52.407545,-1.975025
+"West Midlands","E31000044","Oldbury","Wholetime","Old Park Lane, Oldbury","B69 4PU",398924,288311,52.493446,-2.015834
+"West Midlands","E31000044","Perry Barr","Wholetime","College Road, Perry Barr, Birmingham ","B44 0HE",408428,293022,52.535502,-1.877519
+"West Midlands","E31000044","Sheldon","Wholetime","Garretts Green Lane, Sheldon, Birmingham ","B33 0SE",414976,286625,52.477179,-1.780714
+"West Midlands","E31000044","Smethwick","Wholetime","Stony Lane, Smethwick ","B67 7QW",401784,288550,52.494811,-1.974843
+"West Midlands","E31000044","Solihull","Wholetime","Streetsbrook Road, Solihull ","B91 1QY",414431,279813,52.416028,-1.790044
+"West Midlands","E31000044","Stourbridge","Wholetime","Parkfield Road, Stourbridge","DY8 1HA",390423,284111,52.455270,-2.143171
+"West Midlands","E31000044","Sutton Coldfield","Wholetime","Lichfield Road, Sutton Coldfield, Birmingham","B74 2NT",412073,296774,52.568417,-1.823237
+"West Midlands","E31000044","Tettenhall","Wholetime","Regis Road, Tettenhall, Wolverhampton ","WV6 8RU",388448,300112,52.598476,-2.172472
+"West Midlands","E31000044","Tipton","Wholetime","Alexandra Road, Tipton ","DY4 7NZ",396507,292647,52.532002,-2.053114
+"West Midlands","E31000044","Walsall","Wholetime","Blue Lane West, Walsall ","WS2 8NU",400769,298915,52.587813,-1.989787
+"West Midlands","E31000044","Ward End","Wholetime","Washwood Heath Road, Ward End, Birmingham","m B8 2HF",411291,288527,52.494735,-1.835050
+"West Midlands","E31000044","Wednesbury","Wholetime","King Street, Wednesbury ","WS10 7PQ",398415,294952,52.552553,-2.024660
+"West Midlands","E31000044","West Bromwich","Wholetime","Hargate Lane, West Bromwich ","B71 1PD",400507,291816,52.524193,-1.994282
+"West Midlands","E31000044","Willenhall","Wholetime","Clarkes Lane, Willenhall ","WV13 1HT",397415,299369,52.592275,-2.040094
+"West Midlands","E31000044","Wolverhampton","Wholetime","Merridale Street, Wolverhampton","WV3 0RE",390884,298036,52.579528,-2.136124
+"West Midlands","E31000044","Woodgate Valley","Wholetime","161 Stonehouse Lane, Quinton, Birmingham","B32 3AG",401505,283015,52.444989,-1.978079
+"West Sussex","E31000037","Arundel","On-call","49 Ford Road, Arundel","BN18 9EB",501151,106592,50.850014,-0.564487
+"West Sussex","E31000037","Billingshurst","On-call","West Street, Billingshurst ","RH14 9LW",508360,125887,51.022163,-0.456387
+"West Sussex","E31000037","Bognor Regis","Mixed","West Meads Drive, Borgnor Regis ","PO21 5TB",491720,100091,50.793139,-0.700042
+"West Sussex","E31000037","Burgess Hill","Mixed","The Brow, Burgess Hill ","RH15 9BS",531053,119032,50.955781,-0.135529
+"West Sussex","E31000037","Chichester","Mixed","Northgate, Chichester ","PO19 1BD",486006,105290,50.840629,-0.779864
+"West Sussex","E31000037","Crawley","Wholetime","Ifield Avenue, Crawley ","RH11 7AJ",526815,137124,51.119387,-0.189450
+"West Sussex","E31000037","East Grinstead","Mixed","London Road, East Grinstead ","RH19 1HA",538993,138556,51.129424,-0.014978
+"West Sussex","E31000037","East Preston","On-call","North Lane, East Preston","BN16 1DA",507576,102833,50.815065,-0.474339
+"West Sussex","E31000037","East Wittering","On-call","Oakfield Approach, East Wittering ","PO20 8BT",479602,97151,50.768430,-0.872415
+"West Sussex","E31000037","Haywards Heath","Mixed","Mill Green Road, Haywards Heath","RH16 1XJ",533124,124768,51.006893,-0.103902
+"West Sussex","E31000037","Henfield","On-call","High Street, Henfield ","BN5 9DD",521522,115683,50.927801,-0.272204
+"West Sussex","E31000037","Horsham","Mixed","Platinum House, Macfarlane Way, Horsham","RH12 1EP",517615,131321,51.062515,-0.353021
+"West Sussex","E31000037","Hurstpierpoint","On-call","Cuckfield Road, Hurstpierpoint ","BN6 9RT",528114,117552,50.943202,-0.177840
+"West Sussex","E31000037","Lancing","On-call","Elm Grove, Lancing ","BN15 8DP",517875,103729,50.821125,-0.327937
+"West Sussex","E31000037","Littlehampton","Mixed","Maltravers Road, Littlehampton ","BN17 5LX",503105,101957,50.808002,-0.538041
+"West Sussex","E31000037","Midhurst","On-call","New Road, Midhurst","GU29 9HY",488196,120935,50.981087,-0.745003
+"West Sussex","E31000037","Partridge Green","On-call","High Street, Partridge Green ","RH13 8HR",519132,119208,50.959930,-0.305117
+"West Sussex","E31000037","Petworth","On-call","Station Road, Petworth ","GU28 0ES",497592,121350,50.983295,-0.611084
+"West Sussex","E31000037","Selsey","On-call","High Street, Selsey ","PO20 0QG",485422,93414,50.734079,-0.790924
+"West Sussex","E31000037","Shoreham","Mixed","Stoney Lane, Shoreham ","BN43 6LA",523404,106053,50.840765,-0.248761
+"West Sussex","E31000037","Steyning","On-call","High Street, Steyning ","BN44 3RE",517371,111417,50.890286,-0.332557
+"West Sussex","E31000037","Storrington","On-call","School Hill, Storrington ","RH20 4NB",509076,114449,50.919214,-0.449765
+"West Sussex","E31000037","Turners Hill","On-call","Church Road, Turners Hill","RH10 4PA",534097,135534,51.103441,-0.086042
+"West Sussex","E31000037","Worthing","Mixed","57 Ardsheal Road, Worthing ","BN14 7RN",514304,104542,50.829139,-0.378344
+"West Yorkshire","E31000045","Bingley","Wholetime","Keighley Road, Bingley, Bradford ","D16 2RD ",410624,439418,53.850819,-1.840400
+"West Yorkshire","E31000045","Bradford","Wholetime","540, Leeds Road, Bradford ","BD3 9SB",417689,432876,53.792287,-1.733027
+"West Yorkshire","E31000045","Castleford","Mixed","Beancroft Road, Castleford ","F10 5EH ",442591,425050,53.720108,-1.355668
+"West Yorkshire","E31000045","Cookridge","Wholetime","Otley Old Road, Cookridge, Leeds ","LS16 7BF",425587,439810,53.853887,-1.612813
+"West Yorkshire","E31000045","Dewsbury","Wholetime","Carlton Road, Dewsbury ","WF13 2AT",424346,422352,53.697324,-1.632728
+"West Yorkshire","E31000045","Fairweather Green","Wholetime","Thornton Road, Fairweather Green, Bradford","BD8 0EH",412786,433202,53.795324,-1.807637
+"West Yorkshire","E31000045","Featherstone","On-call","Andrew Street, Featherstone ","WF7 5NF",442285,419933,53.674099,-1.361002
+"West Yorkshire","E31000045","Garforth","Mixed","Ninelands Lane, Garforth, Leeds ","LS25 2AN",441091,432106,53.783667,-1.378341
+"West Yorkshire","E31000045","Halifax","Wholetime","Skircoat Moor Road, King Cross, Halifax ","HX1 3JF",407889,424137,53.713279,-1.882298
+"West Yorkshire","E31000045","Holmfirth","On-call","Huddersfield Road, Holmfirth ","HD9 3AS ",414340,408490,53.572982,-1.785270
+"West Yorkshire","E31000045","Huddersfield","Wholetime","Outcote Bank, Huddersfield ","HD1 2JT",414192,416293,53.642599,-1.786490
+"West Yorkshire","E31000045","Hunslet","Wholetime","Dewsbury Road, Hunslet ","LS11 6JT",429926,430881,53.773357,-1.546823
+"West Yorkshire","E31000045","Ilkley","On-call","Little Lane, Ilkley","LS29 8JJ",412396,447748,53.926259,-1.813250
+"West Yorkshire","E31000045","Illingworth","Wholetime","Keighley Road, Illingworth, Halifax ","HX2 9LL",407083,428740,53.754994,-1.893617
+"West Yorkshire","E31000045","Keighley","Wholetime","Bradford Road, Keighley ","BD21 4BW",406714,441509,53.869955,-1.899866
+"West Yorkshire","E31000045","Killingbeck","Wholetime","York Road, Leeds ","LS14 6UJ",435374,434934,53.809265,-1.464052
+"West Yorkshire","E31000045","Leeds","Wholetime","Kirkstall Road, Leeds","LS3 1NF",428811,433812,53.799731,-1.564652
+"West Yorkshire","E31000045","Meltham","On-call","Holmfirth Road, Meltham, Holmfirth ","HD9 4BX",410003,410487,53.591013,-1.849929
+"West Yorkshire","E31000045","Mirfield","On-call","Huddersfield Road, Mirfield ","WF14 8AE",420515,419763,53.674119,-1.691163
+"West Yorkshire","E31000045","Moortown","Wholetime","Stonegate Road, Moortown ","LS17 6EJ",430547,439025,53.846194,-1.537009
+"West Yorkshire","E31000045","Morley","Mixed","Corporation Street, Morley ","LS27 9NB",426075,427649,53.744741,-1.605811
+"West Yorkshire","E31000045","Mytholmroyd","On-call","Burnley Road, Mytholmroyd ","HX7 5DL",401120,426149,53.731572,-1.984714
+"West Yorkshire","E31000045","Normanton","Mixed","Princess Street, Normanton ","WF6 1FB ",438586,422627,53.698996,-1.417258
+"West Yorkshire","E31000045","Odsal","Wholetime","Huddersfield Road, Odsal, Bradford ","BD6 1DJ",415790,429561,53.760273,-1.763294
+"West Yorkshire","E31000045","Ossett","Wholetime","The Wilfred, Ossett ","WF5 9EE",430037,420984,53.684688,-1.546579
+"West Yorkshire","E31000045","Otley","On-call","Bondgate, Otley ","LS21 3AB",420282,445335,53.904046,-1.692835
+"West Yorkshire","E31000045","Pontefract","Wholetime","Stumpcross Lane, Pontefract","WF8 2DQ",447041,422939,53.701318,-1.288156
+"West Yorkshire","E31000045","Rastrick","Wholetime","Clough Lane, Rastrick, Brighouse ","HD6 3QH",413406,420611,53.682140,-1.798448
+"West Yorkshire","E31000045","Rawdon","Mixed","Green Lane, Yeadon, Leeds ","LS19 7BY",420640,440295,53.858168,-1.687758
+"West Yorkshire","E31000045","Rothwell (West Yorkshire)","Mixed","Carlton Lane, Rothwell ","LS26 0DH",434175,427800,53.745299,-1.482986
+"West Yorkshire","E31000045","Shipley","Wholetime","Shipley Fields Road, Shipley ","BD18 2FA",415172,436485,53.824866,-1.770739
+"West Yorkshire","E31000045","Silsden","On-call","Elliot Street,  Silsden, Keighley ","BD20 0DE",403820,446225,53.912385,-1.958511
+"West Yorkshire","E31000045","Skelmanthorpe","On-call","Cumberworth Road, Skelmanthorpe, Huddersfield","HD8 9AP",422874,410491,53.590640,-1.656088
+"West Yorkshire","E31000045","Slaithwaite","On-call","New Street, Slaithwaite ","HD7 5AB",408218,414157,53.624058,-1.877390
+"West Yorkshire","E31000045","South Kirkby","Mixed","Avenue Lodeve, South Kirkby, Pontefract ","WF9 3TJ",444440,411728,53.600302,-1.329400
+"West Yorkshire","E31000045","Spen Valley","Wholetime","Headquarters, West Yorkshire Fire and Rescue Service, Oakroyd Hall, Bradford Road, Birkenshaw ","BD11 2DY",420079,427921,53.751448,-1.694266
+"West Yorkshire","E31000045","Stanningley","Wholetime","637 Stanningley Road, Stanningley ","LS28 6FS",423160,434632,53.807822,-1.650320
+"West Yorkshire","E31000045","Todmorden","Mixed","Stansfield Road, Todmorden","OL14 5DL",393790,424413,53.716219,-2.095771
+"West Yorkshire","E31000045","Wakefield","Wholetime","Brunswick Street, Wakefield ","WF1 4PA",433959,420649,53.681592,-1.487627
+"West Yorkshire","E31000045","Wetherby","Mixed","Walton Road, Wetherby","LS22 6JJ",440602,448096,53.927598,-1.383012

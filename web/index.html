@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Firefly Survey — Fire Cover Gap Map</title>
+<link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css">
+<style>
+  :root{
+    --bg:#0d1117; --panel:#161b22; --line:#2a3038; --ink:#e6edf3; --dim:#8b949e;
+    --b5:#ffd166; --b10:#f4845f; --b15:#9d4edd; --fire:#ff4d3d; --ok:#3fb950; --hub:#3ba7ff;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);
+    font:14px/1.45 ui-sans-serif,-apple-system,"Segoe UI",Roboto,sans-serif}
+  #app{display:flex;height:100%}
+  #map{flex:1;min-width:0}
+  #side{width:340px;flex:none;background:var(--panel);border-right:1px solid var(--line);
+    overflow-y:auto;display:flex;flex-direction:column}
+  header{padding:14px 16px;border-bottom:1px solid var(--line)}
+  h1{margin:0;font-size:16px;letter-spacing:.2px}
+  h1 span{color:var(--fire)}
+  .tag{margin-top:4px;color:var(--dim);font-size:12px}
+  section{padding:12px 16px;border-bottom:1px solid var(--line)}
+  h2{margin:0 0 8px;font-size:11px;text-transform:uppercase;letter-spacing:.9px;color:var(--dim);font-weight:600}
+  label.row{display:flex;align-items:center;gap:9px;padding:4px 0;cursor:pointer;font-size:13px}
+  label.row input{accent-color:var(--fire);cursor:pointer;margin:0}
+  .sw{width:11px;height:11px;border-radius:2px;flex:none}
+  .stat{display:flex;justify-content:space-between;align-items:baseline;padding:3px 0}
+  .stat b{font-variant-numeric:tabular-nums;font-size:15px}
+  .big{font-size:26px;font-weight:650;font-variant-numeric:tabular-nums;line-height:1.1}
+  .sub{color:var(--dim);font-size:12px}
+  .bar{height:7px;border-radius:4px;background:#21262d;overflow:hidden;display:flex;margin:7px 0 3px}
+  .bar i{display:block;height:100%}
+  button{width:100%;padding:9px;margin-top:7px;border:1px solid var(--line);border-radius:6px;
+    background:#21262d;color:var(--ink);cursor:pointer;font-size:13px;font-family:inherit}
+  button:hover:not(:disabled){background:#2d333b;border-color:#3d444d}
+  button:disabled{opacity:.45;cursor:not-allowed}
+  button.primary{background:var(--fire);border-color:var(--fire);color:#fff;font-weight:600}
+  button.primary:hover:not(:disabled){background:#ff6555}
+  input[type=range]{width:100%;accent-color:var(--fire)}
+  .hublist{margin-top:7px;font-size:12px;max-height:140px;overflow-y:auto}
+  .hubitem{display:flex;justify-content:space-between;gap:6px;padding:4px 6px;background:#0d1117;
+    border:1px solid var(--line);border-radius:5px;margin-bottom:4px}
+  .hubitem a{color:var(--fire);text-decoration:none;cursor:pointer}
+  .note{color:var(--dim);font-size:11.5px;line-height:1.45}
+  footer{margin-top:auto;padding:12px 16px;color:var(--dim);font-size:11px;line-height:1.5}
+  footer a{color:var(--dim)}
+  #toast{position:absolute;top:14px;left:50%;transform:translateX(-50%);background:var(--panel);
+    border:1px solid var(--line);border-radius:7px;padding:9px 15px;font-size:13px;display:none;z-index:5;
+    box-shadow:0 6px 22px rgba(0,0,0,.5)}
+  .maplibregl-popup-content{background:var(--panel);color:var(--ink);border:1px solid var(--line);
+    border-radius:7px;padding:9px 11px;font-size:12.5px}
+  .maplibregl-popup-content b{color:#fff}
+  .maplibregl-popup-tip{border-top-color:var(--panel)!important;border-bottom-color:var(--panel)!important}
+  .placing{cursor:crosshair!important}
+</style>
+</head>
+<body>
+<div id="app">
+  <aside id="side">
+    <header>
+      <h1>Firefly <span>Survey</span></h1>
+      <div class="tag">Where wildfire risk is rising and fire cover is thinnest.<br>
+        Dorset &amp; Wiltshire FRS + neighbours.</div>
+    </header>
+
+    <section>
+      <h2>Coverage of at-risk land</h2>
+      <div class="big" id="pct">—</div>
+      <div class="sub" id="pctsub">within 10 min of a fire station</div>
+      <div class="bar" id="bar"></div>
+      <div class="stat"><span class="sub">Unprotected at-risk land</span><b id="gap">—</b></div>
+      <div class="stat"><span class="sub">Total at-risk land (rural)</span><b id="tot">—</b></div>
+    </section>
+
+    <section>
+      <h2>Layers</h2>
+      <label class="row"><input type="checkbox" id="l-fuel" checked>
+        <span class="sw" style="background:#e8574a"></span>Wildfire fuel load</label>
+      <label class="row"><input type="checkbox" id="l-urban" checked>
+        <span class="sw" style="background:#4a5568"></span>Built-up areas (excluded)</label>
+      <label class="row"><input type="checkbox" id="l-stations" checked>
+        <span class="sw" style="background:#ffffff"></span>Fire stations (<span id="nst">–</span>)</label>
+      <label class="row"><input type="checkbox" id="l-hotspots" checked>
+        <span class="sw" style="background:var(--fire)"></span>VIIRS hotspots, 7 days (<span id="nhs">–</span>)</label>
+      <label class="row"><input type="checkbox" id="l-grid">
+        <span class="sw" style="background:#30363d"></span>Risk grid cells</label>
+    </section>
+
+    <section>
+      <h2>Drive-time bands</h2>
+      <label class="row"><input type="checkbox" id="b-5" checked>
+        <span class="sw" style="background:var(--b5)"></span>5 minutes</label>
+      <label class="row"><input type="checkbox" id="b-10" checked>
+        <span class="sw" style="background:var(--b10)"></span>10 minutes</label>
+      <label class="row"><input type="checkbox" id="b-15" checked>
+        <span class="sw" style="background:var(--b15)"></span>15 minutes</label>
+      <div class="note" style="margin-top:6px">Road-network drive time only. Real response
+        (FIRE1001) adds ~1.5–2 min call handling and turnout.</div>
+    </section>
+
+    <section id="daysec">
+      <h2>Hotspot day <span id="daylbl" style="color:var(--ink)"></span></h2>
+      <input type="range" id="day" min="0" max="7" value="7">
+      <div class="note">NASA FIRMS VIIRS, rolling 7-day window. Slide to the left to replay
+        the week. “All” shows the full window.</div>
+    </section>
+
+    <section>
+      <h2>Place a drone hub</h2>
+      <button id="place" class="primary">+ Click the map to place a hub</button>
+      <button id="suggest">Suggest best hub (greedy)</button>
+      <button id="clear">Clear hubs</button>
+      <div class="hublist" id="hubs"></div>
+      <div class="note" id="hubnote" style="margin-top:6px">Each hub is scored on
+        <b>flight</b> reach and re-scores coverage.</div>
+      <div class="note" style="margin-top:8px;padding-top:8px;border-top:1px solid var(--line)">
+        <span class="sw" style="background:#3ba7ff;display:inline-block;vertical-align:middle"></span>
+        solid = drone reach at 90 km/h cruise &nbsp;·&nbsp;
+        <span style="border-bottom:1.5px dashed #fff;display:inline-block;width:12px;vertical-align:middle"></span>
+        dashed = what a road vehicle reaches in the same time.
+        The space between the two is the case for the hub.</div>
+    </section>
+
+    <footer>
+      Stations: MHCLG / Owen Boswarva, OGL v3.0 · Built-up areas: ONS, OGL v3.0 ·
+      Isochrones: Valhalla (FOSSGIS) on OpenStreetMap, ODbL · Land cover: © OpenStreetMap
+      contributors, ODbL · Hotspots: NASA FIRMS
+    </footer>
+  </aside>
+  <div id="map"></div>
+</div>
+<div id="toast"></div>
+
+<script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+<script src="https://unpkg.com/@turf/turf@7.1.0/turf.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
