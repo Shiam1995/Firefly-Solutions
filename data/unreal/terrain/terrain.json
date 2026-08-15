@@ -1,0 +1,39 @@
+{
+  "source": "Environment Agency LIDAR Composite DTM 1m",
+  "service": "https://environment.data.gov.uk/spatialdata/lidar-composite-digital-terrain-model-dtm-1m/wcs",
+  "coverage": "13787b9a-26a4-4775-8523-806d13af58fc__Lidar_Composite_Elevation_DTM_1m",
+  "licence": "Open Government Licence v3.0",
+  "vertical_accuracy": "+/-15 cm RMSE on contributing surveys",
+  "crs": "EPSG:27700",
+  "centre_osgb": {
+    "easting": 405000,
+    "northing": 405000
+  },
+  "extent_m": 8000,
+  "bounds_osgb": {
+    "east_min": 401000,
+    "east_max": 409000,
+    "north_min": 401000,
+    "north_max": 409000
+  },
+  "samples": 4033,
+  "metres_per_sample": 1.9841,
+  "elevation_m": {
+    "min": 173.8,
+    "max": 581.09,
+    "mid": 377.45,
+    "range": 407.29
+  },
+  "nodata_samples": 0,
+  "unreal_landscape": {
+    "heightmap": "heightmap.png",
+    "scale_x": 198.4127,
+    "scale_y": 198.4127,
+    "scale_z": 79.548264,
+    "note": "Set the Landscape actor's scale to these values. Z is derived so the 16-bit range spans exactly the real elevation range: scale_z = (max-min) * 100 / 512. Heightmap midpoint 32768 corresponds to elevation 'mid', so place the actor at Z = mid * 100 uu to put the terrain at true altitude.",
+    "actor_z_uu": 37744.56
+  },
+  "geolocation": {
+    "note": "Landscape sample (i, j) maps to OSGB: easting = bounds.east_min + j * metres_per_sample, northing = bounds.north_max - i * metres_per_sample. To place this inside the wider scene built by export_unreal.py, use that export's origin_osgb and the same X=north / Y=east axis mapping."
+  }
+}
