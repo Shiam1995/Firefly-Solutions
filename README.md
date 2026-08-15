@@ -14,26 +14,33 @@ at demo time — every layer is pre-baked GeoJSON committed to `/data`.
 | Built-up areas | ✅ 8,545 polygons, 16,893 km² | ONS BUA Dec 2022 (OGL) |
 | Country boundaries | ✅ 4 countries, 244,329 km² | ONS Countries Dec 2025 BGC (OGL) |
 | Wildfire history | ✅ 1,082 fires, 2012–2026 | EFFIS / GWIS (Copernicus EMS) |
-| Drive-time isochrones | ⛔ **needs `ORS_API_KEY`** | Openrouteservice |
-| Gap layer | ⛔ blocked on isochrones | computed |
+| Drive-time isochrones | ✅ 5/10/15 min, all 1,386 stations routed | Openrouteservice |
+| Gap layer | ✅ 986 cells, 3,944 km² | computed |
 
-The map runs today and shows stations and burn history. The gap layer is the
-one thing still missing, and it is blocked on a free API key — see below.
+All layers are built and committed. Coverage of England by road drive time:
+20,775 km² at 5 min, 74,239 km² at 10 min, 109,172 km² at 15 min (~84% of
+England). 986 gap cells remain — fire-prone, uncovered and non-urban.
 
-## Finish the build
+The bundled greedy set-cover places 5 drone hubs at a 20 km radius that close
+391 of those cells (1,564 km²): 39.7% by cell count, 47.1% by risk score. The
+score figure being the higher of the two is the algorithm working — it takes
+high-risk cells first.
+
+## Rebuild
+
+Needs a free Openrouteservice key for the isochrone step only:
 
 ```bash
 python3 -m venv .venv
 .venv/bin/pip install geopandas shapely pyproj requests
-
-cp .env.example .env        # then paste a free key from
+cp .env.example .env        # paste a key from
                             # https://openrouteservice.org/dev/#/signup
 cd pipeline
-../.venv/bin/python fetch_isochrones.py     # ~15 min, ~278 requests
+../.venv/bin/python fetch_isochrones.py     # ~15 min, 278 requests
 ../.venv/bin/python compute_gap_layer.py
 ```
 
-All other layers are already built and committed. To rebuild any of them:
+The other layers:
 
 ```bash
 cd pipeline
@@ -104,6 +111,17 @@ Other caveats:
   1,256 fetched polygons were dropped by the land clip.
 - Built-up areas are simplified to ~111 m (1.7% of total area) to take the layer
   from 15.8 MB to 9.0 MB. It is a coarse mask, not an authoritative boundary.
+- **One station coordinate in the source is wrong.** Woodstock, Oxfordshire
+  ships at lon +1.35229 instead of -1.35229 — a sign flip that puts it in the
+  North Sea, where Openrouteservice cannot route (error 3099). Its own grid
+  reference (444714, 216774) and postcode OX20 1JQ confirm the correct
+  position, so `fetch_stations.py` repairs it. The rule is a test, not a
+  preference: the shipped geometry wins unless it falls off England *and* the
+  record's grid reference falls on it. That fires for Woodstock alone — 4 other
+  stations (Fowey, Kirkbymoorside, Wheathampstead, Outwell) have the opposite
+  fault, a bad grid reference with good geometry. ~35 further sub-kilometre
+  disagreements between the two fields are left alone: both land in England, so
+  they are precision differences, not errors. Worth reporting upstream.
 
 ## Layout
 

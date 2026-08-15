@@ -58,14 +58,19 @@ def batches(coords: list, size: int) -> list:
     return [coords[i:i + size] for i in range(0, len(coords), size)]
 
 
-def fetch_batch(session, key: str, batch: list, index: int) -> dict:
-    cache_file = os.path.join(CACHE, "iso_%04d.json" % index)
-    if os.path.exists(cache_file):
-        with open(cache_file) as fh:
-            return json.load(fh)
+# ORS "Unable to build an isochrone map" -- the location does not snap to the
+# routable network. Caused by a bad coordinate (see the Woodstock repair in
+# fetch_stations.py) or a genuinely unreachable site.
+UNROUTABLE_CODE = 3099
 
-    body = {"locations": batch, "range": sorted(BANDS), "range_type": "time",
-            "attributes": ["area"], "location_type": "start"}
+SKIPPED: list = []
+
+
+def post_isochrones(session, key: str, locations: list, label: str):
+    """One ORS call. Returns the payload, or None if ORS says unroutable."""
+    body = {"locations": locations, "range": sorted(BANDS),
+            "range_type": "time", "attributes": ["area"],
+            "location_type": "start"}
     delay = SECONDS_BETWEEN
 
     for attempt in range(1, MAX_RETRIES + 1):
@@ -77,16 +82,13 @@ def fetch_batch(session, key: str, batch: list, index: int) -> dict:
         if response.status_code == 200:
             payload = response.json()
             if not payload.get("features"):
-                fail("batch %d returned no features: %s"
-                     % (index, str(payload)[:400]))
-            with open(cache_file, "w") as fh:
-                json.dump(payload, fh)
+                fail("%s returned no features: %s" % (label, str(payload)[:400]))
             return payload
 
         if response.status_code in (429, 503):
             # Quota or rate limit. Back off rather than hammering.
-            log("  batch %d got %d, backing off %.0fs (attempt %d/%d)"
-                % (index, response.status_code, delay, attempt, MAX_RETRIES))
+            log("  %s got %d, backing off %.0fs (attempt %d/%d)"
+                % (label, response.status_code, delay, attempt, MAX_RETRIES))
             time.sleep(delay)
             delay *= 2
             continue
@@ -95,12 +97,57 @@ def fetch_batch(session, key: str, batch: list, index: int) -> dict:
             fail("ORS rejected the key (HTTP %d). Check ORS_API_KEY in .env -- "
                  "%s" % (response.status_code, response.text[:200]))
 
-        fail("batch %d failed with HTTP %d: %s"
-             % (index, response.status_code, response.text[:300]))
+        try:
+            code = response.json().get("error", {}).get("code")
+        except ValueError:
+            code = None
+        if code == UNROUTABLE_CODE:
+            return None
 
-    fail("batch %d still rate-limited after %d attempts. Re-run later; "
-         "completed batches are cached and will be skipped."
-         % (index, MAX_RETRIES))
+        fail("%s failed with HTTP %d: %s"
+             % (label, response.status_code, response.text[:300]))
+
+    fail("%s still rate-limited after %d attempts. Re-run later; completed "
+         "batches are cached and will be skipped." % (label, MAX_RETRIES))
+
+
+def fetch_batch(session, key: str, batch: list, index: int,
+                names: list) -> dict:
+    """Fetch one batch, isolating any single unroutable station.
+
+    A batch is 5 stations, so one bad coordinate would otherwise cost all five
+    -- and killing a 278-batch run over one station is worse still. On a 3099
+    the batch is retried location by location, the good ones are kept, and the
+    bad ones are recorded in SKIPPED and reported at the end. Nothing is
+    invented to stand in for a skipped station.
+    """
+    cache_file = os.path.join(CACHE, "iso_%04d.json" % index)
+    if os.path.exists(cache_file):
+        with open(cache_file) as fh:
+            return json.load(fh)
+
+    payload = post_isochrones(session, key, batch, "batch %d" % index)
+
+    if payload is None:
+        log("  batch %d unroutable as a group -- retrying station by station"
+            % index)
+        merged = {"type": "FeatureCollection", "features": []}
+        for offset, location in enumerate(batch):
+            name = names[offset] if offset < len(names) else "?"
+            time.sleep(SECONDS_BETWEEN)
+            single = post_isochrones(session, key, [location],
+                                     "station %r" % name)
+            if single is None:
+                log("  SKIPPING %s at %s -- ORS cannot route from there"
+                    % (name, location))
+                SKIPPED.append({"station": name, "location": location})
+                continue
+            merged["features"].extend(single["features"])
+        payload = merged
+
+    with open(cache_file, "w") as fh:
+        json.dump(payload, fh)
+    return payload
 
 
 def main() -> None:
@@ -117,11 +164,14 @@ def main() -> None:
 
     stations = read_geojson("stations.geojson")
     coords = [[round(p.x, 6), round(p.y, 6)] for p in stations.geometry]
+    names = stations["station"].astype(str).tolist()
     if args.limit:
         coords = coords[:args.limit]
+        names = names[:args.limit]
         log("smoke test: first %d stations only" % len(coords))
 
     groups = batches(coords, LOCATIONS_PER_REQUEST)
+    name_groups = batches(names, LOCATIONS_PER_REQUEST)
     log("%d stations -> %d requests (~%.0f min at %.1fs apart)"
         % (len(coords), len(groups),
            len(groups) * SECONDS_BETWEEN / 60, SECONDS_BETWEEN))
@@ -133,7 +183,8 @@ def main() -> None:
     payloads = []
     for index, batch in enumerate(groups):
         cached = os.path.exists(os.path.join(CACHE, "iso_%04d.json" % index))
-        payloads.append(fetch_batch(session, key, batch, index))
+        payloads.append(fetch_batch(session, key, batch, index,
+                                    name_groups[index]))
         if not cached:
             log("batch %d/%d done" % (index + 1, len(groups)))
             time.sleep(SECONDS_BETWEEN)
@@ -143,6 +194,16 @@ def main() -> None:
         fail("only %d/%d batches cached -- refusing to write partial coverage"
              % (done, len(groups)))
 
+    if args.limit:
+        # A --limit run proves the key and the response shape, nothing more.
+        # Writing layers here would leave plausible-looking coverage built from
+        # a handful of stations sitting in /data.
+        total = sum(len(p["features"]) for p in payloads)
+        log("smoke test OK: %d isochrone features from %d station(s) across "
+            "%d bands. No layers written -- re-run without --limit for the "
+            "real thing." % (total, len(coords), len(BANDS)))
+        return
+
     # Merge: one dissolved coverage polygon per time band.
     by_band: dict = {seconds: [] for seconds in BANDS}
     for payload in payloads:
@@ -150,6 +211,14 @@ def main() -> None:
             seconds = int(feature["properties"]["value"])
             if seconds in by_band:
                 by_band[seconds].append(shapely.geometry.shape(feature["geometry"]))
+
+    if SKIPPED:
+        log("%d station(s) could not be routed and are absent from coverage:"
+            % len(SKIPPED))
+        for entry in SKIPPED:
+            log("  %s at %s" % (entry["station"], entry["location"]))
+        log("Their surroundings will therefore read as uncovered in the gap "
+            "layer. Check their coordinates before trusting those cells.")
 
     for seconds, label in sorted(BANDS.items()):
         shapes = by_band[seconds]

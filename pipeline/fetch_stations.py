@@ -23,7 +23,7 @@ import zipfile
 
 import geopandas as gpd
 
-from common import WGS84, download, fail, log, provenance, write_geojson
+from common import OSGB, WGS84, download, fail, log, provenance, write_geojson
 
 ZIP_URL = "https://www.owenboswarva.com/opendata/FRS_STATIONS_ENG_202509v2.zip"
 PAGE_URL = "https://www.owenboswarva.com/blog/note-fire1.htm"
@@ -76,6 +76,77 @@ def load_from_zip(path: str) -> gpd.GeoDataFrame:
             df, geometry=gpd.points_from_xy(df[lon], df[lat]), crs=source_crs)
 
 
+def repair_offland(out, source):
+    """Fix stations whose shipped point is provably not in England.
+
+    The source page warns that some errors were fixed and others may remain.
+    One is real: Woodstock, Oxfordshire ships at lon +1.35229 when its own
+    grid reference (444714, 216774 -> -1.35229) and postcode OX20 1JQ put it in
+    Oxfordshire. The sign is flipped, dropping it in the North Sea, and
+    Openrouteservice cannot build an isochrone from open water (error 3099).
+
+    Each record carries both a geometry and a BNG easting/northing, and neither
+    field is reliable on its own -- 4 stations have a bad grid reference but a
+    good geometry, and 1 has the reverse. So the rule is a test, not a guess:
+    keep the shipped geometry, and only fall back to the record's own grid
+    reference where the geometry lands off England and the grid reference lands
+    on it. Anything failing both tests is left alone and reported, never moved
+    to a coordinate we invented.
+
+    The ~35 other sub-kilometre disagreements between the two fields are left
+    untouched: both land in England, so they are precision differences between
+    two representations, not errors.
+    """
+    if "EASTING" not in source.columns or "NORTHING" not in source.columns:
+        log("no EASTING/NORTHING columns -- skipping the off-land check")
+        return out
+
+    import geopandas as gpd_
+    countries_path = os.path.join(os.path.dirname(os.path.abspath(__file__)),
+                                  "..", "data", "countries.geojson")
+    if not os.path.exists(countries_path):
+        log("countries.geojson not built yet -- skipping the off-land check "
+            "(run fetch_boundaries.py, then re-run this)")
+        return out
+
+    england = gpd_.read_file(countries_path)
+    england = england[england["name"] == "England"].to_crs(OSGB).union_all()
+    land = england.buffer(2000)   # slack for genuine coastal and island sites
+
+    shipped = out.to_crs(OSGB)
+    grid = gpd_.GeoDataFrame(
+        geometry=gpd_.points_from_xy(source["EASTING"], source["NORTHING"]),
+        crs=OSGB)
+
+    shipped_bad = ~shipped.within(land).values
+    grid_good = grid.within(land).values
+
+    fixable = shipped_bad & grid_good
+    unfixable = shipped_bad & ~grid_good
+
+    for i in range(len(out)):
+        if unfixable[i]:
+            log("WARNING: %s (%s) is off England in both the geometry and the "
+                "grid reference -- left as-is, expect it to fail routing"
+                % (out.iloc[i]["station"], out.iloc[i]["frs"]))
+
+    if not fixable.any():
+        log("off-land check: all %d stations sit on England" % len(out))
+        return out
+
+    repaired = out.to_crs(OSGB).copy()
+    repaired.loc[fixable, "geometry"] = grid.geometry[fixable].values
+    for i in range(len(out)):
+        if fixable[i]:
+            log("repaired %s (%s): shipped lon %.5f was off England, using its "
+                "own grid reference instead"
+                % (out.iloc[i]["station"], out.iloc[i]["frs"],
+                   out.iloc[i].geometry.x))
+    log("off-land check: repaired %d, warned %d, of %d stations"
+        % (int(fixable.sum()), int(unfixable.sum()), len(out)))
+    return repaired.to_crs(WGS84)
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--force", action="store_true",
@@ -115,6 +186,8 @@ def main() -> None:
         "type": (gdf[type_col].map(clean_type) if type_col else ""),
         "geometry": gdf.geometry,
     }, crs=gdf.crs).to_crs(WGS84)
+
+    out = repair_offland(out, gdf)
 
     # A station outside the England bounding box means the CRS was misread.
     minx, miny, maxx, maxy = out.total_bounds
