@@ -1,0 +1,445 @@
+{
+ "sensor": "wide",
+ "sensor_spec": {
+  "name": "H20T wide",
+  "width_px": 4000,
+  "height_px": 3000,
+  "dfov_deg": 82.9,
+  "note": "12 MP 1/2.3in CMOS, 24 mm equivalent"
+ },
+ "render_px": [
+  1280,
+  960
+ ],
+ "source": "analytic nadir footprint sampled from georeferenced textures; see module docstring for why not Unreal",
+ "content_resolution_caveat": "geometry is drone-scale but content is satellite-scale: the source texture is 3.91 m/px, so frames sampled at ~0.13 m/px are upsampled and contain no detail finer than a few metres",
+ "source_texture_m_per_px": 3.906,
+ "texture_date": "2026-03-04",
+ "thermal_encoding": null,
+ "origin_osgb": {
+  "easting": 370669.6,
+  "northing": 330398.4
+ },
+ "frames": [
+  {
+   "index": 0,
+   "file": "wide_0000.png",
+   "easting": 403999.9,
+   "northing": 402027.6,
+   "altitude_m": 607.3,
+   "ground_m": 487.3,
+   "agl_m": 120.0,
+   "t_s": 224.5,
+   "footprint_m": [
+    169.57,
+    127.18
+   ],
+   "gsd_cm": 13.248,
+   "bounds_osgb": {
+    "east_min": 403915.12,
+    "east_max": 404084.68,
+    "north_min": 401964.01,
+    "north_max": 402091.19
+   }
+  },
+  {
+   "index": 1,
+   "file": "wide_0001.png",
+   "easting": 405999.9,
+   "northing": 402027.6,
+   "altitude_m": 597.1,
+   "ground_m": 477.1,
+   "agl_m": 120.0,
+   "t_s": 224.5,
+   "footprint_m": [
+    169.57,
+    127.18
+   ],
+   "gsd_cm": 13.248,
+   "bounds_osgb": {
+    "east_min": 405915.12,
+    "east_max": 406084.68,
+    "north_min": 401964.01,
+    "north_max": 402091.19
+   }
+  },
+  {
+   "index": 2,
+   "file": "wide_0002.png",
+   "easting": 405999.9,
+   "northing": 402083.1,
+   "altitude_m": 617.8,
+   "ground_m": 497.8,
+   "agl_m": 120.0,
+   "t_s": 389.2,
+   "footprint_m": [
+    169.57,
+    127.18
+   ],
+   "gsd_cm": 13.248,
+   "bounds_osgb": {
+    "east_min": 405915.12,
+    "east_max": 406084.68,
+    "north_min": 402019.51,
+    "north_max": 402146.69
+   }
+  },
+  {
+   "index": 3,
+   "file": "wide_0003.png",
+   "easting": 403999.9,
+   "northing": 402083.1,
+   "altitude_m": 608.5,
+   "ground_m": 488.5,
+   "agl_m": 120.0,
+   "t_s": 389.2,
+   "footprint_m": [
+    169.57,
+    127.18
+   ],
+   "gsd_cm": 13.248,
+   "bounds_osgb": {
+    "east_min": 403915.12,
+    "east_max": 404084.68,
+    "north_min": 402019.51,
+    "north_max": 402146.69
+   }
+  },
+  {
+   "index": 4,
+   "file": "wide_0004.png",
+   "easting": 403999.9,
+   "northing": 402138.5,
+   "altitude_m": 612.1,
+   "ground_m": 492.1,
+   "agl_m": 120.0,
+   "t_s": 553.9,
+   "footprint_m": [
+    169.57,
+    127.18
+   ],
+   "gsd_cm": 13.248,
+   "bounds_osgb": {
+    "east_min": 403915.12,
+    "east_max": 404084.68,
+    "north_min": 402074.91,
+    "north_max": 402202.09
+   }
+  },
+  {
+   "index": 5,
+   "file": "wide_0005.png",
+   "easting": 405999.9,
+   "northing": 402138.5,
+   "altitude_m": 626.1,
+   "ground_m": 506.1,
+   "agl_m": 120.0,
+   "t_s": 553.9,
+   "footprint_m": [
+    169.57,
+    127.18
+   ],
+   "gsd_cm": 13.248,
+   "bounds_osgb": {
+    "east_min": 405915.12,
+    "east_max": 406084.68,
+    "north_min": 402074.91,
+    "north_max": 402202.09
+   }
+  },
+  {
+   "index": 6,
+   "file": "wide_0006.png",
+   "easting": 405999.9,
+   "northing": 402194.0,
+   "altitude_m": 627.1,
+   "ground_m": 507.1,
+   "agl_m": 120.0,
+   "t_s": 718.7,
+   "footprint_m": [
+    169.57,
+    127.18
+   ],
+   "gsd_cm": 13.248,
+   "bounds_osgb": {
+    "east_min": 405915.12,
+    "east_max": 406084.68,
+    "north_min": 402130.41,
+    "north_max": 402257.59
+   }
+  },
+  {
+   "index": 7,
+   "file": "wide_0007.png",
+   "easting": 403999.9,
+   "northing": 402194.0,
+   "altitude_m": 614.9,
+   "ground_m": 494.9,
+   "agl_m": 120.0,
+   "t_s": 718.7,
+   "footprint_m": [
+    169.57,
+    127.18
+   ],
+   "gsd_cm": 13.248,
+   "bounds_osgb": {
+    "east_min": 403915.12,
+    "east_max": 404084.68,
+    "north_min": 402130.41,
+    "north_max": 402257.59
+   }
+  },
+  {
+   "index": 8,
+   "file": "wide_0008.png",
+   "easting": 403999.9,
+   "northing": 402249.5,
+   "altitude_m": 617.8,
+   "ground_m": 497.8,
+   "agl_m": 120.0,
+   "t_s": 883.4,
+   "footprint_m": [
+    169.57,
+    127.18
+   ],
+   "gsd_cm": 13.248,
+   "bounds_osgb": {
+    "east_min": 403915.12,
+    "east_max": 404084.68,
+    "north_min": 402185.91,
+    "north_max": 402313.09
+   }
+  },
+  {
+   "index": 9,
+   "file": "wide_0009.png",
+   "easting": 405999.9,
+   "northing": 402249.5,
+   "altitude_m": 628.2,
+   "ground_m": 508.2,
+   "agl_m": 120.0,
+   "t_s": 883.4,
+   "footprint_m": [
+    169.57,
+    127.18
+   ],
+   "gsd_cm": 13.248,
+   "bounds_osgb": {
+    "east_min": 405915.12,
+    "east_max": 406084.68,
+    "north_min": 402185.91,
+    "north_max": 402313.09
+   }
+  },
+  {
+   "index": 10,
+   "file": "wide_0010.png",
+   "easting": 405999.9,
+   "northing": 402304.9,
+   "altitude_m": 627.2,
+   "ground_m": 507.2,
+   "agl_m": 120.0,
+   "t_s": 1048.1,
+   "footprint_m": [
+    169.57,
+    127.18
+   ],
+   "gsd_cm": 13.248,
+   "bounds_osgb": {
+    "east_min": 405915.12,
+    "east_max": 406084.68,
+    "north_min": 402241.31,
+    "north_max": 402368.49
+   }
+  },
+  {
+   "index": 11,
+   "file": "wide_0011.png",
+   "easting": 403999.9,
+   "northing": 402304.9,
+   "altitude_m": 619.8,
+   "ground_m": 499.8,
+   "agl_m": 120.0,
+   "t_s": 1048.1,
+   "footprint_m": [
+    169.57,
+    127.18
+   ],
+   "gsd_cm": 13.248,
+   "bounds_osgb": {
+    "east_min": 403915.12,
+    "east_max": 404084.68,
+    "north_min": 402241.31,
+    "north_max": 402368.49
+   }
+  },
+  {
+   "index": 12,
+   "file": "wide_0012.png",
+   "easting": 403999.9,
+   "northing": 402360.4,
+   "altitude_m": 620.6,
+   "ground_m": 500.6,
+   "agl_m": 120.0,
+   "t_s": 1212.9,
+   "footprint_m": [
+    169.57,
+    127.18
+   ],
+   "gsd_cm": 13.248,
+   "bounds_osgb": {
+    "east_min": 403915.12,
+    "east_max": 404084.68,
+    "north_min": 402296.81,
+    "north_max": 402423.99
+   }
+  },
+  {
+   "index": 13,
+   "file": "wide_0013.png",
+   "easting": 405999.9,
+   "northing": 402360.4,
+   "altitude_m": 622.4,
+   "ground_m": 502.4,
+   "agl_m": 120.0,
+   "t_s": 1212.9,
+   "footprint_m": [
+    169.57,
+    127.18
+   ],
+   "gsd_cm": 13.248,
+   "bounds_osgb": {
+    "east_min": 405915.12,
+    "east_max": 406084.68,
+    "north_min": 402296.81,
+    "north_max": 402423.99
+   }
+  },
+  {
+   "index": 14,
+   "file": "wide_0014.png",
+   "easting": 405999.9,
+   "northing": 402415.8,
+   "altitude_m": 618.0,
+   "ground_m": 498.0,
+   "agl_m": 120.0,
+   "t_s": 1377.6,
+   "footprint_m": [
+    169.57,
+    127.18
+   ],
+   "gsd_cm": 13.248,
+   "bounds_osgb": {
+    "east_min": 405915.12,
+    "east_max": 406084.68,
+    "north_min": 402352.21,
+    "north_max": 402479.39
+   }
+  },
+  {
+   "index": 15,
+   "file": "wide_0015.png",
+   "easting": 403999.9,
+   "northing": 402415.8,
+   "altitude_m": 619.5,
+   "ground_m": 499.5,
+   "agl_m": 120.0,
+   "t_s": 1377.6,
+   "footprint_m": [
+    169.57,
+    127.18
+   ],
+   "gsd_cm": 13.248,
+   "bounds_osgb": {
+    "east_min": 403915.12,
+    "east_max": 404084.68,
+    "north_min": 402352.21,
+    "north_max": 402479.39
+   }
+  },
+  {
+   "index": 16,
+   "file": "wide_0016.png",
+   "easting": 403999.9,
+   "northing": 402471.3,
+   "altitude_m": 620.9,
+   "ground_m": 500.9,
+   "agl_m": 120.0,
+   "t_s": 1542.3,
+   "footprint_m": [
+    169.57,
+    127.18
+   ],
+   "gsd_cm": 13.248,
+   "bounds_osgb": {
+    "east_min": 403915.12,
+    "east_max": 404084.68,
+    "north_min": 402407.71,
+    "north_max": 402534.89
+   }
+  },
+  {
+   "index": 17,
+   "file": "wide_0017.png",
+   "easting": 405999.9,
+   "northing": 402471.3,
+   "altitude_m": 614.5,
+   "ground_m": 494.5,
+   "agl_m": 120.0,
+   "t_s": 1542.3,
+   "footprint_m": [
+    169.57,
+    127.18
+   ],
+   "gsd_cm": 13.248,
+   "bounds_osgb": {
+    "east_min": 405915.12,
+    "east_max": 406084.68,
+    "north_min": 402407.71,
+    "north_max": 402534.89
+   }
+  },
+  {
+   "index": 18,
+   "file": "wide_0018.png",
+   "easting": 405999.9,
+   "northing": 402526.7,
+   "altitude_m": 612.5,
+   "ground_m": 492.5,
+   "agl_m": 120.0,
+   "t_s": 1707.0,
+   "footprint_m": [
+    169.57,
+    127.18
+   ],
+   "gsd_cm": 13.248,
+   "bounds_osgb": {
+    "east_min": 405915.12,
+    "east_max": 406084.68,
+    "north_min": 402463.11,
+    "north_max": 402590.29
+   }
+  },
+  {
+   "index": 19,
+   "file": "wide_0019.png",
+   "easting": 403999.9,
+   "northing": 402526.7,
+   "altitude_m": 619.6,
+   "ground_m": 499.6,
+   "agl_m": 120.0,
+   "t_s": 1707.0,
+   "footprint_m": [
+    169.57,
+    127.18
+   ],
+   "gsd_cm": 13.248,
+   "bounds_osgb": {
+    "east_min": 403915.12,
+    "east_max": 404084.68,
+    "north_min": 402463.11,
+    "north_max": 402590.29
+   }
+  }
+ ]
+}

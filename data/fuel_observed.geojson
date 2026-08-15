@@ -1,0 +1,993 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "index": 0,
+    "easting": 403999.9,
+    "northing": 402027.6,
+    "t_s": 224.5,
+    "agl_m": 120.0,
+    "gsd_cm": 13.248,
+    "footprint_m": [
+     169.57,
+     127.18
+    ],
+    "cured_fraction": 0.9986,
+    "truth_cured_fraction": 0.9986,
+    "mean_ngrdi": -0.1203,
+    "thermal_excess_c": 15.29,
+    "thermal_mean_c": 13.7,
+    "fuel_state": 1.0
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -1.9424287551467971,
+       53.514341308323324
+      ],
+      [
+       -1.9398716058264125,
+       53.51434005528091
+      ],
+      [
+       -1.9398699946165623,
+       53.51548319718301
+      ],
+      [
+       -1.9424272127595574,
+       53.51548445027741
+      ],
+      [
+       -1.9424287551467971,
+       53.514341308323324
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "index": 1,
+    "easting": 405999.9,
+    "northing": 402027.6,
+    "t_s": 224.5,
+    "agl_m": 120.0,
+    "gsd_cm": 13.248,
+    "footprint_m": [
+     169.57,
+     127.18
+    ],
+    "cured_fraction": 0.998,
+    "truth_cured_fraction": 0.9979,
+    "mean_ngrdi": -0.0408,
+    "thermal_excess_c": 3.53,
+    "thermal_mean_c": 14.94,
+    "fuel_state": 0.998
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -1.9122683716827944,
+       53.51432304769005
+      ],
+      [
+       -1.9097112252141102,
+       53.51432114958554
+      ],
+      [
+       -1.9097088022748714,
+       53.51546429070313
+      ],
+      [
+       -1.9122660175659016,
+       53.51546618888638
+      ],
+      [
+       -1.9122683716827944,
+       53.51432304769005
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "index": 2,
+    "easting": 405999.9,
+    "northing": 402083.1,
+    "t_s": 389.2,
+    "agl_m": 120.0,
+    "gsd_cm": 13.248,
+    "footprint_m": [
+     169.57,
+     127.18
+    ],
+    "cured_fraction": 0.9986,
+    "truth_cured_fraction": 0.9986,
+    "mean_ngrdi": -0.0461,
+    "thermal_excess_c": 4.24,
+    "thermal_mean_c": 16.56,
+    "fuel_state": 0.9986
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -1.9122673443910674,
+       53.51482190238292
+      ],
+      [
+       -1.9097101678896233,
+       53.51482000424406
+      ],
+      [
+       -1.909707744877851,
+       53.51596314526557
+      ],
+      [
+       -1.912264990203702,
+       53.515965043483206
+      ],
+      [
+       -1.9122673443910674,
+       53.51482190238292
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "index": 3,
+    "easting": 403999.9,
+    "northing": 402083.1,
+    "t_s": 389.2,
+    "agl_m": 120.0,
+    "gsd_cm": 13.248,
+    "footprint_m": [
+     169.57,
+     127.18
+    ],
+    "cured_fraction": 1.0,
+    "truth_cured_fraction": 1.0,
+    "mean_ngrdi": -0.11,
+    "thermal_excess_c": 5.88,
+    "thermal_mean_c": 21.04,
+    "fuel_state": 1.0
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -1.942428082078415,
+       53.514840163346875
+      ],
+      [
+       -1.9398709027251562,
+       53.514838910281775
+      ],
+      [
+       -1.9398692914670677,
+       53.515982052087814
+      ],
+      [
+       -1.9424265396449971,
+       53.51598330520491
+      ],
+      [
+       -1.942428082078415,
+       53.514840163346875
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "index": 4,
+    "easting": 403999.9,
+    "northing": 402138.5,
+    "t_s": 553.9,
+    "agl_m": 120.0,
+    "gsd_cm": 13.248,
+    "footprint_m": [
+     169.57,
+     127.18
+    ],
+    "cured_fraction": 1.0,
+    "truth_cured_fraction": 1.0,
+    "mean_ngrdi": -0.0987,
+    "thermal_excess_c": 1.88,
+    "thermal_mean_c": 20.54,
+    "fuel_state": 1.0
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -1.9424274102026722,
+       53.51533811949073
+      ],
+      [
+       -1.9398702008697548,
+       53.515336866402976
+      ],
+      [
+       -1.939868589563514,
+       53.51648000811316
+      ],
+      [
+       -1.9424258677231576,
+       53.51648126125293
+      ],
+      [
+       -1.9424274102026722,
+       53.51533811949073
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "index": 5,
+    "easting": 405999.9,
+    "northing": 402138.5,
+    "t_s": 553.9,
+    "agl_m": 120.0,
+    "gsd_cm": 13.248,
+    "footprint_m": [
+     169.57,
+     127.18
+    ],
+    "cured_fraction": 1.0,
+    "truth_cured_fraction": 1.0,
+    "mean_ngrdi": -0.0503,
+    "thermal_excess_c": 3.53,
+    "thermal_mean_c": 17.14,
+    "fuel_state": 1.0
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -1.912266318919647,
+       53.51531985819669
+      ],
+      [
+       -1.909709112438659,
+       53.51531796002354
+      ],
+      [
+       -1.909706689354482,
+       53.516461100949165
+      ],
+      [
+       -1.9122639646619335,
+       53.51646299920112
+      ],
+      [
+       -1.912266318919647,
+       53.51531985819669
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "index": 6,
+    "easting": 405999.9,
+    "northing": 402194.0,
+    "t_s": 718.7,
+    "agl_m": 120.0,
+    "gsd_cm": 13.248,
+    "footprint_m": [
+     169.57,
+     127.18
+    ],
+    "cured_fraction": 1.0,
+    "truth_cured_fraction": 1.0,
+    "mean_ngrdi": -0.0445,
+    "thermal_excess_c": 3.06,
+    "thermal_mean_c": 17.29,
+    "fuel_state": 1.0
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -1.9122652915664684,
+       53.51581871280582
+      ],
+      [
+       -1.9097080550509244,
+       53.51581681459827
+      ],
+      [
+       -1.9097056318942087,
+       53.51695995542786
+      ],
+      [
+       -1.9122629372382762,
+       53.51696185371416
+      ],
+      [
+       -1.9122652915664684,
+       53.51581871280582
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "index": 7,
+    "easting": 403999.9,
+    "northing": 402194.0,
+    "t_s": 718.7,
+    "agl_m": 120.0,
+    "gsd_cm": 13.248,
+    "footprint_m": [
+     169.57,
+     127.18
+    ],
+    "cured_fraction": 1.0,
+    "truth_cured_fraction": 1.0,
+    "mean_ngrdi": -0.0965,
+    "thermal_excess_c": 2.12,
+    "thermal_mean_c": 20.88,
+    "fuel_state": 1.0
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -1.9424267370940238,
+       53.51583697443053
+      ],
+      [
+       -1.9398694977264352,
+       53.51583572132008
+      ],
+      [
+       -1.939867886371953,
+       53.51697886293421
+      ],
+      [
+       -1.942425194568327,
+       53.516980116096654
+      ],
+      [
+       -1.9424267370940238,
+       53.51583697443053
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "index": 8,
+    "easting": 403999.9,
+    "northing": 402249.5,
+    "t_s": 883.4,
+    "agl_m": 120.0,
+    "gsd_cm": 13.248,
+    "footprint_m": [
+     169.57,
+     127.18
+    ],
+    "cured_fraction": 1.0,
+    "truth_cured_fraction": 1.0,
+    "mean_ngrdi": -0.1014,
+    "thermal_excess_c": 2.82,
+    "thermal_mean_c": 21.01,
+    "fuel_state": 1.0
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -1.9424260639652218,
+       53.51633582932842
+      ],
+      [
+       -1.9398687945620634,
+       53.51633457619526
+      ],
+      [
+       -1.939867183159338,
+       53.51747771771335
+      ],
+      [
+       -1.9424245213933424,
+       53.5174789708985
+      ],
+      [
+       -1.9424260639652218,
+       53.51633582932842
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "index": 9,
+    "easting": 405999.9,
+    "northing": 402249.5,
+    "t_s": 883.4,
+    "agl_m": 120.0,
+    "gsd_cm": 13.248,
+    "footprint_m": [
+     169.57,
+     127.18
+    ],
+    "cured_fraction": 1.0,
+    "truth_cured_fraction": 1.0,
+    "mean_ngrdi": -0.0488,
+    "thermal_excess_c": 4.24,
+    "thermal_mean_c": 17.94,
+    "fuel_state": 1.0
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -1.9122642641825347,
+       53.51631756737302
+      ],
+      [
+       -1.9097069976315353,
+       53.51631566913109
+      ],
+      [
+       -1.909704574402278,
+       53.5174588098646
+      ],
+      [
+       -1.912261909783861,
+       53.51746070818529
+      ],
+      [
+       -1.9122642641825347,
+       53.51631756737302
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "index": 10,
+    "easting": 405999.9,
+    "northing": 402304.9,
+    "t_s": 1048.1,
+    "agl_m": 120.0,
+    "gsd_cm": 13.248,
+    "footprint_m": [
+     169.57,
+     127.18
+    ],
+    "cured_fraction": 1.0,
+    "truth_cured_fraction": 1.0,
+    "mean_ngrdi": -0.0579,
+    "thermal_excess_c": 2.82,
+    "thermal_mean_c": 19.71,
+    "fuel_state": 1.0
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -1.9122632386190697,
+       53.516815523061325
+      ],
+      [
+       -1.9097059420858364,
+       53.516813624785115
+      ],
+      [
+       -1.9097035187841653,
+       53.51795676542274
+      ],
+      [
+       -1.9122608841500381,
+       53.51795866377773
+      ],
+      [
+       -1.9122632386190697,
+       53.516815523061325
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "index": 11,
+    "easting": 403999.9,
+    "northing": 402304.9,
+    "t_s": 1048.1,
+    "agl_m": 120.0,
+    "gsd_cm": 13.248,
+    "footprint_m": [
+     169.57,
+     127.18
+    ],
+    "cured_fraction": 1.0,
+    "truth_cured_fraction": 1.0,
+    "mean_ngrdi": -0.1009,
+    "thermal_excess_c": 2.82,
+    "thermal_mean_c": 22.3,
+    "fuel_state": 1.0
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -1.9424253920291663,
+       53.51683378534683
+      ],
+      [
+       -1.9398680926436591,
+       53.516832532191025
+      ],
+      [
+       -1.939866481192775,
+       53.517975673613265
+      ],
+      [
+       -1.9424238494111845,
+       53.51797692682106
+      ],
+      [
+       -1.9424253920291663,
+       53.51683378534683
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "index": 12,
+    "easting": 403999.9,
+    "northing": 402360.4,
+    "t_s": 1212.9,
+    "agl_m": 120.0,
+    "gsd_cm": 13.248,
+    "footprint_m": [
+     169.57,
+     127.18
+    ],
+    "cured_fraction": 1.0,
+    "truth_cured_fraction": 1.0,
+    "mean_ngrdi": -0.0882,
+    "thermal_excess_c": 2.82,
+    "thermal_mean_c": 22.66,
+    "fuel_state": 1.0
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -1.9424247188600943,
+       53.51733264016097
+      ],
+      [
+       -1.9398673894372198,
+       53.51733138698248
+      ],
+      [
+       -1.939865777938088,
+       53.518474528308644
+      ],
+      [
+       -1.9424231761959243,
+       53.518475781539145
+      ],
+      [
+       -1.9424247188600943,
+       53.51733264016097
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "index": 13,
+    "easting": 405999.9,
+    "northing": 402360.4,
+    "t_s": 1212.9,
+    "agl_m": 120.0,
+    "gsd_cm": 13.248,
+    "footprint_m": [
+     169.57,
+     127.18
+    ],
+    "cured_fraction": 1.0,
+    "truth_cured_fraction": 1.0,
+    "mean_ngrdi": -0.0651,
+    "thermal_excess_c": 3.06,
+    "thermal_mean_c": 20.13,
+    "fuel_state": 1.0
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -1.9122622111736773,
+       53.51731437754477
+      ],
+      [
+       -1.9097048846031928,
+       53.517312479234164
+      ],
+      [
+       -1.9097024612289741,
+       53.51845561977572
+      ],
+      [
+       -1.912259856634158,
+       53.51845751816508
+      ],
+      [
+       -1.9122622111736773,
+       53.51731437754477
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "index": 14,
+    "easting": 405999.9,
+    "northing": 402415.8,
+    "t_s": 1377.6,
+    "agl_m": 120.0,
+    "gsd_cm": 13.248,
+    "footprint_m": [
+     169.57,
+     127.18
+    ],
+    "cured_fraction": 1.0,
+    "truth_cured_fraction": 1.0,
+    "mean_ngrdi": -0.0618,
+    "thermal_excess_c": 4.71,
+    "thermal_mean_c": 19.53,
+    "fuel_state": 1.0
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -1.9122611855488616,
+       53.51781233314948
+      ],
+      [
+       -1.90970382899435,
+       53.517810434804574
+      ],
+      [
+       -1.909701405547712,
+       53.518953575250244
+      ],
+      [
+       -1.9122588309389803,
+       53.51895547367394
+      ],
+      [
+       -1.9122611855488616,
+       53.51781233314948
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "index": 15,
+    "easting": 403999.9,
+    "northing": 402415.8,
+    "t_s": 1377.6,
+    "agl_m": 120.0,
+    "gsd_cm": 13.248,
+    "footprint_m": [
+     169.57,
+     127.18
+    ],
+    "cured_fraction": 1.0,
+    "truth_cured_fraction": 1.0,
+    "mean_ngrdi": -0.0779,
+    "thermal_excess_c": 4.0,
+    "thermal_mean_c": 21.38,
+    "fuel_state": 1.0
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -1.9424240468838374,
+       53.517830596095806
+      ],
+      [
+       -1.9398666874768224,
+       53.51782934289465
+      ],
+      [
+       -1.9398650759295277,
+       53.51897248412495
+      ],
+      [
+       -1.9424225041735625,
+       53.51897373737812
+      ],
+      [
+       -1.9424240468838374,
+       53.517830596095806
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "index": 16,
+    "easting": 403999.9,
+    "northing": 402471.3,
+    "t_s": 1542.3,
+    "agl_m": 120.0,
+    "gsd_cm": 13.248,
+    "footprint_m": [
+     169.57,
+     127.18
+    ],
+    "cured_fraction": 1.0,
+    "truth_cured_fraction": 1.0,
+    "mean_ngrdi": -0.0745,
+    "thermal_excess_c": 4.94,
+    "thermal_mean_c": 21.7,
+    "fuel_state": 1.0
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -1.9424233736744896,
+       53.51832945082619
+      ],
+      [
+       -1.939865984228312,
+       53.51832819760235
+      ],
+      [
+       -1.9398643726327658,
+       53.51947133873659
+      ],
+      [
+       -1.9424218309180241,
+       53.51947259201244
+      ],
+      [
+       -1.9424233736744896,
+       53.51832945082619
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "index": 17,
+    "easting": 405999.9,
+    "northing": 402471.3,
+    "t_s": 1542.3,
+    "agl_m": 120.0,
+    "gsd_cm": 13.248,
+    "footprint_m": [
+     169.57,
+     127.18
+    ],
+    "cured_fraction": 1.0,
+    "truth_cured_fraction": 1.0,
+    "mean_ngrdi": -0.0555,
+    "thermal_excess_c": 3.29,
+    "thermal_mean_c": 18.28,
+    "fuel_state": 1.0
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -1.9122601580420047,
+       53.51831118754914
+      ],
+      [
+       -1.9097027714484454,
+       53.51830928916987
+      ],
+      [
+       -1.909700347929254,
+       53.519452429519475
+      ],
+      [
+       -1.9122578033616306,
+       53.51945432797752
+      ],
+      [
+       -1.9122601580420047,
+       53.51831118754914
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "index": 18,
+    "easting": 405999.9,
+    "northing": 402526.7,
+    "t_s": 1707.0,
+    "agl_m": 120.0,
+    "gsd_cm": 13.248,
+    "footprint_m": [
+     169.57,
+     127.18
+    ],
+    "cured_fraction": 1.0,
+    "truth_cured_fraction": 1.0,
+    "mean_ngrdi": -0.0557,
+    "thermal_excess_c": 4.94,
+    "thermal_mean_c": 18.82,
+    "fuel_state": 1.0
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -1.9122591323558338,
+       53.518809143070236
+      ],
+      [
+       -1.909701715776453,
+       53.51880724465665
+      ],
+      [
+       -1.909699292184837,
+       53.51995038491039
+      ],
+      [
+       -1.9122567776050907,
+       53.519952283402745
+      ],
+      [
+       -1.9122591323558338,
+       53.518809143070236
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "index": 19,
+    "easting": 403999.9,
+    "northing": 402526.7,
+    "t_s": 1707.0,
+    "agl_m": 120.0,
+    "gsd_cm": 13.248,
+    "footprint_m": [
+     169.57,
+     127.18
+    ],
+    "cured_fraction": 1.0,
+    "truth_cured_fraction": 1.0,
+    "mean_ngrdi": -0.0701,
+    "thermal_excess_c": 4.24,
+    "thermal_mean_c": 21.6,
+    "fuel_state": 1.0
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -1.9424227016580302,
+       53.51882740667743
+      ],
+      [
+       -1.9398652822259168,
+       53.518826153430915
+      ],
+      [
+       -1.9398636705822045,
+       53.51996929446931
+      ],
+      [
+       -1.9424211588554543,
+       53.51997054776783
+      ],
+      [
+       -1.9424227016580302,
+       53.51882740667743
+      ]
+     ]
+    ]
+   }
+  }
+ ],
+ "provenance": {
+  "source": "fuel_state.py over frames from simulate_capture.py",
+  "texture_date": "2026-03-04",
+  "recovery_mean_abs_error": 0.0,
+  "caveat": "frames are geometrically drone-scale but their content derives from 3.91 m/px satellite imagery, so this validates the pipeline, not cm-scale perception",
+  "cells": [
+   {
+    "cell_index": 466,
+    "historical_score": 0.9882,
+    "observed_fuel_state": 1.0,
+    "frames": 10,
+    "observed_cured": 0.9999,
+    "mean_thermal_c": 20.68,
+    "easting": 403000.0,
+    "northing": 403000.0
+   },
+   {
+    "cell_index": 501,
+    "historical_score": 1.0,
+    "observed_fuel_state": 0.9997,
+    "frames": 10,
+    "observed_cured": 0.9997,
+    "mean_thermal_c": 18.03,
+    "easting": 404999.9,
+    "northing": 402999.9
+   }
+  ]
+ }
+}
