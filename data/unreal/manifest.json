@@ -1,0 +1,42 @@
+{
+  "contract_version": 1,
+  "source_crs": "EPSG:27700",
+  "source_units": "metres",
+  "origin_osgb": {
+    "easting": 370669.6,
+    "northing": 330398.4
+  },
+  "axis_mapping": "X = north, Y = east, Z = up (left-handed, matches Unreal)",
+  "uu_per_metre": 100.0,
+  "note": "Coordinates below are METRES relative to origin_osgb. Multiply by uu_per_metre for Unreal units. To recover absolute OSGB: easting = origin.easting + y, northing = origin.northing + x.",
+  "layers": {
+    "stations": {
+      "kind": "points",
+      "count": 1386,
+      "file": "stations.json",
+      "bytes": 131408
+    },
+    "gap_cells": {
+      "kind": "grid_cells",
+      "band": "15min",
+      "cell_size_m": 2000,
+      "count": 986,
+      "note": "x,y is the cell CENTRE. Cells are axis-aligned squares of cell_size_m, so a box mesh scaled to that size is enough -- no polygon tessellation needed.",
+      "file": "gap_cells.json",
+      "bytes": 61575
+    },
+    "burn_scars": {
+      "kind": "polygon_rings",
+      "years": [
+        2019,
+        2022,
+        2025,
+        2026
+      ],
+      "count": 577,
+      "note": "ring is a flat [x0,y0,x1,y1,...] exterior ring, metres relative to origin, closed (last point == first).",
+      "file": "burn_scars.json",
+      "bytes": 229065
+    }
+  }
+}

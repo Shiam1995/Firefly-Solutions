@@ -15,11 +15,25 @@ at demo time — every layer is pre-baked GeoJSON committed to `/data`.
 | Country boundaries | ✅ 4 countries, 244,329 km² | ONS Countries Dec 2025 BGC (OGL) |
 | Wildfire history | ✅ 1,082 fires, 2012–2026 | EFFIS / GWIS (Copernicus EMS) |
 | Drive-time isochrones | ✅ 5/10/15 min, all 1,386 stations routed | Openrouteservice |
-| Gap layer | ✅ 986 cells, 3,944 km² | computed |
+| Gap layer | ✅ per band: 2,952 / 1,817 / 986 cells | computed |
+| Recent hotspots | ✅ 3,066 detections, rolling 7 days | NASA FIRMS VIIRS |
+| Response times | ✅ all 44 authorities joined | GOV.UK FIRE1001 |
 
-All layers are built and committed. Coverage of England by road drive time:
-20,775 km² at 5 min, 74,239 km² at 10 min, 109,172 km² at 15 min (~84% of
-England). 986 gap cells remain — fire-prone, uncovered and non-urban.
+All layers are built and committed. The response standard you pick changes the
+answer, which is the point of the map:
+
+| Standard | Covered by road | Gap remaining | Gap cells |
+|---|---|---|---|
+| 5 min | 20,776 km² | 11,808 km² | 2,952 |
+| 10 min | 74,239 km² | 7,268 km² | 1,817 |
+| 15 min | 109,172 km² | 3,944 km² | 986 |
+
+**An isochrone models drive time only.** England secondary fires — the wildfire
+category — average 9.97 min total response, of which just 6.67 min is driving;
+the rest is call handling and crew turnout (FIRE1001 2025/26). So a 15 min band
+is really about 18.3 min to arrival, and every gap figure above is the
+optimistic one. The map says so on screen rather than letting the number stand
+unqualified.
 
 The bundled greedy set-cover places 5 drone hubs at a 20 km radius that close
 391 of those cells (1,564 km²): 39.7% by cell count, 47.1% by risk score. The
@@ -123,12 +137,22 @@ Other caveats:
   disagreements between the two fields are left alone: both land in England, so
   they are precision differences, not errors. Worth reporting upstream.
 
+## Unreal handoff
+
+`unreal/` holds the seam to the simulation the brief mentions: an export that
+projects to OSGB metres, offsets to a local origin and maps axes to Unreal's
+left-handed X=north / Y=east / Z=up, plus a loader for the editor. Verified
+with 2,372 actors in UE 5.7.4 spanning 644.3 km — England end to end. See
+[unreal/README.md](unreal/README.md).
+
 ## Layout
 
 ```
 pipeline/     fetch_*.py, one per source; common.py holds the safe-write rules
 data/         baked GeoJSON, committed, each with a provenance block
+data/unreal/  the same layers projected and offset for the Unreal sim
 web/          index.html + map.js + style.css + vendored Leaflet
+unreal/       editor-side loader and the data contract
 ```
 
 Every output GeoJSON carries a top-level `provenance` member (source, URL,
