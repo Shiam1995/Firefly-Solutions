@@ -165,6 +165,31 @@ WingtraOne) say so rather than showing a number, and estimated prices stay flagg
 - **Greedy hub suggestion** — places the next hub where a 10-minute flight radius picks up
   the most land nothing currently reaches.
 
+## Detection — YOLOv8
+
+The prototype's bounding boxes are a stand-in. The **real** detection pipeline lives on the
+[`unreal-pipeline`](https://github.com/Shiam1995/Firefly-Solutions/tree/unreal-pipeline)
+branch and runs actual Ultralytics YOLOv8n:
+
+- **Single-stage, anchor-free** — one forward pass per frame, because a survey drone produces
+  frames continuously and cannot afford a two-stage propose-then-classify detector.
+- **C2f backbone → PAN-FPN neck → decoupled head**, three detection scales at strides 8/16/32.
+  At survey altitude the target is a few pixels across, so the stride-8 head does the work.
+- **DFL + CIoU** box losses with TaskAligned label assignment; YOLOv8n is ~3.2 M parameters,
+  small enough to be plausible on a companion computer rather than a workstation GPU.
+
+It is trained on frames captured inside Unreal, where **the renderer already knows every
+object's position** — so labels are exact and free. That, not the visuals, is the reason for
+simulating the scene.
+
+Run in three deliberate stages: off-the-shelf COCO weights first (which *fail*, because COCO
+has no class for the target — kept in the pipeline because showing that is more honest than
+skipping it), then fine-tuning on the synthetic labels, then scoring on a held-out flight over
+a different clearing.
+
+Full write-up, including what it does **not** prove:
+[`docs/YOLO_ARCHITECTURE.md`](https://github.com/Shiam1995/Firefly-Solutions/blob/unreal-pipeline/docs/YOLO_ARCHITECTURE.md)
+
 ## Artefact 2 — Drone scan prototype
 
 A 16 × 10 km window over **Wareham Forest, Dorset** — the 2020 fire site, and exactly the
