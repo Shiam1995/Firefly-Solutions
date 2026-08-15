@@ -187,6 +187,17 @@ has no class for the target — kept in the pipeline because showing that is mor
 skipping it), then fine-tuning on the synthetic labels, then scoring on a held-out flight over
 a different clearing.
 
+**Trained and scored.** 25 epochs from COCO weights on 200 exactly-labelled synthetic frames,
+evaluated on 120 held-out frames over a *different* clearing:
+
+| Precision | Recall | mAP@50 | mAP@50-95 |
+|---|---|---|---|
+| **0.810** | **0.647** | **0.679** | **0.337** |
+
+1,419 detections against 1,820 actual logs at conf > 0.35. Precision well above recall is the
+expected shape for small, densely-packed, partially-occluded objects — overlapping logs merge
+into one box, so misses cost recall more than precision.
+
 Full write-up, including what it does **not** prove:
 [`docs/YOLO_ARCHITECTURE.md`](https://github.com/Shiam1995/Firefly-Solutions/blob/unreal-pipeline/docs/YOLO_ARCHITECTURE.md)
 
