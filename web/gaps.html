@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Firefly Survey — UK Fire Cover Gaps</title>
+<link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css">
+<style>
+  :root{
+    --ink:#12161c; --dim:#5b6672; --line:#dde3ea; --paper:#ffffff; --wash:#f4f7fa;
+    --brand:#e0362a; --ok:#1f9d55; --mid:#f0a202; --bad:#d92b1f; --deep:#7a1109;
+    --shadow:0 2px 14px rgba(16,24,40,.10);
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;height:100%;background:var(--wash);color:var(--ink);
+    font:15px/1.5 ui-sans-serif,-apple-system,"Segoe UI",Roboto,sans-serif}
+  #app{display:flex;flex-direction:column;height:100%}
+
+  /* ---- top bar ---- */
+  #bar{flex:none;background:var(--paper);border-bottom:1px solid var(--line);
+    display:flex;align-items:center;gap:22px;padding:11px 20px;flex-wrap:wrap;box-shadow:var(--shadow);z-index:3}
+  .brand{font-size:17px;font-weight:700;letter-spacing:-.2px;white-space:nowrap}
+  .brand span{color:var(--brand)}
+  .grp{display:flex;align-items:center;gap:9px}
+  .lbl{font-size:11px;text-transform:uppercase;letter-spacing:.8px;color:var(--dim);font-weight:700}
+  .seg{display:flex;background:var(--wash);border:1px solid var(--line);border-radius:9px;padding:3px;gap:3px}
+  .seg button{border:0;background:transparent;color:var(--dim);font:600 13px/1 inherit;
+    padding:8px 13px;border-radius:6px;cursor:pointer;white-space:nowrap}
+  .seg button:hover{color:var(--ink)}
+  .seg button.on{background:var(--paper);color:var(--ink);box-shadow:0 1px 4px rgba(16,24,40,.14)}
+  .gapbtn{border:1px solid var(--line);background:var(--paper);border-radius:10px;
+    padding:8px 14px;cursor:pointer;text-align:left;font-family:inherit;min-width:190px}
+  .gapbtn:hover{border-color:#b9c4d0}
+  .gapbtn.on{border-color:var(--brand);background:#fdf1f0;box-shadow:0 0 0 2px rgba(224,54,42,.14)}
+  .gapbtn b{display:block;font-size:13.5px}
+  .gapbtn i{display:block;font-style:normal;font-size:11.5px;color:var(--dim);margin-top:1px}
+  #spacer{flex:1}
+  .links a{color:var(--dim);text-decoration:none;font-size:13px;font-weight:600;margin-left:14px;white-space:nowrap}
+  .links a:hover{color:var(--brand)}
+
+  /* ---- map + overlays ---- */
+  #wrap{flex:1;position:relative;min-height:0}
+  #map{position:absolute;inset:0}
+  .card{position:absolute;background:var(--paper);border:1px solid var(--line);
+    border-radius:12px;box-shadow:var(--shadow);z-index:2}
+  #stat{top:16px;left:16px;padding:15px 18px;max-width:335px}
+  #stat .huge{font-size:44px;font-weight:750;line-height:1;letter-spacing:-1.6px;color:var(--brand);
+    font-variant-numeric:tabular-nums}
+  #stat .cap{font-size:14px;margin-top:7px;font-weight:600}
+  #stat .sub{font-size:12.5px;color:var(--dim);margin-top:6px;line-height:1.45}
+  #stat .rows{margin-top:11px;padding-top:10px;border-top:1px solid var(--line)}
+  .r{display:flex;justify-content:space-between;gap:10px;font-size:12.5px;padding:2.5px 0}
+  .r b{font-variant-numeric:tabular-nums}
+  #legend{bottom:16px;left:16px;padding:12px 14px}
+  #legend .lt{font-size:11px;text-transform:uppercase;letter-spacing:.8px;color:var(--dim);
+    font-weight:700;margin-bottom:8px}
+  .lrow{display:flex;align-items:center;gap:8px;font-size:12.5px;padding:2px 0}
+  .sw{width:26px;height:13px;border-radius:3px;border:1px solid rgba(0,0,0,.12);flex:none}
+  #legend .foot{margin-top:9px;padding-top:8px;border-top:1px solid var(--line);
+    font-size:11.5px;color:var(--dim);max-width:250px;line-height:1.45}
+  #toast{position:absolute;top:16px;left:50%;transform:translateX(-50%);z-index:4;
+    background:var(--ink);color:#fff;padding:9px 16px;border-radius:8px;font-size:13px;display:none}
+  #warn{position:absolute;bottom:16px;right:16px;z-index:2;max-width:300px;padding:10px 13px;
+    background:#fff8e6;border:1px solid #f0d9a0;color:#6b5310;font-size:12px;line-height:1.45;
+    border-radius:10px;display:none}
+  .maplibregl-popup-content{border-radius:10px;padding:11px 13px;font-size:13px;box-shadow:var(--shadow)}
+  .maplibregl-popup-content h4{margin:0 0 5px;font-size:13.5px}
+  .maplibregl-popup-content .kv{display:flex;justify-content:space-between;gap:14px;color:var(--dim);padding:1.5px 0}
+  .maplibregl-popup-content .kv b{color:var(--ink);font-variant-numeric:tabular-nums}
+  @media (max-width:1100px){ #stat{max-width:260px} .gapbtn{min-width:0} }
+</style>
+</head>
+<body>
+<div id="app">
+  <div id="bar">
+    <div class="brand">Firefly <span>Survey</span></div>
+
+    <div class="grp">
+      <span class="lbl">Show me</span>
+      <button class="gapbtn on" id="g-service">
+        <b>No station nearby</b><i>nothing reaches it in 15 min</i></button>
+      <button class="gapbtn" id="g-crew">
+        <b>No engine ready to go</b><i>no full-time crew in 10 min</i></button>
+    </div>
+
+    <div class="grp">
+      <span class="lbl">View</span>
+      <div class="seg" id="viewseg">
+        <button data-v="squares" class="on">Squares</button>
+        <button data-v="smooth">Smooth</button>
+        <button data-v="plain">Just the map</button>
+      </div>
+    </div>
+
+    <div class="grp">
+      <span class="lbl">Stations</span>
+      <div class="seg" id="stseg">
+        <button data-s="on">Show</button>
+        <button data-s="off" class="on">Hide</button>
+      </div>
+    </div>
+
+    <div id="spacer"></div>
+    <div class="links">
+      <a href="index.html">Regional deep-dive →</a>
+      <a href="drone_scan_prototype.html">Drone scan →</a>
+    </div>
+  </div>
+
+  <div id="wrap">
+    <div id="map"></div>
+
+    <div class="card" id="stat">
+      <div class="huge" id="s-pct">—</div>
+      <div class="cap" id="s-cap">of UK land has no fire station within 15 minutes</div>
+      <div class="sub" id="s-sub">Loading national coverage…</div>
+      <div class="rows" id="s-rows"></div>
+    </div>
+
+    <div class="card" id="legend">
+      <div class="lt" id="l-title">How bad is the gap?</div>
+      <div id="l-rows"></div>
+      <div class="foot" id="l-foot"></div>
+    </div>
+
+    <div id="warn"></div>
+    <div id="toast"></div>
+  </div>
+</div>
+
+<script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+<script src="gaps.js"></script>
+</body>
+</html>

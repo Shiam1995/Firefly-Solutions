@@ -7,14 +7,30 @@ open data for one regional slice of England — **Dorset & Wiltshire FRS and its
 
 | | |
 |---|---|
-| **Gap map** | [`web/index.html`](web/index.html) — where wildfire risk is highest and fire cover is thinnest, with live drone-hub placement |
+| **UK gap overview** | [`web/gaps.html`](web/gaps.html) — the whole country, two kinds of gap, squares or map |
+| **Regional deep-dive** | [`web/index.html`](web/index.html) — wildfire risk vs fire cover in detail, with live drone-hub placement |
 | **Drone scan** | [`web/drone_scan_prototype.html`](web/drone_scan_prototype.html) — a patrol drone sweeping Wareham Forest: scan → detect → compare → flag |
 
 ---
 
-## The number
+## The numbers
 
-Across the region, of **221,758 ha** of at-risk rural land (wildfire fuel, outside built-up areas):
+**Nationally — 1,950 fire stations, every one routed on the real road network:**
+
+| | No station within 15 min | |
+|---|---|---|
+| **United Kingdom** | **62 %** of land | 150,442 km² |
+| Scotland | 85 % | 66,369 km² |
+| Wales | 70 % | 14,396 km² |
+| Northern Ireland | 50 % | 7,142 km² |
+| England | 48 % | 62,535 km² |
+
+Only **3.3 %** of UK land is within a 5-minute drive of a fire station. And in England,
+where crewing is published, **90 % of the land has no wholetime or mixed-crewed station
+within 10 minutes** — full-time crews sit where the population is, which is exactly why
+the countryside waits longer.
+
+**Regionally** — across the Dorset & Wiltshire deep-dive, of **221,758 ha** of at-risk rural land (wildfire fuel, outside built-up areas):
 
 | Reached by road within | Share of at-risk land |
 |---|---|
@@ -40,7 +56,24 @@ Detection today leans on satellites (MODIS/VIIRS) that are too coarse (375 m–1
 or too infrequent (1–4 passes/day) to catch ignition early. The 7-day VIIRS hotspot layer
 on the map is exactly that data — you can see how blunt it is.
 
-## Artefact 1 — Gap map
+## The national gap screen
+
+`gaps.html` covers **all four UK countries** — 1,950 fire stations, every one of them routed
+on the real road network, over a ~5 km grid of UK land. It answers two different questions,
+because "there is a station" and "there is an engine ready to go" are not the same claim:
+
+- **No station nearby** — nothing of any kind reaches this land inside 15 minutes.
+- **No engine ready to go** — no *wholetime or mixed-crewed* station reaches it inside 10
+  minutes. On-call firefighters respond from home or work, so the appliance only moves once
+  they have reached the station. England only: crewing type is published for English stations,
+  and the Scottish, Welsh and NI stations come from OpenStreetMap without a crewing model,
+  so that layer is left blank there rather than guessed.
+
+Three ways to look at it — **Squares** (the grid, crisp and countable), **Smooth** (the same
+numbers as a soft surface), and **Just the map** (the real geography, no overlay) — plus a
+station layer shaded by crewing type. Click any square for its numbers.
+
+## Artefact 1 — Regional gap map
 
 - **126 real fire stations** (MHCLG, as at Sept 2025), 50 of them Dorset & Wiltshire's
 - **378 real drive-time isochrones** at 5/10/15 min, routed on the real road network
@@ -79,6 +112,12 @@ Stated here because they score better with judges than overclaiming.
 - **EFFIS burnt-area polygons are missing.** They were the spec's first choice for the
   historical risk layer; the EFFIS WFS backend returns an Oracle connection failure
   (server-side outage). `scripts/05_hotspots.py` uses live FIRMS instead.
+- **Crewing type is only published for England.** The national "no engine ready to go" layer
+  therefore stops at the border. Scotland in particular is heavily on-call, so the true
+  national picture for that gap is very likely worse than what is drawn.
+- **The national view counts land, not people.** Wildfire burns land, so that is the right
+  denominator here — but for a fire-service argument "how many people live in the gap" is the
+  stronger number, and it is the obvious next layer (ONS output-area population centroids).
 - **The risk model is a fuel-load proxy**, not a fire-behaviour model. No weather, no slope,
   no fuel moisture. It says where the fuel is, which is the part that does not change day to day.
 
@@ -108,7 +147,8 @@ They solved *suppression*. Firefly Survey goes at the two layers their approach 
 
 ```bash
 cd web && python3 -m http.server 8830
-# gap map           http://localhost:8830/
+# UK gap overview   http://localhost:8830/gaps.html
+# regional map      http://localhost:8830/
 # drone prototype   http://localhost:8830/drone_scan_prototype.html
 ```
 
@@ -129,6 +169,10 @@ python3 05_hotspots.py      # NASA FIRMS 7-day VIIRS
 python3 06_riskgrid.py      # 2 km risk grid, banded at sample resolution
 python3 07_fuel_display.py  # trimmed fuel layer for the browser
 python3 08_scene.py         # drone-scan scene over Wareham Forest
+python3 10_uk_land.py       # ONS country boundaries = UK land mask
+python3 11_uk_stations.py   # 1,950 UK stations: official England + OSM elsewhere
+python3 12_uk_isochrones.py # national isochrone batch (~45 min, cached + resumable)
+python3 13_uk_grid.py       # ~5 km national gap grid, both gap types
 node verify.mjs             # headless check of every number above
 ```
 
@@ -139,7 +183,9 @@ Network calls are cached under `Research/cache/`, so reruns are cheap.
 
 | Layer | Source | Licence |
 |---|---|---|
-| Fire stations | MHCLG, reformatted by [Owen Boswarva](https://www.owenboswarva.com/blog/note-fire1.htm) | OGL v3.0 |
+| Fire stations (England) | MHCLG, reformatted by [Owen Boswarva](https://www.owenboswarva.com/blog/note-fire1.htm) | OGL v3.0 |
+| Fire stations (Scotland/Wales/NI) | OpenStreetMap `amenity=fire_station` | ODbL |
+| UK land mask | ONS Countries (Dec 2021) BGC | OGL v3.0 |
 | Built-up areas | ONS Built-Up Areas (Dec 2024) | OGL v3.0 |
 | Isochrones | [Valhalla](https://valhalla1.openstreetmap.de) (FOSSGIS) on OpenStreetMap | ODbL |
 | Land cover / water | OpenStreetMap via Overpass | ODbL |
