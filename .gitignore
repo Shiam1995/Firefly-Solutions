@@ -1,3 +1,4 @@
 Research/cache/
+!Research/renders/
 Research/*.log
 Research/raw/*.zip
