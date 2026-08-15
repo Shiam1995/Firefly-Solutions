@@ -1,0 +1,29 @@
+{
+  "date": "2026-03-04",
+  "scene_id": "S2B_30UWE_20260304_0_L2A",
+  "bounds_osgb": {
+    "east_min": 401000,
+    "east_max": 409000,
+    "north_min": 401000,
+    "north_max": 409000
+  },
+  "size_px": 2048,
+  "metres_per_pixel": 3.906,
+  "albedo_png": "albedo_2026-03-04.png",
+  "thermal_png": "thermal_2026-03-04.png",
+  "thermal_encoding": {
+    "min_c": 0.0,
+    "max_c": 60.0,
+    "decode": "celsius = min_c + (pixel/255) * (max_c - min_c)"
+  },
+  "water_fraction": 0.0108,
+  "thermal_model": {
+    "t_water_c": 11.0,
+    "t_green_c": 14.0,
+    "t_cured_c": 32.0,
+    "aspect_swing_c": 4.0,
+    "basis": "NDVI-driven: dry fuel cannot evaporate so it runs hotter; terrain aspect modulates insolation; open water (NIR < 0.03) is forced cool and excluded from dryness, since negative NDVI over water would otherwise rate the reservoirs as the driest ground in the scene",
+    "warning": "MODELLED, not measured. Do not present as observed temperature."
+  },
+  "reprojection": "Sentinel-2 UTM bands warped to the OSGB terrain grid, bilinear; cropping instead would smear features by tens of metres via grid convergence"
+}
