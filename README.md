@@ -2,6 +2,10 @@
 
 **Fire risk is rising. Response can't keep up. We're closing that gap with drones.**
 
+### ▶ [Watch the demo — "Using drones to help prevent fires"](https://youtu.be/1Ak-Ix13W1k)
+
+**Live map: https://shiam1995.github.io/Firefly-Solutions/**
+
 Built for the Frontline London Hackathon 2026. Two live artefacts, both running on real
 open data for one regional slice of England — **Dorset & Wiltshire FRS and its neighbours**.
 
