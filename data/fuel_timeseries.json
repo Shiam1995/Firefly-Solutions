@@ -1,0 +1,1129 @@
+{
+ "band": "15min",
+ "grid": 1024,
+ "bounds_osgb": {
+  "east_min": 401000,
+  "east_max": 409000,
+  "north_min": 401000,
+  "north_max": 409000
+ },
+ "method": {
+  "ndvi": "Sentinel-2 (nir - red)/(nir + red)",
+  "cured": "NGRDI <= 0.02, the same rule fuel_state.py applies to drone frames, so the two are comparable",
+  "masking": "SCL cloud/shadow/cirrus/snow plus NIR < 0.03 water",
+  "min_clear_frac": 0.5
+ },
+ "note": "a single NDVI value means little; the trajectory is the signal -- how far a cell has fallen from its own green-season peak and which way it is moving",
+ "cells": [
+  {
+   "cell_index": 437,
+   "historical_score": 0.8614,
+   "easting": 401000.1,
+   "northing": 405000.1,
+   "months": [
+    {
+     "date": "2026-01-10",
+     "ndvi": null,
+     "cured": null,
+     "clear_frac": 0.094,
+     "note": "too little clear ground to report"
+    },
+    {
+     "date": "2026-02-14",
+     "ndvi": null,
+     "cured": null,
+     "clear_frac": 0.471,
+     "note": "too little clear ground to report"
+    },
+    {
+     "date": "2026-03-04",
+     "ndvi": 0.4404,
+     "cured": 0.9356,
+     "clear_frac": 0.973
+    },
+    {
+     "date": "2026-04-30",
+     "ndvi": 0.5441,
+     "cured": 0.77,
+     "clear_frac": 0.973
+    },
+    {
+     "date": "2026-05-25",
+     "ndvi": 0.6293,
+     "cured": 0.4798,
+     "clear_frac": 0.999
+    },
+    {
+     "date": "2026-06-26",
+     "ndvi": 0.7535,
+     "cured": 0.1166,
+     "clear_frac": 0.973
+    },
+    {
+     "date": "2026-07-12",
+     "ndvi": 0.7532,
+     "cured": 0.2093,
+     "clear_frac": 0.98
+    },
+    {
+     "date": "2026-08-13",
+     "ndvi": null,
+     "cured": null,
+     "clear_frac": 0.005,
+     "note": "too little clear ground to report"
+    }
+   ],
+   "peak_ndvi": 0.7535,
+   "peak_date": "2026-06-26",
+   "latest_ndvi": 0.7532,
+   "latest_date": "2026-07-12",
+   "drop_from_peak": 0.0003,
+   "recent_slope": 0.062,
+   "trend": "greening"
+  },
+  {
+   "cell_index": 465,
+   "historical_score": 0.9878,
+   "easting": 402999.9,
+   "northing": 401000.1,
+   "months": [
+    {
+     "date": "2026-01-10",
+     "ndvi": null,
+     "cured": null,
+     "clear_frac": 0.139,
+     "note": "too little clear ground to report"
+    },
+    {
+     "date": "2026-02-14",
+     "ndvi": null,
+     "cured": null,
+     "clear_frac": 0.15,
+     "note": "too little clear ground to report"
+    },
+    {
+     "date": "2026-03-04",
+     "ndvi": 0.5273,
+     "cured": 0.9873,
+     "clear_frac": 0.952
+    },
+    {
+     "date": "2026-04-30",
+     "ndvi": 0.549,
+     "cured": 0.9533,
+     "clear_frac": 0.969
+    },
+    {
+     "date": "2026-05-25",
+     "ndvi": 0.5822,
+     "cured": 0.6466,
+     "clear_frac": 1.0
+    },
+    {
+     "date": "2026-06-26",
+     "ndvi": 0.6642,
+     "cured": 0.4208,
+     "clear_frac": 0.966
+    },
+    {
+     "date": "2026-07-12",
+     "ndvi": 0.6675,
+     "cured": 0.5194,
+     "clear_frac": 0.935
+    },
+    {
+     "date": "2026-08-13",
+     "ndvi": null,
+     "cured": null,
+     "clear_frac": 0.42,
+     "note": "too little clear ground to report"
+    }
+   ],
+   "peak_ndvi": 0.6675,
+   "peak_date": "2026-07-12",
+   "latest_ndvi": 0.6675,
+   "latest_date": "2026-07-12",
+   "drop_from_peak": 0.0,
+   "recent_slope": 0.0426,
+   "trend": "greening"
+  },
+  {
+   "cell_index": 466,
+   "historical_score": 0.9882,
+   "easting": 403000.0,
+   "northing": 403000.0,
+   "months": [
+    {
+     "date": "2026-01-10",
+     "ndvi": null,
+     "cured": null,
+     "clear_frac": 0.086,
+     "note": "too little clear ground to report"
+    },
+    {
+     "date": "2026-02-14",
+     "ndvi": null,
+     "cured": null,
+     "clear_frac": 0.258,
+     "note": "too little clear ground to report"
+    },
+    {
+     "date": "2026-03-04",
+     "ndvi": 0.4536,
+     "cured": 0.9947,
+     "clear_frac": 0.984
+    },
+    {
+     "date": "2026-04-30",
+     "ndvi": 0.5034,
+     "cured": 0.9687,
+     "clear_frac": 0.993
+    },
+    {
+     "date": "2026-05-25",
+     "ndvi": 0.5603,
+     "cured": 0.8068,
+     "clear_frac": 1.0
+    },
+    {
+     "date": "2026-06-26",
+     "ndvi": 0.68,
+     "cured": 0.4425,
+     "clear_frac": 0.993
+    },
+    {
+     "date": "2026-07-12",
+     "ndvi": 0.6804,
+     "cured": 0.5051,
+     "clear_frac": 0.997
+    },
+    {
+     "date": "2026-08-13",
+     "ndvi": null,
+     "cured": null,
+     "clear_frac": 0.083,
+     "note": "too little clear ground to report"
+    }
+   ],
+   "peak_ndvi": 0.6804,
+   "peak_date": "2026-07-12",
+   "latest_ndvi": 0.6804,
+   "latest_date": "2026-07-12",
+   "drop_from_peak": 0.0,
+   "recent_slope": 0.06,
+   "trend": "greening"
+  },
+  {
+   "cell_index": 467,
+   "historical_score": 0.8614,
+   "easting": 403000.1,
+   "northing": 405000.0,
+   "months": [
+    {
+     "date": "2026-01-10",
+     "ndvi": null,
+     "cured": null,
+     "clear_frac": 0.284,
+     "note": "too little clear ground to report"
+    },
+    {
+     "date": "2026-02-14",
+     "ndvi": null,
+     "cured": null,
+     "clear_frac": 0.448,
+     "note": "too little clear ground to report"
+    },
+    {
+     "date": "2026-03-04",
+     "ndvi": 0.4633,
+     "cured": 0.9809,
+     "clear_frac": 0.952
+    },
+    {
+     "date": "2026-04-30",
+     "ndvi": 0.5572,
+     "cured": 0.8952,
+     "clear_frac": 0.959
+    },
+    {
+     "date": "2026-05-25",
+     "ndvi": 0.6264,
+     "cured": 0.4969,
+     "clear_frac": 0.997
+    },
+    {
+     "date": "2026-06-26",
+     "ndvi": 0.7659,
+     "cured": 0.101,
+     "clear_frac": 0.963
+    },
+    {
+     "date": "2026-07-12",
+     "ndvi": 0.7407,
+     "cured": 0.2301,
+     "clear_frac": 0.978
+    },
+    {
+     "date": "2026-08-13",
+     "ndvi": null,
+     "cured": null,
+     "clear_frac": 0.046,
+     "note": "too little clear ground to report"
+    }
+   ],
+   "peak_ndvi": 0.7659,
+   "peak_date": "2026-06-26",
+   "latest_ndvi": 0.7407,
+   "latest_date": "2026-07-12",
+   "drop_from_peak": 0.0252,
+   "recent_slope": 0.0572,
+   "trend": "greening"
+  },
+  {
+   "cell_index": 468,
+   "historical_score": 0.84,
+   "easting": 403000.1,
+   "northing": 407000.2,
+   "months": [
+    {
+     "date": "2026-01-10",
+     "ndvi": null,
+     "cured": null,
+     "clear_frac": 0.055,
+     "note": "too little clear ground to report"
+    },
+    {
+     "date": "2026-02-14",
+     "ndvi": null,
+     "cured": null,
+     "clear_frac": 0.035,
+     "note": "too little clear ground to report"
+    },
+    {
+     "date": "2026-03-04",
+     "ndvi": 0.4317,
+     "cured": 0.9995,
+     "clear_frac": 0.999
+    },
+    {
+     "date": "2026-04-30",
+     "ndvi": 0.4804,
+     "cured": 0.9908,
+     "clear_frac": 1.0
+    },
+    {
+     "date": "2026-05-25",
+     "ndvi": 0.5756,
+     "cured": 0.7173,
+     "clear_frac": 1.0
+    },
+    {
+     "date": "2026-06-26",
+     "ndvi": 0.7409,
+     "cured": 0.111,
+     "clear_frac": 0.932
+    },
+    {
+     "date": "2026-07-12",
+     "ndvi": 0.7662,
+     "cured": 0.1423,
+     "clear_frac": 1.0
+    },
+    {
+     "date": "2026-08-13",
+     "ndvi": null,
+     "cured": null,
+     "clear_frac": 0.308,
+     "note": "too little clear ground to report"
+    }
+   ],
+   "peak_ndvi": 0.7662,
+   "peak_date": "2026-07-12",
+   "latest_ndvi": 0.7662,
+   "latest_date": "2026-07-12",
+   "drop_from_peak": 0.0,
+   "recent_slope": 0.0953,
+   "trend": "greening"
+  },
+  {
+   "cell_index": 469,
+   "historical_score": 0.9641,
+   "easting": 403000.2,
+   "northing": 408999.9,
+   "months": [
+    {
+     "date": "2026-01-10",
+     "ndvi": null,
+     "cured": null,
+     "clear_frac": 0.104,
+     "note": "too little clear ground to report"
+    },
+    {
+     "date": "2026-02-14",
+     "ndvi": null,
+     "cured": null,
+     "clear_frac": 0.127,
+     "note": "too little clear ground to report"
+    },
+    {
+     "date": "2026-03-04",
+     "ndvi": 0.3078,
+     "cured": 0.9989,
+     "clear_frac": 0.997
+    },
+    {
+     "date": "2026-04-30",
+     "ndvi": 0.3518,
+     "cured": 0.9949,
+     "clear_frac": 0.996
+    },
+    {
+     "date": "2026-05-25",
+     "ndvi": 0.4779,
+     "cured": 0.9423,
+     "clear_frac": 0.999
+    },
+    {
+     "date": "2026-06-26",
+     "ndvi": 0.7234,
+     "cured": 0.2052,
+     "clear_frac": 0.98
+    },
+    {
+     "date": "2026-07-12",
+     "ndvi": 0.7465,
+     "cured": 0.2221,
+     "clear_frac": 1.0
+    },
+    {
+     "date": "2026-08-13",
+     "ndvi": 0.7139,
+     "cured": 0.5957,
+     "clear_frac": 0.725
+    }
+   ],
+   "peak_ndvi": 0.7465,
+   "peak_date": "2026-07-12",
+   "latest_ndvi": 0.7139,
+   "latest_date": "2026-08-13",
+   "drop_from_peak": 0.0326,
+   "recent_slope": -0.0048,
+   "trend": "stable"
+  },
+  {
+   "cell_index": 500,
+   "historical_score": 0.9996,
+   "easting": 405000.0,
+   "northing": 401000.2,
+   "months": [
+    {
+     "date": "2026-01-10",
+     "ndvi": null,
+     "cured": null,
+     "clear_frac": 0.003,
+     "note": "too little clear ground to report"
+    },
+    {
+     "date": "2026-02-14",
+     "ndvi": null,
+     "cured": null,
+     "clear_frac": 0.035,
+     "note": "too little clear ground to report"
+    },
+    {
+     "date": "2026-03-04",
+     "ndvi": 0.5279,
+     "cured": 0.9991,
+     "clear_frac": 0.991
+    },
+    {
+     "date": "2026-04-30",
+     "ndvi": 0.5597,
+     "cured": 0.962,
+     "clear_frac": 0.996
+    },
+    {
+     "date": "2026-05-25",
+     "ndvi": 0.6156,
+     "cured": 0.6308,
+     "clear_frac": 1.0
+    },
+    {
+     "date": "2026-06-26",
+     "ndvi": 0.7163,
+     "cured": 0.1718,
+     "clear_frac": 0.983
+    },
+    {
+     "date": "2026-07-12",
+     "ndvi": 0.7412,
+     "cured": 0.2826,
+     "clear_frac": 0.99
+    },
+    {
+     "date": "2026-08-13",
+     "ndvi": 0.6316,
+     "cured": 0.5527,
+     "clear_frac": 0.943
+    }
+   ],
+   "peak_ndvi": 0.7412,
+   "peak_date": "2026-07-12",
+   "latest_ndvi": 0.6316,
+   "latest_date": "2026-08-13",
+   "drop_from_peak": 0.1096,
+   "recent_slope": -0.0423,
+   "trend": "drying"
+  },
+  {
+   "cell_index": 501,
+   "historical_score": 1.0,
+   "easting": 404999.9,
+   "northing": 402999.9,
+   "months": [
+    {
+     "date": "2026-01-10",
+     "ndvi": null,
+     "cured": null,
+     "clear_frac": 0.0,
+     "note": "too little clear ground to report"
+    },
+    {
+     "date": "2026-02-14",
+     "ndvi": null,
+     "cured": null,
+     "clear_frac": 0.0,
+     "note": "too little clear ground to report"
+    },
+    {
+     "date": "2026-03-04",
+     "ndvi": 0.4472,
+     "cured": 1.0,
+     "clear_frac": 1.0
+    },
+    {
+     "date": "2026-04-30",
+     "ndvi": 0.4946,
+     "cured": 0.9987,
+     "clear_frac": 1.0
+    },
+    {
+     "date": "2026-05-25",
+     "ndvi": 0.5376,
+     "cured": 0.9051,
+     "clear_frac": 1.0
+    },
+    {
+     "date": "2026-06-26",
+     "ndvi": 0.6179,
+     "cured": 0.6227,
+     "clear_frac": 0.999
+    },
+    {
+     "date": "2026-07-12",
+     "ndvi": 0.6395,
+     "cured": 0.718,
+     "clear_frac": 1.0
+    },
+    {
+     "date": "2026-08-13",
+     "ndvi": 0.6012,
+     "cured": 0.8124,
+     "clear_frac": 0.733
+    }
+   ],
+   "peak_ndvi": 0.6395,
+   "peak_date": "2026-07-12",
+   "latest_ndvi": 0.6012,
+   "latest_date": "2026-08-13",
+   "drop_from_peak": 0.0383,
+   "recent_slope": -0.0084,
+   "trend": "stable"
+  },
+  {
+   "cell_index": 502,
+   "historical_score": 0.8318,
+   "easting": 405000.1,
+   "northing": 405000.0,
+   "months": [
+    {
+     "date": "2026-01-10",
+     "ndvi": null,
+     "cured": null,
+     "clear_frac": 0.033,
+     "note": "too little clear ground to report"
+    },
+    {
+     "date": "2026-02-14",
+     "ndvi": null,
+     "cured": null,
+     "clear_frac": 0.013,
+     "note": "too little clear ground to report"
+    },
+    {
+     "date": "2026-03-04",
+     "ndvi": 0.4794,
+     "cured": 0.9987,
+     "clear_frac": 0.998
+    },
+    {
+     "date": "2026-04-30",
+     "ndvi": 0.5093,
+     "cured": 0.998,
+     "clear_frac": 1.0
+    },
+    {
+     "date": "2026-05-25",
+     "ndvi": 0.5532,
+     "cured": 0.8273,
+     "clear_frac": 1.0
+    },
+    {
+     "date": "2026-06-26",
+     "ndvi": 0.6363,
+     "cured": 0.4358,
+     "clear_frac": 0.911
+    },
+    {
+     "date": "2026-07-12",
+     "ndvi": 0.6688,
+     "cured": 0.5315,
+     "clear_frac": 1.0
+    },
+    {
+     "date": "2026-08-13",
+     "ndvi": 0.6126,
+     "cured": 0.7942,
+     "clear_frac": 0.747
+    }
+   ],
+   "peak_ndvi": 0.6688,
+   "peak_date": "2026-07-12",
+   "latest_ndvi": 0.6126,
+   "latest_date": "2026-08-13",
+   "drop_from_peak": 0.0562,
+   "recent_slope": -0.0118,
+   "trend": "drying"
+  },
+  {
+   "cell_index": 503,
+   "historical_score": 0.8404,
+   "easting": 405000.3,
+   "northing": 407000.1,
+   "months": [
+    {
+     "date": "2026-01-10",
+     "ndvi": null,
+     "cured": null,
+     "clear_frac": 0.0,
+     "note": "too little clear ground to report"
+    },
+    {
+     "date": "2026-02-14",
+     "ndvi": null,
+     "cured": null,
+     "clear_frac": 0.0,
+     "note": "too little clear ground to report"
+    },
+    {
+     "date": "2026-03-04",
+     "ndvi": 0.5057,
+     "cured": 0.9999,
+     "clear_frac": 1.0
+    },
+    {
+     "date": "2026-04-30",
+     "ndvi": 0.5417,
+     "cured": 0.9992,
+     "clear_frac": 1.0
+    },
+    {
+     "date": "2026-05-25",
+     "ndvi": 0.5999,
+     "cured": 0.6729,
+     "clear_frac": 1.0
+    },
+    {
+     "date": "2026-06-26",
+     "ndvi": 0.706,
+     "cured": 0.237,
+     "clear_frac": 0.596
+    },
+    {
+     "date": "2026-07-12",
+     "ndvi": 0.7193,
+     "cured": 0.33,
+     "clear_frac": 1.0
+    },
+    {
+     "date": "2026-08-13",
+     "ndvi": 0.642,
+     "cured": 0.6463,
+     "clear_frac": 0.828
+    }
+   ],
+   "peak_ndvi": 0.7193,
+   "peak_date": "2026-07-12",
+   "latest_ndvi": 0.642,
+   "latest_date": "2026-08-13",
+   "drop_from_peak": 0.0773,
+   "recent_slope": -0.032,
+   "trend": "drying"
+  },
+  {
+   "cell_index": 504,
+   "historical_score": 0.9764,
+   "easting": 405000.0,
+   "northing": 408999.9,
+   "months": [
+    {
+     "date": "2026-01-10",
+     "ndvi": null,
+     "cured": null,
+     "clear_frac": 0.119,
+     "note": "too little clear ground to report"
+    },
+    {
+     "date": "2026-02-14",
+     "ndvi": null,
+     "cured": null,
+     "clear_frac": 0.108,
+     "note": "too little clear ground to report"
+    },
+    {
+     "date": "2026-03-04",
+     "ndvi": 0.4552,
+     "cured": 0.9813,
+     "clear_frac": 0.98
+    },
+    {
+     "date": "2026-04-30",
+     "ndvi": 0.4964,
+     "cured": 0.9722,
+     "clear_frac": 0.98
+    },
+    {
+     "date": "2026-05-25",
+     "ndvi": 0.5731,
+     "cured": 0.7421,
+     "clear_frac": 0.998
+    },
+    {
+     "date": "2026-06-26",
+     "ndvi": 0.7554,
+     "cured": 0.0769,
+     "clear_frac": 0.905
+    },
+    {
+     "date": "2026-07-12",
+     "ndvi": 0.7912,
+     "cured": 0.1146,
+     "clear_frac": 0.991
+    },
+    {
+     "date": "2026-08-13",
+     "ndvi": 0.7058,
+     "cured": 0.337,
+     "clear_frac": 0.807
+    }
+   ],
+   "peak_ndvi": 0.7912,
+   "peak_date": "2026-07-12",
+   "latest_ndvi": 0.7058,
+   "latest_date": "2026-08-13",
+   "drop_from_peak": 0.0854,
+   "recent_slope": -0.0248,
+   "trend": "drying"
+  },
+  {
+   "cell_index": 527,
+   "historical_score": 0.9882,
+   "easting": 406999.8,
+   "northing": 401000.1,
+   "months": [
+    {
+     "date": "2026-01-10",
+     "ndvi": null,
+     "cured": null,
+     "clear_frac": 0.036,
+     "note": "too little clear ground to report"
+    },
+    {
+     "date": "2026-02-14",
+     "ndvi": null,
+     "cured": null,
+     "clear_frac": 0.245,
+     "note": "too little clear ground to report"
+    },
+    {
+     "date": "2026-03-04",
+     "ndvi": 0.5028,
+     "cured": 0.998,
+     "clear_frac": 1.0
+    },
+    {
+     "date": "2026-04-30",
+     "ndvi": 0.5645,
+     "cured": 0.8375,
+     "clear_frac": 1.0
+    },
+    {
+     "date": "2026-05-25",
+     "ndvi": 0.6408,
+     "cured": 0.4398,
+     "clear_frac": 1.0
+    },
+    {
+     "date": "2026-06-26",
+     "ndvi": 0.7791,
+     "cured": 0.1535,
+     "clear_frac": 1.0
+    },
+    {
+     "date": "2026-07-12",
+     "ndvi": 0.8025,
+     "cured": 0.1945,
+     "clear_frac": 1.0
+    },
+    {
+     "date": "2026-08-13",
+     "ndvi": 0.7305,
+     "cured": 0.4654,
+     "clear_frac": 1.0
+    }
+   ],
+   "peak_ndvi": 0.8025,
+   "peak_date": "2026-07-12",
+   "latest_ndvi": 0.7305,
+   "latest_date": "2026-08-13",
+   "drop_from_peak": 0.072,
+   "recent_slope": -0.0243,
+   "trend": "drying"
+  },
+  {
+   "cell_index": 528,
+   "historical_score": 0.9743,
+   "easting": 407000.0,
+   "northing": 403000.2,
+   "months": [
+    {
+     "date": "2026-01-10",
+     "ndvi": null,
+     "cured": null,
+     "clear_frac": 0.007,
+     "note": "too little clear ground to report"
+    },
+    {
+     "date": "2026-02-14",
+     "ndvi": null,
+     "cured": null,
+     "clear_frac": 0.001,
+     "note": "too little clear ground to report"
+    },
+    {
+     "date": "2026-03-04",
+     "ndvi": 0.4696,
+     "cured": 0.9989,
+     "clear_frac": 1.0
+    },
+    {
+     "date": "2026-04-30",
+     "ndvi": 0.5174,
+     "cured": 0.9746,
+     "clear_frac": 1.0
+    },
+    {
+     "date": "2026-05-25",
+     "ndvi": 0.578,
+     "cured": 0.7257,
+     "clear_frac": 1.0
+    },
+    {
+     "date": "2026-06-26",
+     "ndvi": 0.6652,
+     "cured": 0.4483,
+     "clear_frac": 1.0
+    },
+    {
+     "date": "2026-07-12",
+     "ndvi": 0.6921,
+     "cured": 0.5229,
+     "clear_frac": 1.0
+    },
+    {
+     "date": "2026-08-13",
+     "ndvi": 0.6411,
+     "cured": 0.7536,
+     "clear_frac": 1.0
+    }
+   ],
+   "peak_ndvi": 0.6921,
+   "peak_date": "2026-07-12",
+   "latest_ndvi": 0.6411,
+   "latest_date": "2026-08-13",
+   "drop_from_peak": 0.051,
+   "recent_slope": -0.0121,
+   "trend": "drying"
+  },
+  {
+   "cell_index": 529,
+   "historical_score": 0.7282,
+   "easting": 406999.8,
+   "northing": 405000.0,
+   "months": [
+    {
+     "date": "2026-01-10",
+     "ndvi": null,
+     "cured": null,
+     "clear_frac": 0.002,
+     "note": "too little clear ground to report"
+    },
+    {
+     "date": "2026-02-14",
+     "ndvi": null,
+     "cured": null,
+     "clear_frac": 0.0,
+     "note": "too little clear ground to report"
+    },
+    {
+     "date": "2026-03-04",
+     "ndvi": 0.461,
+     "cured": 0.9999,
+     "clear_frac": 1.0
+    },
+    {
+     "date": "2026-04-30",
+     "ndvi": 0.5163,
+     "cured": 0.9953,
+     "clear_frac": 1.0
+    },
+    {
+     "date": "2026-05-25",
+     "ndvi": 0.5677,
+     "cured": 0.757,
+     "clear_frac": 1.0
+    },
+    {
+     "date": "2026-06-26",
+     "ndvi": 0.6285,
+     "cured": 0.4671,
+     "clear_frac": 1.0
+    },
+    {
+     "date": "2026-07-12",
+     "ndvi": 0.6541,
+     "cured": 0.5986,
+     "clear_frac": 1.0
+    },
+    {
+     "date": "2026-08-13",
+     "ndvi": 0.5993,
+     "cured": 0.8764,
+     "clear_frac": 1.0
+    }
+   ],
+   "peak_ndvi": 0.6541,
+   "peak_date": "2026-07-12",
+   "latest_ndvi": 0.5993,
+   "latest_date": "2026-08-13",
+   "drop_from_peak": 0.0548,
+   "recent_slope": -0.0146,
+   "trend": "drying"
+  },
+  {
+   "cell_index": 547,
+   "historical_score": 0.9743,
+   "easting": 408999.8,
+   "northing": 401000.1,
+   "months": [
+    {
+     "date": "2026-01-10",
+     "ndvi": null,
+     "cured": null,
+     "clear_frac": 0.062,
+     "note": "too little clear ground to report"
+    },
+    {
+     "date": "2026-02-14",
+     "ndvi": null,
+     "cured": null,
+     "clear_frac": 0.0,
+     "note": "too little clear ground to report"
+    },
+    {
+     "date": "2026-03-04",
+     "ndvi": 0.3936,
+     "cured": 1.0,
+     "clear_frac": 1.0
+    },
+    {
+     "date": "2026-04-30",
+     "ndvi": 0.4358,
+     "cured": 0.9941,
+     "clear_frac": 1.0
+    },
+    {
+     "date": "2026-05-25",
+     "ndvi": 0.5231,
+     "cured": 0.7236,
+     "clear_frac": 1.0
+    },
+    {
+     "date": "2026-06-26",
+     "ndvi": 0.7182,
+     "cured": 0.2642,
+     "clear_frac": 1.0
+    },
+    {
+     "date": "2026-07-12",
+     "ndvi": 0.7516,
+     "cured": 0.2933,
+     "clear_frac": 1.0
+    },
+    {
+     "date": "2026-08-13",
+     "ndvi": 0.6603,
+     "cured": 0.5411,
+     "clear_frac": 0.975
+    }
+   ],
+   "peak_ndvi": 0.7516,
+   "peak_date": "2026-07-12",
+   "latest_ndvi": 0.6603,
+   "latest_date": "2026-08-13",
+   "drop_from_peak": 0.0913,
+   "recent_slope": -0.0289,
+   "trend": "drying"
+  },
+  {
+   "cell_index": 548,
+   "historical_score": 0.9743,
+   "easting": 408999.8,
+   "northing": 403000.2,
+   "months": [
+    {
+     "date": "2026-01-10",
+     "ndvi": null,
+     "cured": null,
+     "clear_frac": 0.0,
+     "note": "too little clear ground to report"
+    },
+    {
+     "date": "2026-02-14",
+     "ndvi": null,
+     "cured": null,
+     "clear_frac": 0.0,
+     "note": "too little clear ground to report"
+    },
+    {
+     "date": "2026-03-04",
+     "ndvi": 0.518,
+     "cured": 1.0,
+     "clear_frac": 1.0
+    },
+    {
+     "date": "2026-04-30",
+     "ndvi": 0.5637,
+     "cured": 0.9942,
+     "clear_frac": 1.0
+    },
+    {
+     "date": "2026-05-25",
+     "ndvi": 0.6389,
+     "cured": 0.4575,
+     "clear_frac": 1.0
+    },
+    {
+     "date": "2026-06-26",
+     "ndvi": 0.7343,
+     "cured": 0.1852,
+     "clear_frac": 1.0
+    },
+    {
+     "date": "2026-07-12",
+     "ndvi": 0.749,
+     "cured": 0.258,
+     "clear_frac": 1.0
+    },
+    {
+     "date": "2026-08-13",
+     "ndvi": 0.6138,
+     "cured": 0.7072,
+     "clear_frac": 0.816
+    }
+   ],
+   "peak_ndvi": 0.749,
+   "peak_date": "2026-07-12",
+   "latest_ndvi": 0.6138,
+   "latest_date": "2026-08-13",
+   "drop_from_peak": 0.1352,
+   "recent_slope": -0.0602,
+   "trend": "drying"
+  },
+  {
+   "cell_index": 550,
+   "historical_score": 0.3381,
+   "easting": 408999.8,
+   "northing": 407000.1,
+   "months": [
+    {
+     "date": "2026-01-10",
+     "ndvi": null,
+     "cured": null,
+     "clear_frac": 0.041,
+     "note": "too little clear ground to report"
+    },
+    {
+     "date": "2026-02-14",
+     "ndvi": null,
+     "cured": null,
+     "clear_frac": 0.017,
+     "note": "too little clear ground to report"
+    },
+    {
+     "date": "2026-03-04",
+     "ndvi": 0.5803,
+     "cured": 0.8972,
+     "clear_frac": 1.0
+    },
+    {
+     "date": "2026-04-30",
+     "ndvi": 0.6352,
+     "cured": 0.757,
+     "clear_frac": 1.0
+    },
+    {
+     "date": "2026-05-25",
+     "ndvi": 0.6565,
+     "cured": 0.4276,
+     "clear_frac": 1.0
+    },
+    {
+     "date": "2026-06-26",
+     "ndvi": 0.7205,
+     "cured": 0.1754,
+     "clear_frac": 0.959
+    },
+    {
+     "date": "2026-07-12",
+     "ndvi": 0.7341,
+     "cured": 0.3405,
+     "clear_frac": 1.0
+    },
+    {
+     "date": "2026-08-13",
+     "ndvi": 0.6542,
+     "cured": 0.7481,
+     "clear_frac": 1.0
+    }
+   ],
+   "peak_ndvi": 0.7341,
+   "peak_date": "2026-07-12",
+   "latest_ndvi": 0.6542,
+   "latest_date": "2026-08-13",
+   "drop_from_peak": 0.0799,
+   "recent_slope": -0.0332,
+   "trend": "drying"
+  }
+ ]
+}
