@@ -15,3 +15,5 @@ data/logs_scene/train/labels/
 data/logs_scene/val/labels/
 data/logs_scene/detect/**/weights/
 pipeline/yolov8n.pt
+
+data/logs_scene/detect/annotated/

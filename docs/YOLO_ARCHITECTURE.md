@@ -95,6 +95,34 @@ are ratios. See the docstring in `unreal/capture_survey.py`.
    and mAP50-95 are reported on frames the model has never seen — a detector
    evaluated on its own training frames tells you nothing.
 
+## Results
+
+Trained run completed: 25 epochs, YOLOv8n from COCO weights, 200 synthetic training
+frames, scored on **120 held-out frames** over a different clearing.
+
+| Metric | Value |
+|---|---|
+| Precision | **0.810** |
+| Recall | **0.646** |
+| mAP@50 | **0.679** |
+| mAP@50-95 | **0.337** |
+
+At conf > 0.35, it fired **1,419 detections against 1,820 actual
+logs** across the held-out flight — it finds most of the timber and is right most of the time
+it fires, while missing roughly a third. Precision (0.81) sitting well above
+recall (0.65) is the expected shape for small, densely-packed, partially-occluded
+objects: overlapping logs merge into one box, so misses cost recall more than they cost
+precision.
+
+mAP@50-95 of 0.34 against mAP@50 of 0.68 says the same thing from the
+other side — the model finds the right *places* but the box edges are loose at tight IoU
+thresholds. For "is there felled timber in this frame, and roughly where" that is fine; for
+counting stems precisely it is not.
+
+Sample annotated frames from the held-out flight are in
+[`docs/detection_samples/`](detection_samples/). Full training curves are in
+`data/logs_scene/detect/train/results.csv`.
+
 ## Honest limits
 
 - **The target class is felled timber, not fire.** Logs are a stand-in: a
