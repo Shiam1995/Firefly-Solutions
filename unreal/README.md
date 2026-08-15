@@ -91,3 +91,37 @@ the Unreal side can fail loudly instead of misreading a new format.
   crew turnout — about 3.3 min more for secondary fires (FIRE1001 2025/26). A
   15 min band is really ~18.3 min to arrival, so the gap is the optimistic one.
 - Burn scars are EFFIS, minimum mapping unit ~30 ha. Smaller fires are absent.
+
+## Terrain — the geolocated scene
+
+`data/unreal/terrain/` holds an 8 x 8 km area of Saddleworth / Marsden Moor
+built from Environment Agency 1 m LIDAR, verified in UE 5.7.4 sitting at world
+centre X 74602, Y 34330, Z 377 m — its true OSGB position relative to the
+shared origin.
+
+- `heightmap.png` — 16-bit, 4033², for Landscape import (full 1.98 m sampling)
+- `terrain.obj` — 513² mesh, ~15.6 m quads, for the scripted import path
+- `terrain.json` — bounds, elevation range, exact landscape scales
+
+Landscape import via Python only exposes
+`landscape_import_heightmap_from_render_target`, which needs a render target
+populated by other means, so the scripted path uses a mesh through
+`AssetImportTask`. For full fidelity, import `heightmap.png` manually in
+Landscape mode with the scales from `terrain.json`.
+
+### Three things that bite on the mesh path
+
+**Unreal's OBJ importer negates Y** to convert OBJ's right-handed convention to
+Unreal's left-handed one. Measured, not assumed: an export landed at Y = -34330
+when the file said +34330, X and Z correct. `terrain_to_obj.py` pre-negates so
+the asset arrives geolocated rather than mirrored across the north axis — the
+failure mode that looks fine, because a mirrored Pennine moor still looks like
+a Pennine moor.
+
+**Negating Y reverses triangle winding**, so the winding is reversed to
+compensate. Without it every normal points down, Nanite backface-culls the
+whole terrain, and you get empty sky with the overlay markers floating in it.
+
+**Nanite is on by default and reports a 1% fallback.** `get_num_triangles(0)`
+returned 1,553 for a 524,288-triangle mesh, which looks like catastrophic
+decimation and is not — it is the fallback mesh. Do not chase it.
