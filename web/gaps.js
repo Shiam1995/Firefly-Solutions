@@ -6,6 +6,15 @@ const fmtKm = (k) => Math.round(k).toLocaleString("en-GB") + " km²";
 const CELL_KM2 = 25;                       // 5 km x 5 km
 const COUNTRY = { E: "England", S: "Scotland", W: "Wales", N: "Northern Ireland" };
 
+/* Station dots are shaded dark-to-light by how quickly a crew can actually move.
+   Dark = someone is already on station; pale = they have to get there first. */
+const CREW = [
+  ["Wholetime", "#12161c", "crew on station 24/7"],
+  ["Mixed", "#3d4b5c", "wholetime by day, on-call at night"],
+  ["On-Call", "#8b97a5", "crew respond from home or work"],
+  ["Unknown", "#b9c4d0", "Scotland, Wales and NI — crewing not published"],
+];
+
 /* Severity = the fraction of a cell that the gap applies to, in five plain steps.
    Discrete bands read far better on a projector than a continuous ramp. */
 const STEPS = [
@@ -251,6 +260,20 @@ function apply() {
       <span>${s.label} <span style="color:var(--dim)">${Math.round(lo * 100)}–${Math.round(hi * 100)}%</span></span></div>`;
   }).join("");
   $("l-foot").textContent = g.legend;
+
+  // Station dots only get a key when they are actually on screen.
+  if (showStations) {
+    $("l-rows").innerHTML +=
+      `<div style="margin-top:10px;padding-top:9px;border-top:1px solid var(--line)">
+         <div class="lt" style="margin-bottom:7px">Fire stations — how they are crewed</div>` +
+      CREW.map(([n, c, d]) =>
+        `<div class="lrow"><span style="width:26px;display:flex;justify-content:center;flex:none">
+           <span style="width:11px;height:11px;border-radius:50%;background:${c};
+             border:1px solid rgba(0,0,0,.15)"></span></span>
+         <span>${n === "Unknown" ? "Not known" : n}
+           <span style="color:var(--dim)">— ${d}</span></span></div>`).join("") +
+      `</div>`;
+  }
 
   const w = $("warn");
   const partial = meta.covered < meta.total;
