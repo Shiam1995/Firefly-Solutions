@@ -180,16 +180,27 @@ def main() -> None:
               % (CELL_M, args.band, NEIGHBOURHOOD_M)),
         precision=1e-5)
 
-    summary = {
+    # One shared manifest keyed by band, merged rather than replaced, so
+    # running each band in turn accumulates instead of clobbering. The frontend
+    # reads this to build its band switcher without hardcoding anything.
+    index_path = os.path.join(DATA, "gap_index.json")
+    index = {"bands": {}, "cell_m": CELL_M, "cell_km2": (CELL_M / 1000.0) ** 2,
+             "neighbourhood_m": NEIGHBOURHOOD_M}
+    if os.path.exists(index_path):
+        try:
+            index.update(json.load(open(index_path)))
+        except ValueError:
+            pass
+    index.setdefault("bands", {})[args.band] = {
+        "file": args.out,
         "cells": len(out),
         "gap_km2": round(out.geometry.area.sum() / 1e6, 1),
-        "cell_m": CELL_M,
-        "band": args.band,
-        "neighbourhood_m": NEIGHBOURHOOD_M,
+        "coverage_km2": round(coverage.area / 1e6, 1),
     }
-    with open(os.path.join(DATA, "gap_summary.json"), "w") as fh:
-        json.dump(summary, fh, indent=2)
-    log("wrote data/gap_summary.json")
+    with open(index_path, "w") as fh:
+        json.dump(index, fh, indent=2, sort_keys=True)
+    log("wrote data/gap_index.json (%d band(s): %s)"
+        % (len(index["bands"]), ", ".join(sorted(index["bands"]))))
 
 
 if __name__ == "__main__":

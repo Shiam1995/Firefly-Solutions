@@ -18,22 +18,24 @@
   </header>
 
   <section>
-    <h2>Layers</h2>
-    <label class="row"><input type="checkbox" id="ly-stations" checked> Fire stations <span class="count" id="n-stations">…</span></label>
-    <label class="row"><input type="checkbox" id="ly-gap" checked> Gap layer <span class="count" id="n-gap">…</span></label>
-    <label class="row"><input type="checkbox" id="ly-builtup"> Built-up areas <span class="hint">8.6 MB</span></label>
-    <label class="row"><input type="checkbox" id="ly-basemap" checked> Basemap tiles <span class="hint">needs net</span></label>
+    <h2>Response standard</h2>
+    <div class="segmented" id="band-group">
+      <button data-band="5min">5 min</button>
+      <button data-band="10min">10 min</button>
+      <button data-band="15min" class="on">15 min</button>
+    </div>
+    <div id="band-stats" class="stats"></div>
+    <label class="row small"><input type="checkbox" id="ly-iso"> Show the coverage area itself</label>
+    <p class="note" id="response-note"></p>
   </section>
 
   <section>
-    <h2>Drive-time coverage</h2>
-    <div class="segmented" id="band-group">
-      <button data-band="none" class="on">Off</button>
-      <button data-band="5min">5 min</button>
-      <button data-band="10min">10 min</button>
-      <button data-band="15min">15 min</button>
-    </div>
-    <p class="note" id="iso-note"></p>
+    <h2>Layers</h2>
+    <label class="row"><input type="checkbox" id="ly-gap" checked> Gap cells <span class="count" id="n-gap">…</span></label>
+    <label class="row"><input type="checkbox" id="ly-stations" checked> Fire stations <span class="count" id="n-stations">…</span></label>
+    <label class="row"><input type="checkbox" id="ly-firms"> Recent hotspots <span class="count" id="n-firms">7 days</span></label>
+    <label class="row"><input type="checkbox" id="ly-builtup"> Built-up areas <span class="hint">8.6 MB</span></label>
+    <label class="row"><input type="checkbox" id="ly-basemap" checked> Basemap tiles <span class="hint">needs net</span></label>
   </section>
 
   <section>
@@ -61,12 +63,41 @@
     <div id="hub-stats" class="stats"></div>
   </section>
 
+  <section>
+    <h2>Legend</h2>
+    <div class="legend">
+      <p class="legend-title">Gap cell — risk score</p>
+      <div class="ramp">
+        <span style="background:#d9cba3"></span>
+        <span style="background:#f4b860"></span>
+        <span style="background:#f77f3f"></span>
+        <span style="background:#e8412c"></span>
+        <span style="background:#c1121f"></span>
+      </div>
+      <div class="ramp-labels"><span>lower</span><span>higher</span></div>
+      <p class="legend-note">0.6 × how many distinct years burned nearby,
+      plus 0.4 × how much area burned. Each cell is 2 × 2 km.</p>
+
+      <ul class="keys">
+        <li><i class="sw" style="background:#6b7a5a"></i> Gap cell closed by a hub</li>
+        <li><i class="sw dot" style="background:#2f7f66;border-color:#7fd1b9"></i> Fire station</li>
+        <li><i class="sw" style="background:rgba(74,157,127,.35);border-color:#4a9d7f"></i> Drive-time coverage</li>
+        <li><i class="sw" style="background:rgba(255,107,53,.5);border-color:#ff6b35"></i> Historical burn (EFFIS)</li>
+        <li><i class="sw dot" style="background:#ffd166;border-color:#ffd166"></i> Hotspot, transient</li>
+        <li><i class="sw dot" style="background:#8d99ae;border-color:#8d99ae"></i> Hotspot, persistent</li>
+        <li><i class="sw dot" style="background:#4db8ff;border-color:#fff"></i> Drone hub</li>
+        <li><i class="sw" style="background:#3a4034;border-color:#5a6150"></i> Built-up, excluded</li>
+      </ul>
+    </div>
+  </section>
+
   <footer>
     <p id="status">Loading…</p>
     <p class="prov">Stations: MHCLG / Owen Boswarva (OGL). Burn history: EFFIS
     (Copernicus EMS). Built-up areas &amp; boundaries: ONS (OGL, contains OS
     data &copy; Crown copyright). Isochrones: Openrouteservice, road network
-    &copy; OpenStreetMap contributors.</p>
+    &copy; OpenStreetMap contributors. Hotspots: NASA FIRMS. Response times:
+    GOV.UK FIRE1001. England only — the station dataset is England only.</p>
   </footer>
 </aside>
 

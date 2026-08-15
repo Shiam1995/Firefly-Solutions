@@ -5,26 +5,31 @@
  * a hub", which is plain radius maths over a few thousand points and needs no
  * network. Nothing here calls a routing or isochrone API.
  *
- * Big layers (built-up areas at 8.6 MB, isochrone bands) are fetched the first
- * time they are switched on rather than up front, so the map is interactive
- * almost immediately.
+ * One control drives the story. Picking a response standard (5/10/15 min)
+ * swaps both the gap layer and the coverage polygon together, because they are
+ * the same question asked two ways -- having them as independent toggles let
+ * you show a 5 min gap layer over 15 min coverage, which means nothing.
+ *
+ * Big layers (built-up areas at 8.6 MB, coverage polygons) load on first use.
  */
 
 'use strict';
 
 var DATA = '../data/';
-var map, hubLayer, gapLayer, closedLayer;
+var map, hubLayer;
 
 var state = {
-  gapCells: [],     // {lat, lon, score, ha, layer}
-  hubs: [],         // {lat, lng, marker, circle}
+  gapCells: [],      // {lat, lon, score, layer} for the active band
+  gapLayers: {},     // band -> L.geoJSON
+  gapIndex: null,
+  band: '15min',
+  hubs: [],
   radiusKm: 20,
   years: [],
   yearLayers: {},
   activeYear: null,
   isoLayers: {},
-  activeBand: 'none',
-  builtup: null,
+  firms: null,
   loading: 0,
   gapMissing: false
 };
@@ -48,9 +53,10 @@ function busy(delta) {
 function restStatus() {
   if (state.loading > 0) { return; }
   if (state.gapCells.length) {
-    status(fmt(state.gapCells.length) + ' gap cells loaded');
+    status(fmt(state.gapCells.length) + ' gap cells at the ' +
+           state.band.replace('min', ' minute') + ' standard');
   } else if (state.gapMissing) {
-    status('No gap layer yet — run fetch_isochrones.py, then compute_gap_layer.py.', true);
+    status('No gap layer — run fetch_isochrones.py, then compute_gap_layer.py.', true);
   } else {
     status('Ready');
   }
@@ -76,17 +82,15 @@ function distKm(aLat, aLon, bLat, bLon) {
   return Math.sqrt(x * x + y * y) * KM_PER_DEG;
 }
 
-function fmt(n) { return n.toLocaleString('en-GB'); }
+function fmt(n) { return Math.round(n).toLocaleString('en-GB'); }
 
 // ------------------------------------------------------------------- basemap
 
 var basemap = null;
 function setBasemap(on) {
   if (on && !basemap) {
-    basemap = L.tileLayer(
-      'https://tile.openstreetmap.org/{z}/{x}/{y}.png',
-      { maxZoom: 17, attribution: '&copy; OpenStreetMap contributors',
-        className: 'basemap-tiles' });
+    basemap = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',
+      { maxZoom: 17, attribution: '&copy; OpenStreetMap contributors' });
     basemap.addTo(map);
   } else if (!on && basemap) {
     map.removeLayer(basemap);
@@ -94,10 +98,9 @@ function setBasemap(on) {
   }
 }
 
-// -------------------------------------------------------------------- layers
+// ------------------------------------------------------------------ gap layer
 
 function gapColour(score) {
-  // Sequential ramp, dark to hot, so high-score cells read first.
   if (score >= 0.85) { return '#c1121f'; }
   if (score >= 0.65) { return '#e8412c'; }
   if (score >= 0.45) { return '#f77f3f'; }
@@ -105,36 +108,95 @@ function gapColour(score) {
   return '#d9cba3';
 }
 
-function loadGap() {
-  return getJSON('gap_layer.geojson').then(function (geo) {
-    gapLayer = L.geoJSON(geo, {
+function showBand(band) {
+  state.band = band;
+
+  document.querySelectorAll('#band-group button').forEach(function (b) {
+    b.classList.toggle('on', b.dataset.band === band);
+  });
+
+  Object.keys(state.gapLayers).forEach(function (b) {
+    if (b !== band && map.hasLayer(state.gapLayers[b])) {
+      map.removeLayer(state.gapLayers[b]);
+    }
+  });
+  Object.keys(state.isoLayers).forEach(function (b) {
+    if (b !== band && map.hasLayer(state.isoLayers[b])) {
+      map.removeLayer(state.isoLayers[b]);
+    }
+  });
+
+  renderBandStats();
+  if (document.getElementById('ly-iso').checked) { showCoverage(band); }
+
+  if (state.gapLayers[band]) {
+    adoptGapLayer(band);
+    return;
+  }
+
+  var entry = state.gapIndex && state.gapIndex.bands[band];
+  var file = entry ? entry.file : 'gap_layer_' + band + '.geojson';
+
+  getJSON(file).then(function (geo) {
+    var cells = [];
+    var layer = L.geoJSON(geo, {
       style: function (f) {
         return { color: gapColour(f.properties.score), weight: 0.4,
                  fillOpacity: 0.55, fillColor: gapColour(f.properties.score) };
       },
-      onEachFeature: function (f, layer) {
+      onEachFeature: function (f, lyr) {
         var p = f.properties;
-        layer.bindPopup(
-          '<b>Gap cell ' + p.cell_id + '</b><br>' +
-          'score ' + p.score.toFixed(2) + '<br>' +
-          p.years_burned + ' distinct years burned nearby<br>' +
-          fmt(Math.round(p.burned_ha)) + ' ha burned within 2 km');
-        state.gapCells.push({
-          lat: p.centroid_lat, lon: p.centroid_lon,
-          score: p.score, ha: p.burned_ha, layer: layer
-        });
+        lyr.bindPopup('<b>Gap cell</b><br>score ' + p.score.toFixed(2) +
+          '<br>' + p.years_burned + ' distinct years burned nearby<br>' +
+          fmt(p.burned_ha) + ' ha burned within 2 km');
+        cells.push({ lat: p.centroid_lat, lon: p.centroid_lon,
+                     score: p.score, layer: lyr });
       }
     });
-    gapLayer.addTo(map);
-    document.getElementById('n-gap').textContent = fmt(state.gapCells.length);
-    recomputeHubs();
-    return geo;
+    layer._cells = cells;
+    state.gapLayers[band] = layer;
+    if (state.band === band) { adoptGapLayer(band); }
   }).catch(function () {
-    document.getElementById('n-gap').textContent = 'missing';
     state.gapMissing = true;
+    document.getElementById('n-gap').textContent = 'missing';
     restStatus();
   });
 }
+
+function adoptGapLayer(band) {
+  var layer = state.gapLayers[band];
+  state.gapCells = layer._cells;
+  if (document.getElementById('ly-gap').checked) { layer.addTo(map); }
+  document.getElementById('n-gap').textContent = fmt(state.gapCells.length);
+  recomputeHubs();
+}
+
+function renderBandStats() {
+  var el = document.getElementById('band-stats');
+  var entry = state.gapIndex && state.gapIndex.bands[state.band];
+  if (!entry) { el.innerHTML = ''; return; }
+  el.innerHTML =
+    '<div><span>Covered by road</span><b>' + fmt(entry.coverage_km2) + ' km²</b></div>' +
+    '<div><span>Gap remaining</span><b>' + fmt(entry.gap_km2) + ' km²</b></div>' +
+    '<div><span>Gap cells</span><b>' + fmt(entry.cells) + '</b></div>';
+}
+
+function showCoverage(band) {
+  if (state.isoLayers[band]) { state.isoLayers[band].addTo(map); return; }
+  getJSON('isochrones_' + band + '.geojson').then(function (geo) {
+    var layer = L.geoJSON(geo, {
+      style: { color: '#4a9d7f', weight: 1, fillColor: '#4a9d7f',
+               fillOpacity: 0.18 },
+      interactive: false
+    });
+    state.isoLayers[band] = layer;
+    if (state.band === band && document.getElementById('ly-iso').checked) {
+      layer.addTo(map);
+    }
+  });
+}
+
+// -------------------------------------------------------------- other layers
 
 function loadStations() {
   return getJSON('stations.geojson').then(function (geo) {
@@ -156,17 +218,51 @@ function loadStations() {
   });
 }
 
-function toggleLayer(checkbox, layerGetter) {
+/* Hotspots are thermal anomalies, not confirmed fires. A pixel hit again and
+ * again all week is almost always a fixed industrial source, so persistent and
+ * transient detections are drawn differently rather than both reading as
+ * "fire". */
+function loadFirms() {
+  return getJSON('firms_hotspots.geojson').then(function (geo) {
+    document.getElementById('n-firms').textContent = fmt(geo.features.length);
+    return L.geoJSON(geo, {
+      pointToLayer: function (f, latlng) {
+        var persistent = f.properties.persistence >= 10;
+        return L.circleMarker(latlng, {
+          radius: persistent ? 2 : 4,
+          weight: 0,
+          fillColor: persistent ? '#8d99ae' : '#ffd166',
+          fillOpacity: persistent ? 0.5 : 0.9
+        });
+      },
+      onEachFeature: function (f, lyr) {
+        var p = f.properties;
+        lyr.bindPopup('<b>' + p.frp_mw + ' MW</b><br>' + p.when + '<br>' +
+          p.platform + ', ' + p.confidence + ' confidence<br>' +
+          p.persistence + ' detections in this ~1 km cell this week' +
+          (p.persistence >= 10
+            ? '<br><i>persistent — likely a fixed heat source</i>' : ''));
+      }
+    });
+  });
+}
+
+function toggleLayer(checkbox, loader) {
   var layer = null;
+  var pending = false;
   checkbox.addEventListener('change', function () {
-    if (checkbox.checked) {
-      Promise.resolve(layer || layerGetter()).then(function (l) {
-        layer = l;
-        if (l && checkbox.checked) { l.addTo(map); }
-      });
-    } else if (layer) {
-      map.removeLayer(layer);
+    if (!checkbox.checked) {
+      if (layer) { map.removeLayer(layer); }
+      return;
     }
+    if (layer) { layer.addTo(map); return; }
+    if (pending) { return; }
+    pending = true;
+    loader().then(function (l) {
+      pending = false;
+      layer = l;
+      if (l && checkbox.checked) { l.addTo(map); }
+    }).catch(function () { pending = false; });
   });
 }
 
@@ -181,7 +277,7 @@ function showYear(index) {
   if (!entry) { return; }
   document.getElementById('year-out').textContent = entry.year;
   document.getElementById('year-stats').textContent =
-    fmt(entry.fires) + ' fires, ' + fmt(Math.round(entry.area_ha)) + ' ha burned' +
+    fmt(entry.fires) + ' fires, ' + fmt(entry.area_ha) + ' ha burned' +
     (entry.crosscheck ? '  (brief cites ' + entry.crosscheck.brief_fires +
       ' / ' + fmt(entry.crosscheck.brief_area_ha) + ' ha)' : '');
 
@@ -192,6 +288,7 @@ function showYear(index) {
       map.removeLayer(state.yearLayers[y]);
     }
   });
+  state.activeYear = entry.year;
 
   if (state.yearLayers[entry.year]) {
     state.yearLayers[entry.year].addTo(map);
@@ -201,14 +298,13 @@ function showYear(index) {
     var layer = L.geoJSON(geo, {
       style: styleFire,
       onEachFeature: function (f, lyr) {
-        lyr.bindPopup('<b>' + Math.round(f.properties.area_ha) + ' ha</b><br>' +
+        lyr.bindPopup('<b>' + fmt(f.properties.area_ha) + ' ha</b><br>' +
                       f.properties.start);
       }
     });
     state.yearLayers[entry.year] = layer;
     if (state.activeYear === entry.year) { layer.addTo(map); }
   });
-  state.activeYear = entry.year;
 }
 
 function showAllYears(on) {
@@ -216,7 +312,7 @@ function showAllYears(on) {
     Object.keys(state.yearLayers).forEach(function (y) {
       if (map.hasLayer(state.yearLayers[y])) { map.removeLayer(state.yearLayers[y]); }
     });
-    showYear(document.getElementById('year').value);
+    showYear(Number(document.getElementById('year').value));
     return;
   }
   state.years.forEach(function (entry) {
@@ -229,35 +325,6 @@ function showAllYears(on) {
       state.yearLayers[entry.year] = layer;
       if (document.getElementById('ly-allyears').checked) { layer.addTo(map); }
     });
-  });
-}
-
-// --------------------------------------------------------------- isochrones
-
-function setBand(band) {
-  Object.keys(state.isoLayers).forEach(function (b) {
-    if (b !== band && map.hasLayer(state.isoLayers[b])) {
-      map.removeLayer(state.isoLayers[b]);
-    }
-  });
-  state.activeBand = band;
-  var note = document.getElementById('iso-note');
-  if (band === 'none') { note.textContent = ''; return; }
-
-  if (state.isoLayers[band]) {
-    state.isoLayers[band].addTo(map);
-    note.textContent = 'Reachable within ' + band.replace('min', ' minutes') + ' by road.';
-    return;
-  }
-  getJSON('isochrones_' + band + '.geojson').then(function (geo) {
-    var layer = L.geoJSON(geo, {
-      style: { color: '#4a9d7f', weight: 1, fillColor: '#4a9d7f', fillOpacity: 0.18 }
-    });
-    state.isoLayers[band] = layer;
-    if (state.activeBand === band) { layer.addTo(map); }
-    note.textContent = 'Reachable within ' + band.replace('min', ' minutes') + ' by road.';
-  }).catch(function () {
-    note.textContent = 'Band not built yet — run fetch_isochrones.py (needs ORS_API_KEY).';
   });
 }
 
@@ -294,14 +361,12 @@ function clearHubs() {
 
 function setRadius(km) {
   state.radiusKm = km;
+  document.getElementById('radius-out').textContent = km + ' km';
   state.hubs.forEach(function (h) { h.circle.setRadius(km * 1000); });
   recomputeHubs();
 }
 
-/* The live recalculation. A cell is closed when its centroid falls inside any
- * hub radius. Cell area is constant (2 km grid = 4 km2), so closed area is
- * just a count. */
-var CELL_KM2 = 4;
+var CELL_KM2 = 4;   // 2 km grid
 
 function recomputeHubs() {
   var closed = 0, closedScore = 0, totalScore = 0;
@@ -314,7 +379,8 @@ function recomputeHubs() {
     if (covered) {
       closed += 1;
       closedScore += cell.score;
-      cell.layer.setStyle({ fillColor: '#6b7a5a', color: '#6b7a5a', fillOpacity: 0.35 });
+      cell.layer.setStyle({ fillColor: '#6b7a5a', color: '#6b7a5a',
+                            fillOpacity: 0.35 });
     } else {
       cell.layer.setStyle({ fillColor: gapColour(cell.score),
                             color: gapColour(cell.score), fillOpacity: 0.55 });
@@ -323,28 +389,24 @@ function recomputeHubs() {
 
   var total = state.gapCells.length;
   var el = document.getElementById('hub-stats');
-  if (!total) { el.innerHTML = ''; return; }
+  if (!total) { el.innerHTML = ''; restStatus(); return; }
 
-  var pct = total ? (100 * closed / total) : 0;
-  var pctScore = totalScore ? (100 * closedScore / totalScore) : 0;
   el.innerHTML =
     '<div><span>Hubs placed</span><b>' + state.hubs.length + '</b></div>' +
     '<div><span>Gap cells closed</span><b>' + fmt(closed) + ' / ' + fmt(total) + '</b></div>' +
     '<div><span>Gap area closed</span><b>' + fmt(closed * CELL_KM2) + ' km²</b></div>' +
-    '<div><span>By cell count</span><b>' + pct.toFixed(1) + '%</b></div>' +
-    '<div><span>By risk score</span><b>' + pctScore.toFixed(1) + '%</b></div>';
+    '<div><span>By cell count</span><b>' + (100 * closed / total).toFixed(1) + '%</b></div>' +
+    '<div><span>By risk score</span><b>' +
+      (totalScore ? (100 * closedScore / totalScore).toFixed(1) : '0.0') + '%</b></div>';
 
   restStatus();
 }
 
 /* Greedy set-cover: repeatedly place the hub that closes the most remaining
  * risk score. Candidates are the gap centroids themselves -- a hub is only
- * worth siting where there is gap to close.
- *
- * Naive O(candidates x cells) per pick. At a few thousand cells that is a few
- * million ops per hub, which is milliseconds, so the cells are bucketed by a
- * coarse lat/lon grid to skip obviously-distant pairs and keep it snappy even
- * at 50 km radii. */
+ * worth siting where there is gap to close. Cells are bucketed by a coarse
+ * lat/lon grid so each candidate only scores its own neighbourhood, which
+ * keeps it responsive at 50 km radii over a few thousand cells. */
 function suggestHubs(count) {
   if (!state.gapCells.length) { return; }
 
@@ -390,6 +452,29 @@ function suggestHubs(count) {
   }
 }
 
+// --------------------------------------------------------- response context
+
+/* An isochrone models drive time only. Real arrival also costs call handling
+ * and crew turnout, so a "15 minute isochrone" is a longer response than 15
+ * minutes -- which means the gap shown here is the optimistic version. Say so
+ * rather than letting the map imply otherwise. */
+function loadResponseNote() {
+  return getJSON('response_times.json').then(function (payload) {
+    var england = payload.areas && payload.areas.England;
+    var stat = england && england['Secondary Fires'];
+    if (!stat) { return; }
+    var overhead = stat.call_handling_min + stat.turnout_min;
+    document.getElementById('response-note').innerHTML =
+      'Isochrones model <b>drive time only</b>. England secondary fires ' +
+      '(the wildfire category) also average ' + stat.call_handling_min +
+      ' min call handling + ' + stat.turnout_min + ' min turnout, so a ' +
+      state.band.replace('min', ' min') + ' band is really about ' +
+      (parseFloat(state.band) + overhead).toFixed(1) +
+      ' min to arrival. The gap here is the optimistic figure. ' +
+      '<span class="hint">FIRE1001 ' + payload.financial_year + '</span>';
+  }).catch(function () { /* optional layer */ });
+}
+
 // ------------------------------------------------------------------- startup
 
 function init() {
@@ -399,7 +484,6 @@ function init() {
     .setView([53.2, -1.8], 6);
   setBasemap(true);
   hubLayer = L.layerGroup().addTo(map);
-
   map.on('click', function (event) { addHub(event.latlng); });
 
   loadStations().then(function (layer) {
@@ -408,16 +492,27 @@ function init() {
     });
   });
 
-  loadGap().then(function () {
-    document.getElementById('ly-gap').addEventListener('change', function (e) {
-      if (e.target.checked) { gapLayer.addTo(map); } else { map.removeLayer(gapLayer); }
-    });
+  document.getElementById('ly-gap').addEventListener('change', function (e) {
+    var layer = state.gapLayers[state.band];
+    if (!layer) { return; }
+    if (e.target.checked) { layer.addTo(map); } else { map.removeLayer(layer); }
   });
+
+  document.getElementById('ly-iso').addEventListener('change', function (e) {
+    if (e.target.checked) {
+      showCoverage(state.band);
+    } else if (state.isoLayers[state.band]) {
+      map.removeLayer(state.isoLayers[state.band]);
+    }
+  });
+
+  toggleLayer(document.getElementById('ly-firms'), loadFirms);
 
   toggleLayer(document.getElementById('ly-builtup'), function () {
     return getJSON('builtup_areas.geojson').then(function (geo) {
       return L.geoJSON(geo, {
-        style: { color: '#5a6150', weight: 0.3, fillColor: '#3a4034', fillOpacity: 0.55 },
+        style: { color: '#5a6150', weight: 0.3, fillColor: '#3a4034',
+                 fillOpacity: 0.55 },
         interactive: false
       });
     });
@@ -429,19 +524,24 @@ function init() {
 
   document.querySelectorAll('#band-group button').forEach(function (button) {
     button.addEventListener('click', function () {
-      document.querySelectorAll('#band-group button').forEach(function (b) {
-        b.classList.toggle('on', b === button);
-      });
-      setBand(button.dataset.band);
+      showBand(button.dataset.band);
+      loadResponseNote();
     });
   });
+
+  getJSON('gap_index.json').then(function (index) {
+    state.gapIndex = index;
+    showBand(state.band);
+  }).catch(function () { showBand(state.band); });
 
   getJSON('wildfire_index.json').then(function (index) {
     state.years = index.years;
     var slider = document.getElementById('year');
     slider.max = String(state.years.length - 1);
     slider.value = String(state.years.length - 1);
-    slider.addEventListener('input', function () { showYear(Number(slider.value)); });
+    slider.addEventListener('input', function () {
+      showYear(Number(slider.value));
+    });
     document.getElementById('ly-allyears').addEventListener('change', function (e) {
       showAllYears(e.target.checked);
     });
@@ -452,15 +552,14 @@ function init() {
   });
 
   var radius = document.getElementById('radius');
-  radius.addEventListener('input', function () {
-    document.getElementById('radius-out').textContent = radius.value + ' km';
-    setRadius(Number(radius.value));
-  });
+  radius.addEventListener('input', function () { setRadius(Number(radius.value)); });
 
   document.getElementById('suggest').addEventListener('click', function () {
     suggestHubs(5);
   });
   document.getElementById('clear-hubs').addEventListener('click', clearHubs);
+
+  loadResponseNote();
 }
 
 document.addEventListener('DOMContentLoaded', init);

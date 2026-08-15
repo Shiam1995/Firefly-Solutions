@@ -1,0 +1,25 @@
+{
+  "bands": {
+    "10min": {
+      "cells": 1817,
+      "coverage_km2": 74238.6,
+      "file": "gap_layer_10min.geojson",
+      "gap_km2": 7268.0
+    },
+    "15min": {
+      "cells": 986,
+      "coverage_km2": 109171.7,
+      "file": "gap_layer_15min.geojson",
+      "gap_km2": 3944.0
+    },
+    "5min": {
+      "cells": 2952,
+      "coverage_km2": 20775.5,
+      "file": "gap_layer_5min.geojson",
+      "gap_km2": 11808.0
+    }
+  },
+  "cell_km2": 4.0,
+  "cell_m": 2000,
+  "neighbourhood_m": 2000
+}
